@@ -144,10 +144,11 @@ select, input[type="search"], input[type="text"], input:not([type]), textarea {
 .quote.churn-q { border-left-color: var(--bad); }
 .cite { display: inline-block; margin-top: 6px; font-size: 12px; color: var(--accent); background: none; padding: 0; border: 0; border-radius: 0; text-decoration: underline; text-underline-offset: 2px; font-weight: 400; }
 .cite:hover:not(:disabled) { background: none; color: #1c3f91; }
-.fix { margin-top: 24px; padding: 18px 20px; background: var(--accent-soft); border-radius: 12px; }
+.fix { margin-top: 18px; padding: 18px 20px; background: var(--accent-soft); border-radius: 12px; }
 .fix strong { display: block; margin-top: 6px; font-size: 16px; }
 .fix .rationale { margin-top: 6px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
 .fix .metric { margin-top: 10px; font-size: 13px; color: #1f449a; }
+.ai-tag { margin-left: 6px; padding: 2px 7px; border-radius: 999px; background: #fff; border: 1px solid #c9d6f2; color: #1f449a; font-size: 10.5px; letter-spacing: 0.04em; vertical-align: 1px; }
 .see-all { margin-top: 22px; width: 100%; }
 .back { font-size: 13.5px; }
 .detail .reviews { margin: 14px -28px -28px; border-top: 1px solid var(--line); }

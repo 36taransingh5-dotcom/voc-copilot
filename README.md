@@ -81,7 +81,7 @@ The goal is the opposite of that last one: **every claim has a count with a deno
 **The dashboard.** One screen answers one question: *what are the biggest problems, and can I trust them?* Everything else is a click away.
 
 - **A ranked list.** Problems are listed by how many reviews raise them, each with "17 of 100", a bar, and churn if any. That's all a row shows.
-- **One problem at a time.** Selecting a problem opens its detail beside the list: the count, a short description, quotes checked word for word, why some reviewers are leaving, and a suggested fix with a metric. The up and down arrow keys move through the list.
+- **One problem at a time.** Selecting a problem opens its detail beside the list: the count, then the suggested fix with a metric (labelled "AI draft", since no person has reviewed these yet), then a short description, quotes checked word for word, and why some reviewers are leaving. The up and down arrow keys move through the list.
 - **Reviews only when you ask.** "Read the review" under a quote, or "See the 17 reviews", swaps the detail panel to those reviews with the cited one highlighted. Browsing every review is a separate tab.
 - **Trust in one line.** "All 24 quotes checked word for word against their reviews", with "How we check" for the details and anything the checks dropped. Model, dates and sample size sit under "About this run".
 - **Audiences kept apart.** A switcher moves between the Attendee and Organiser apps, with "Why separate?" for the reason: pooling them blended 4 of 8 themes in the eval. The URL names the product and audience (`#eventbrite/organiser`, `#meetup`), so a shared link opens the same view; Eventbrite opens on the Organiser app by default.

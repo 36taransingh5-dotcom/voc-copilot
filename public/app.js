@@ -265,13 +265,13 @@ function renderDetail() {
     <div class="stat"><strong>${t.count}</strong><span>of ${t.sample_size} recent reviews (${pct}%)</span></div>
     <div class="stat-bar"><span style="width:${Math.max(pct, 1)}%"></span></div>
     ${facts ? `<div class="facts">${facts}</div>` : ""}
+    <div class="fix"><p class="eyebrow">Suggested fix <span class="ai-tag" title="Written by the model; not yet reviewed by a person">AI draft</span></p>
+      <strong>${esc(t.roadmap_item.title)}</strong><p class="rationale">${esc(t.roadmap_item.rationale)}</p>
+      <p class="metric">Measure it by: ${esc(t.roadmap_item.metric)}</p></div>
     <p class="desc">${esc(t.description)}</p>
     <div class="section-label"><p class="eyebrow">In their words</p><span class="verified">✓ ${plural(t.quotes.length, "quote")} checked word for word${drops ? ` · ${drops} dropped` : ""}</span></div>
     ${t.quotes.map((q) => quote(q)).join("")}
     ${t.churn_signals.length ? `<div class="section-label"><p class="eyebrow">Why some are leaving</p></div>${t.churn_signals.slice(0, 2).map((q) => quote(q, true)).join("")}` : ""}
-    <div class="fix"><p class="eyebrow">Suggested fix</p>
-      <strong>${esc(t.roadmap_item.title)}</strong><p class="rationale">${esc(t.roadmap_item.rationale)}</p>
-      <p class="metric">Measure it by: ${esc(t.roadmap_item.metric)}</p></div>
     <button class="ghost see-all" data-see>See the ${plural(t.count, "review")} →</button>
   </div>`;
 }
