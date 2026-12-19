@@ -1,0 +1,349 @@
+{
+  "model": "gpt-6.3-astra",
+  "prompt_version": "v2",
+  "scored_at": "2026-12-18T23:33:46.968Z",
+  "match_threshold_jaccard": 0.3,
+  "runs": 3,
+  "headline": {
+    "raw_quote_verbatim_rate": 1,
+    "raw_quote_verbatim_rate_strict": 1,
+    "shown_quote_verbatim_rate": 1,
+    "shown_quotes_from_labelled_reviews": 1,
+    "themes_shown_per_run": 16.333333333333332,
+    "themes_matched_share": 0.7551020408163265,
+    "mean_abs_count_error": 2.371794871794872,
+    "counts_within_2": 0.7051282051282052,
+    "mean_precision": 0.9865811965811967,
+    "mean_recall": 0.6315811965811966,
+    "overlapping_theme_pairs_per_run": 5.333333333333333,
+    "churn_precision_vs_lenient": 1,
+    "churn_recall_vs_strict": 1
+  },
+  "per_run": [
+    {
+      "run": "A-run1",
+      "themes_proposed": 16,
+      "themes_shown": 16,
+      "themes_dropped": [],
+      "themes_matched_to_label": 12,
+      "labelled_themes_3plus_covered": "8/10",
+      "labelled_themes_covered_ids": [
+        "T2",
+        "T1",
+        "T3",
+        "T5",
+        "T8",
+        "T9",
+        "T6",
+        "T11"
+      ],
+      "duplicate_themes": [
+        {
+          "label": "T1",
+          "themes": [
+            "I can’t edit my events in the app",
+            "I have to go back to a computer to manage my events"
+          ]
+        },
+        {
+          "label": "T3",
+          "themes": [
+            "I can’t get through to someone who can take my issue further",
+            "AI support doesn’t resolve my problem"
+          ]
+        },
+        {
+          "label": "T9",
+          "themes": [
+            "I can’t change the ticket sales start or end time",
+            "Ticket sales close before people can buy at the door"
+          ]
+        },
+        {
+          "label": "T6",
+          "themes": [
+            "Ticketing and payment errors are costing me sales",
+            "Eventbrite hasn’t released my event funds"
+          ]
+        }
+      ],
+      "mean_abs_count_error": 2.3333333333333335,
+      "counts_within_2": 0.75,
+      "mean_precision": 0.9925,
+      "mean_recall": 0.6458333333333334,
+      "raw_quotes_proposed": 42,
+      "raw_quotes_verbatim_after_normalising": 42,
+      "raw_quotes_verbatim_strict": 42,
+      "raw_quotes_dropped": [],
+      "real_quotes_hidden_wrong_theme": 0,
+      "shown_quotes": 42,
+      "shown_quotes_from_labelled_reviews": 33,
+      "shown_quotes_in_matched_themes": 33,
+      "theme_pairs_overlap_over_0_3": 5,
+      "churn_flagged": 4,
+      "churn_precision_vs_lenient": 1,
+      "churn_recall_vs_strict": 1,
+      "sarcasm_flagged": 4,
+      "sarcasm_flags_matching_labels": 1,
+      "labelled_mismatches_caught": "1/2",
+      "input_tokens": 3634,
+      "output_tokens": 5089,
+      "seconds": 86
+    },
+    {
+      "run": "A-run2",
+      "themes_proposed": 16,
+      "themes_shown": 16,
+      "themes_dropped": [],
+      "themes_matched_to_label": 12,
+      "labelled_themes_3plus_covered": "8/10",
+      "labelled_themes_covered_ids": [
+        "T2",
+        "T1",
+        "T3",
+        "T5",
+        "T8",
+        "T9",
+        "T6",
+        "T11"
+      ],
+      "duplicate_themes": [
+        {
+          "label": "T1",
+          "themes": [
+            "I have to go back to a computer to manage my events",
+            "I can't edit an existing event in the app"
+          ]
+        },
+        {
+          "label": "T3",
+          "themes": [
+            "I can't reach someone or get my issue escalated",
+            "AI support keeps sending me in circles"
+          ]
+        },
+        {
+          "label": "T9",
+          "themes": [
+            "I can't change when ticket sales start or end",
+            "Ticket sales close before people can buy at the door"
+          ]
+        },
+        {
+          "label": "T6",
+          "themes": [
+            "Ticketing and payment errors are costing me sales",
+            "My event funds haven't been released"
+          ]
+        }
+      ],
+      "mean_abs_count_error": 2.1666666666666665,
+      "counts_within_2": 0.75,
+      "mean_precision": 0.9741666666666666,
+      "mean_recall": 0.6458333333333334,
+      "raw_quotes_proposed": 42,
+      "raw_quotes_verbatim_after_normalising": 42,
+      "raw_quotes_verbatim_strict": 42,
+      "raw_quotes_dropped": [],
+      "real_quotes_hidden_wrong_theme": 0,
+      "shown_quotes": 42,
+      "shown_quotes_from_labelled_reviews": 33,
+      "shown_quotes_in_matched_themes": 33,
+      "theme_pairs_overlap_over_0_3": 5,
+      "churn_flagged": 4,
+      "churn_precision_vs_lenient": 1,
+      "churn_recall_vs_strict": 1,
+      "sarcasm_flagged": 4,
+      "sarcasm_flags_matching_labels": 1,
+      "labelled_mismatches_caught": "1/2",
+      "input_tokens": 3634,
+      "output_tokens": 6299,
+      "seconds": 92
+    },
+    {
+      "run": "A-run3",
+      "themes_proposed": 17,
+      "themes_shown": 17,
+      "themes_dropped": [],
+      "themes_matched_to_label": 13,
+      "labelled_themes_3plus_covered": "8/10",
+      "labelled_themes_covered_ids": [
+        "T2",
+        "T1",
+        "T5",
+        "T8",
+        "T3",
+        "T9",
+        "T6",
+        "T11"
+      ],
+      "duplicate_themes": [
+        {
+          "label": "T1",
+          "themes": [
+            "I can’t edit my event listings in the app",
+            "I have to go back to a computer to manage my events"
+          ]
+        },
+        {
+          "label": "T3",
+          "themes": [
+            "AI support doesn’t help resolve my problem",
+            "I can’t find a way to contact someone at Eventbrite",
+            "Support sends me in circles instead of escalating my case"
+          ]
+        },
+        {
+          "label": "T9",
+          "themes": [
+            "I can’t change the ticket sales start or end time",
+            "Ticket sales close before people arrive at the event"
+          ]
+        },
+        {
+          "label": "T6",
+          "themes": [
+            "Ticketing and payment errors are costing me sales",
+            "Eventbrite hasn’t released my event funds"
+          ]
+        }
+      ],
+      "mean_abs_count_error": 2.6153846153846154,
+      "counts_within_2": 0.6153846153846154,
+      "mean_precision": 0.9930769230769231,
+      "mean_recall": 0.6030769230769231,
+      "raw_quotes_proposed": 45,
+      "raw_quotes_verbatim_after_normalising": 45,
+      "raw_quotes_verbatim_strict": 45,
+      "raw_quotes_dropped": [],
+      "real_quotes_hidden_wrong_theme": 0,
+      "shown_quotes": 45,
+      "shown_quotes_from_labelled_reviews": 35,
+      "shown_quotes_in_matched_themes": 35,
+      "theme_pairs_overlap_over_0_3": 6,
+      "churn_flagged": 4,
+      "churn_precision_vs_lenient": 1,
+      "churn_recall_vs_strict": 1,
+      "sarcasm_flagged": 4,
+      "sarcasm_flags_matching_labels": 1,
+      "labelled_mismatches_caught": "1/2",
+      "input_tokens": 3634,
+      "output_tokens": 4938,
+      "seconds": 80
+    }
+  ],
+  "stability": [
+    {
+      "label": "T1 Can't create, edit or manage events in the mobile app (desktop needed)",
+      "label_count": 14,
+      "found_in_runs": 3,
+      "model_counts": [
+        7,
+        7,
+        9,
+        7,
+        7,
+        6
+      ]
+    },
+    {
+      "label": "T2 Hard to navigate / not intuitive",
+      "label_count": 11,
+      "found_in_runs": 3,
+      "model_counts": [
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "label": "T3 Customer support unhelpful or AI-only",
+      "label_count": 6,
+      "found_in_runs": 3,
+      "model_counts": [
+        4,
+        3,
+        4,
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "label": "T4 Fees too high or unfair",
+      "label_count": 4,
+      "found_in_runs": 0,
+      "model_counts": []
+    },
+    {
+      "label": "T5 Can't share the event or ticket link from the app",
+      "label_count": 3,
+      "found_in_runs": 3,
+      "model_counts": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "label": "T6 Payment and payout problems",
+      "label_count": 4,
+      "found_in_runs": 3,
+      "model_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "label": "T7 Attendee list and check-in limitations",
+      "label_count": 2,
+      "found_in_runs": 0,
+      "model_counts": []
+    },
+    {
+      "label": "T8 Can't log in",
+      "label_count": 3,
+      "found_in_runs": 3,
+      "model_counts": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "label": "T9 Event settings behave unexpectedly (sale times, privacy)",
+      "label_count": 4,
+      "found_in_runs": 3,
+      "model_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "label": "T10 Bugs, errors and failed saves",
+      "label_count": 5,
+      "found_in_runs": 0,
+      "model_counts": []
+    },
+    {
+      "label": "T11 Event discovery and promotion don't deliver",
+      "label_count": 3,
+      "found_in_runs": 3,
+      "model_counts": [
+        2,
+        2,
+        2
+      ]
+    }
+  ],
+  "mixing_ablation": null
+}

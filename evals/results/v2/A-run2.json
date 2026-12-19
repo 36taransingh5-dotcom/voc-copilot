@@ -1,0 +1,1448 @@
+{
+  "product": "eventbrite",
+  "segment": "organiser",
+  "app": "Eventbrite Organiser",
+  "provider": "openai",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "prompt_version": "v2",
+  "run_at": "2026-12-18T23:30:54.665Z",
+  "sample_size": 50,
+  "sample_review_ids": [
+    "appstore:us:14906141615",
+    "appstore:us:14905272738",
+    "appstore:us:14897379973",
+    "appstore:us:14880011338",
+    "appstore:us:14775665955",
+    "appstore:us:14774970636",
+    "appstore:gb:14767874753",
+    "appstore:us:14758767067",
+    "appstore:us:14744422686",
+    "appstore:us:14724363706",
+    "appstore:us:14707754521",
+    "appstore:us:14697501423",
+    "appstore:gb:14676693194",
+    "appstore:us:14636846739",
+    "appstore:us:14626099647",
+    "appstore:us:14604739461",
+    "appstore:us:14539097248",
+    "appstore:gb:14529675521",
+    "appstore:us:14489907405",
+    "appstore:us:14449171202",
+    "appstore:us:14440882138",
+    "appstore:us:14331443082",
+    "appstore:us:14306010553",
+    "appstore:us:14293174582",
+    "appstore:us:14283320781",
+    "appstore:us:14282244072",
+    "appstore:us:14255066648",
+    "appstore:us:14229964200",
+    "appstore:us:13910984912",
+    "appstore:us:13834597985",
+    "appstore:us:13824273443",
+    "appstore:gb:13770440357",
+    "appstore:us:13712660732",
+    "appstore:us:13666667650",
+    "appstore:us:13619417394",
+    "appstore:us:13508347194",
+    "appstore:us:13503202175",
+    "appstore:us:13343116108",
+    "appstore:gb:13324847714",
+    "appstore:us:13231376570",
+    "appstore:us:13198409387",
+    "appstore:us:13155002093",
+    "appstore:us:13090223500",
+    "appstore:us:12951764249",
+    "appstore:us:12934979753",
+    "appstore:us:12931567659",
+    "appstore:us:12869003781",
+    "appstore:us:12847765242",
+    "appstore:us:12845072215",
+    "appstore:us:12811383682"
+  ],
+  "date_range": [
+    "2025-06-24",
+    "2026-12-12"
+  ],
+  "exclusions": {
+    "in_segment": 50,
+    "non_english": 0,
+    "empty": 0,
+    "beyond_sample": 0
+  },
+  "status": {
+    "ok": true,
+    "level": "ok",
+    "message": ""
+  },
+  "served_by": "gpt-6.3-astra",
+  "seconds": 92,
+  "usage": {
+    "input_tokens": 3634,
+    "output_tokens": 6299
+  },
+  "themes": [
+    {
+      "name": "Too many screens and hidden buttons make it hard to find what I need",
+      "description": "Organisers struggle to navigate the interface and locate controls for routine tasks, including managing events and changing ticket settings.",
+      "count": 11,
+      "sample_size": 50,
+      "share": 0.22,
+      "review_ids": [
+        "appstore:us:14906141615",
+        "appstore:us:14905272738",
+        "appstore:us:14775665955",
+        "appstore:gb:14767874753",
+        "appstore:gb:14676693194",
+        "appstore:us:14604739461",
+        "appstore:us:14293174582",
+        "appstore:us:14255066648",
+        "appstore:us:13712660732",
+        "appstore:us:13508347194",
+        "appstore:us:12934979753"
+      ],
+      "avg_rating": 1.1818181818181819,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:gb:14676693194",
+          "text": "A labyrinth of corridors, dead ends and hidden buttons",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:14255066648",
+          "text": "This is very frustrating and difficult to navigate. There are too many screens And no clear directions",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:14906141615",
+          "text": "I can't find how to modify the number of tickets available",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [
+        {
+          "review_id": "appstore:gb:14767874753",
+          "text": "Will be going to ticket tailor next week"
+        },
+        {
+          "review_id": "appstore:us:14604739461",
+          "text": "Not wanting to waste any more time I picked another event platform and got it done in Minutes with no problems"
+        }
+      ],
+      "churn_count": 2,
+      "roadmap_item": {
+        "title": "Add a clearly labelled event management menu",
+        "rationale": "Put common actions such as editing event details, managing tickets and accessing sharing options in a consistent location on the event dashboard.",
+        "metric": "Median time to locate and open a requested event management control."
+      },
+      "overlaps": [],
+      "audience": "organiser"
+    },
+    {
+      "name": "I have to go back to a computer to manage my events",
+      "description": "The mobile app lacks functions available on desktop, leaving organisers dependent on a computer for work beyond checking registrations, sales and attendance.",
+      "count": 9,
+      "sample_size": 50,
+      "share": 0.18,
+      "review_ids": [
+        "appstore:us:14906141615",
+        "appstore:us:14905272738",
+        "appstore:gb:14767874753",
+        "appstore:us:14440882138",
+        "appstore:gb:13770440357",
+        "appstore:us:13666667650",
+        "appstore:us:13090223500",
+        "appstore:us:12847765242",
+        "appstore:us:12845072215"
+      ],
+      "avg_rating": 2.3333333333333335,
+      "high_rating_count": 3,
+      "quotes": [
+        {
+          "review_id": "appstore:us:12845072215",
+          "text": "This app is pretty much just to check numbers or check people in, you'll have to do everything else on the computer",
+          "rating": 3,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:12847765242",
+          "text": "The mobile website isn't fully features either, so if you don't have Android you're stuck with using a desktop",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:gb:13770440357",
+          "text": "Theres a few functions missing from the desktop version",
+          "rating": 4,
+          "high_rating": true
+        }
+      ],
+      "churn_signals": [
+        {
+          "review_id": "appstore:gb:14767874753",
+          "text": "Will be going to ticket tailor next week"
+        },
+        {
+          "review_id": "appstore:us:13666667650",
+          "text": "I am gong back the PC version"
+        }
+      ],
+      "churn_count": 2,
+      "roadmap_item": {
+        "title": "Provide an in-app route to desktop-only management tools",
+        "rationale": "Open unsupported management tasks in a mobile-optimised authenticated web view that retains the selected event, so organisers can finish without changing devices.",
+        "metric": "Completion rate for previously desktop-only tasks initiated on mobile."
+      },
+      "overlaps": [],
+      "audience": "organiser"
+    },
+    {
+      "name": "I can't edit an existing event in the app",
+      "description": "Organisers cannot make or struggle to make changes to published listings, including event information, ticket availability and last-minute instructions for buyers.",
+      "count": 7,
+      "sample_size": 50,
+      "share": 0.14,
+      "review_ids": [
+        "appstore:us:14906141615",
+        "appstore:us:14880011338",
+        "appstore:gb:14767874753",
+        "appstore:us:13910984912",
+        "appstore:us:13619417394",
+        "appstore:gb:13324847714",
+        "appstore:us:12847765242"
+      ],
+      "avg_rating": 1.2857142857142858,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:us:14906141615",
+          "text": "I can't change my listings without my desktop",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:gb:13324847714",
+          "text": "I can't even edit it to say tickets are available on the door",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:12847765242",
+          "text": "You can't edit events, share them, manage publishing, or do anything an event organizer would need to do",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [
+        {
+          "review_id": "appstore:gb:14767874753",
+          "text": "Will be going to ticket tailor next week"
+        }
+      ],
+      "churn_count": 1,
+      "roadmap_item": {
+        "title": "Add an Edit Event action to published event dashboards",
+        "rationale": "Let organisers update listing details and ticket availability from their phone, with a confirmation that changes have been published.",
+        "metric": "Successful mobile event edits as a share of initiated edit sessions."
+      },
+      "overlaps": [],
+      "audience": "organiser"
+    },
+    {
+      "name": "I can't reach someone or get my issue escalated",
+      "description": "Organisers struggle to find a contact route or reach someone able to act on a complaint. Attempts to escalate can end without a resolution.",
+      "count": 4,
+      "sample_size": 50,
+      "share": 0.08,
+      "review_ids": [
+        "appstore:us:14604739461",
+        "appstore:us:14229964200",
+        "appstore:us:12931567659",
+        "appstore:us:12869003781"
+      ],
+      "avg_rating": 1.5,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:us:14604739461",
+          "text": "I couldn't find a way to do so so I decided to leave a review",
+          "rating": 3,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:12931567659",
+          "text": "We called customer service and requested escalation on the matter",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:12869003781",
+          "text": "I tried to chat and it refers me to their AI chat",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [
+        {
+          "review_id": "appstore:us:14604739461",
+          "text": "Not wanting to waste any more time I picked another event platform and got it done in Minutes with no problems"
+        },
+        {
+          "review_id": "appstore:us:12931567659",
+          "text": "We're about to cease all business with Eventbrite"
+        }
+      ],
+      "churn_count": 2,
+      "roadmap_item": {
+        "title": "Add a direct contact and escalation form for organisers",
+        "rationale": "Provide a visible route to submit feedback or escalate an unresolved issue, with a case reference and a status organisers can track.",
+        "metric": "Share of escalation requests receiving a substantive human response within the support service target."
+      },
+      "overlaps": [
+        {
+          "with": "My event funds haven't been released",
+          "jaccard": 0.5
+        }
+      ],
+      "audience": "organiser"
+    },
+    {
+      "name": "I can't create a new event from the app",
+      "description": "Organisers describe mobile event creation as unavailable or too awkward to use, preventing them from building events directly in the app.",
+      "count": 3,
+      "sample_size": 50,
+      "share": 0.06,
+      "review_ids": [
+        "appstore:gb:14767874753",
+        "appstore:us:13619417394",
+        "appstore:us:13090223500"
+      ],
+      "avg_rating": 2.6666666666666665,
+      "high_rating_count": 1,
+      "quotes": [
+        {
+          "review_id": "appstore:gb:14767874753",
+          "text": "So awkward to use any of the Eventbrite apps for building or editing events",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:13619417394",
+          "text": "The apps is good , but it doesn't let you create or Edit events",
+          "rating": 3,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:13090223500",
+          "text": "You don't get the ability to generate events from the app",
+          "rating": 4,
+          "high_rating": true
+        }
+      ],
+      "churn_signals": [
+        {
+          "review_id": "appstore:gb:14767874753",
+          "text": "Will be going to ticket tailor next week"
+        }
+      ],
+      "churn_count": 1,
+      "roadmap_item": {
+        "title": "Add a basic mobile event creation flow",
+        "rationale": "Allow organisers to enter essential event details, configure a ticket type and save or publish the event from their phone.",
+        "metric": "Mobile event creation completion rate."
+      },
+      "overlaps": [],
+      "audience": "organiser"
+    },
+    {
+      "name": "There's no way to get a ticket link to share",
+      "description": "Organisers cannot find a direct option on the event or organiser page to copy and distribute a link to prospective attendees.",
+      "count": 3,
+      "sample_size": 50,
+      "share": 0.06,
+      "review_ids": [
+        "appstore:us:14331443082",
+        "appstore:us:13503202175",
+        "appstore:us:12847765242"
+      ],
+      "avg_rating": 1.3333333333333333,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:us:14331443082",
+          "text": "There isn't any way to share the ticket link directly from the organizers page",
+          "rating": 2,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:13503202175",
+          "text": "Cannot get a link to the event to share with people. No such option",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:12847765242",
+          "text": "You can't edit events, share them, manage publishing, or do anything an event organizer would need to do",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [],
+      "churn_count": 0,
+      "roadmap_item": {
+        "title": "Add Copy Ticket Link and Share actions to the event dashboard",
+        "rationale": "Give organisers immediate access to the public ticket URL and the device's native sharing options.",
+        "metric": "Successful ticket link copies or shares per event dashboard session."
+      },
+      "overlaps": [],
+      "audience": "organiser"
+    },
+    {
+      "name": "I can't sign in, even after repeated attempts",
+      "description": "Organisers encounter stalled sign-in screens, organisation retrieval errors and authentication failures that prevent access to the app, including when preparing for an event.",
+      "count": 3,
+      "sample_size": 50,
+      "share": 0.06,
+      "review_ids": [
+        "appstore:us:14283320781",
+        "appstore:us:13198409387",
+        "appstore:us:12951764249"
+      ],
+      "avg_rating": 1,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:us:14283320781",
+          "text": "Even after multiple attempts, it just stays on the sign in screen",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:13198409387",
+          "text": "When I was trying to log in, it showed \"error fetching the organizations",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:12951764249",
+          "text": "I am not being allowed to just log in with my email",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [],
+      "churn_count": 0,
+      "roadmap_item": {
+        "title": "Add sign-in recovery for stalled and failed authentication",
+        "rationale": "Detect stalled sign-in attempts, offer email authentication as a fallback and allow organisation retrieval to be retried without restarting authentication.",
+        "metric": "Successful dashboard access rate following a sign-in attempt."
+      },
+      "overlaps": [],
+      "audience": "organiser"
+    },
+    {
+      "name": "AI support keeps sending me in circles",
+      "description": "Automated support repeats unhelpful responses or redirects organisers between chat and help articles without resolving their issues.",
+      "count": 3,
+      "sample_size": 50,
+      "share": 0.06,
+      "review_ids": [
+        "appstore:us:14282244072",
+        "appstore:us:14229964200",
+        "appstore:us:12869003781"
+      ],
+      "avg_rating": 1,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:us:14282244072",
+          "text": "AI support is of no help whatsoever",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:14229964200",
+          "text": "A once a day AI generated response daily for weeks",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:12869003781",
+          "text": "Chat sends me in circle to the help article that tells me to chat for help",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [],
+      "churn_count": 0,
+      "roadmap_item": {
+        "title": "Offer human handoff when automated support repeats itself",
+        "rationale": "Detect repeated answers and unresolved chat sessions, then offer an agent handoff that includes the existing conversation.",
+        "metric": "Rate of unresolved support sessions that return organisers to previously visited help content."
+      },
+      "overlaps": [
+        {
+          "with": "My event funds haven't been released",
+          "jaccard": 0.6666666666666666
+        }
+      ],
+      "audience": "organiser"
+    },
+    {
+      "name": "There are no clear directions for using the app",
+      "description": "Organisers find the available instructions and online documentation insufficient to guide them through unfamiliar tasks.",
+      "count": 2,
+      "sample_size": 50,
+      "share": 0.04,
+      "review_ids": [
+        "appstore:us:14775665955",
+        "appstore:us:14255066648"
+      ],
+      "avg_rating": 1,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:us:14775665955",
+          "text": "and poorly documented online",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:14255066648",
+          "text": "There are too many screens And no clear directions",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [],
+      "churn_count": 0,
+      "roadmap_item": {
+        "title": "Add contextual instructions to event management screens",
+        "rationale": "Provide short task-specific instructions and links to matching documentation where organisers make changes.",
+        "metric": "Task completion rate after opening contextual help."
+      },
+      "overlaps": [],
+      "audience": "organiser"
+    },
+    {
+      "name": "The iOS app can't do what the Android app can",
+      "description": "Organisers report that the Apple version lacks management capabilities they identify as available on Android, leaving them largely limited to tracking attendance and sales.",
+      "count": 2,
+      "sample_size": 50,
+      "share": 0.04,
+      "review_ids": [
+        "appstore:us:14880011338",
+        "appstore:us:12847765242"
+      ],
+      "avg_rating": 1,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:us:14880011338",
+          "text": "on android you can edit and do all the things you wanna do on Apple",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:12847765242",
+          "text": "The iOS version of the app is so stripped of features that basically all you can do is track attendance and sell tickets",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [],
+      "churn_count": 0,
+      "roadmap_item": {
+        "title": "Bring the Android event management action menu to iOS",
+        "rationale": "Expose equivalent management controls on the iOS event dashboard rather than restricting organisers to attendance and sales functions.",
+        "metric": "Gap between iOS and Android completion rates for supported event management tasks."
+      },
+      "overlaps": [],
+      "audience": "organiser"
+    },
+    {
+      "name": "I can't change when ticket sales start or end",
+      "description": "Organisers cannot find or use controls to correct ticket sales schedules, including unintended default start times and closing times entered by mistake.",
+      "count": 2,
+      "sample_size": 50,
+      "share": 0.04,
+      "review_ids": [
+        "appstore:us:14905272738",
+        "appstore:us:14489907405"
+      ],
+      "avg_rating": 2,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:us:14905272738",
+          "text": "Why does default sale starting date and time match the event start date time",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:14905272738",
+          "text": "I cannot find on app how to fix that",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:14489907405",
+          "text": "i couldn't reset the time to continue with the ticked sales",
+          "rating": 3,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [],
+      "churn_count": 0,
+      "roadmap_item": {
+        "title": "Expose editable sales start and end times on ticket settings",
+        "rationale": "Make sales schedules independently editable from event times and allow organisers to correct a closed sales window without a computer.",
+        "metric": "Successful sales schedule changes as a share of attempted mobile changes."
+      },
+      "overlaps": [],
+      "audience": "organiser"
+    },
+    {
+      "name": "Ticket sales close before people can buy at the door",
+      "description": "Unexpected or incorrectly configured closing times stop ticket sales while organisers still expect to sell tickets, leaving prospective attendees unable to purchase.",
+      "count": 2,
+      "sample_size": 50,
+      "share": 0.04,
+      "review_ids": [
+        "appstore:us:14489907405",
+        "appstore:gb:13324847714"
+      ],
+      "avg_rating": 2,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:us:14489907405",
+          "text": "At the moment to open the door. The tickets wasn't working",
+          "rating": 3,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:gb:13324847714",
+          "text": "I have set my event to start at 7PM it ended my ticket sales at 7AM?!!",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [],
+      "churn_count": 0,
+      "roadmap_item": {
+        "title": "Warn when ticket sales are scheduled to close before the event starts",
+        "rationale": "Show the sales closing time alongside the event start time and require confirmation of an early cutoff, helping organisers catch unintended settings before buyers are blocked.",
+        "metric": "Rate of early sales closures followed by an organiser reopening sales on the event date."
+      },
+      "overlaps": [],
+      "audience": "both"
+    },
+    {
+      "name": "I can't see all my existing events or drafts",
+      "description": "Organisers cannot locate previously created events or drafts in the app, making it difficult to resume work or manage their full event portfolio.",
+      "count": 2,
+      "sample_size": 50,
+      "share": 0.04,
+      "review_ids": [
+        "appstore:us:14449171202",
+        "appstore:us:13666667650"
+      ],
+      "avg_rating": 1.5,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:us:14449171202",
+          "text": "What good is this if I can't see ALL my events",
+          "rating": 2,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:13666667650",
+          "text": "I cannot believe this hap came access the draft event you created. Only create new ones",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [
+        {
+          "review_id": "appstore:us:13666667650",
+          "text": "I am gong back the PC version"
+        }
+      ],
+      "churn_count": 1,
+      "roadmap_item": {
+        "title": "Add an All Events view with a Drafts filter",
+        "rationale": "Make existing published and draft events accessible from a searchable event list associated with the organiser's account.",
+        "metric": "Success rate for locating and opening an existing event or draft on mobile."
+      },
+      "overlaps": [],
+      "audience": "organiser"
+    },
+    {
+      "name": "Ticketing and payment errors are costing me sales",
+      "description": "Organisers report unreliable purchasing and payment processing, including checkout errors and duplicate charges, resulting in abandoned purchases, refunds and lost attendance.",
+      "count": 2,
+      "sample_size": 50,
+      "share": 0.04,
+      "review_ids": [
+        "appstore:gb:14767874753",
+        "appstore:us:13834597985"
+      ],
+      "avg_rating": 1,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:gb:14767874753",
+          "text": "Customers are leaving and not buying because of the red banner that's errored all week and payment issues",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:13834597985",
+          "text": "Eventbrite has been charging double payments to my customers, resulting in thousands of dollars of refunds",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:13834597985",
+          "text": "The ticketing module works occasionally, resulting in events that are only halfway full",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [
+        {
+          "review_id": "appstore:gb:14767874753",
+          "text": "Will be going to ticket tailor next week"
+        }
+      ],
+      "churn_count": 1,
+      "roadmap_item": {
+        "title": "Make failed checkout attempts safely retryable",
+        "rationale": "Preserve the order and verify its payment status before allowing a retry, reducing abandoned purchases and preventing duplicate charges.",
+        "metric": "Rate of checkout sessions ending in a confirmed order without a duplicate charge."
+      },
+      "overlaps": [],
+      "audience": "both"
+    },
+    {
+      "name": "My event funds haven't been released",
+      "description": "Organisers report that expected event proceeds have not reached them and that attempts to resolve the missing payment have been unsuccessful.",
+      "count": 2,
+      "sample_size": 50,
+      "share": 0.04,
+      "review_ids": [
+        "appstore:us:14229964200",
+        "appstore:us:12869003781"
+      ],
+      "avg_rating": 1,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:us:14229964200",
+          "text": "Eventbrite hasn't released my funds for my event",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:12869003781",
+          "text": "No customer support. It's all AI. Payment was never received",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [],
+      "churn_count": 0,
+      "roadmap_item": {
+        "title": "Add automatic escalation for overdue event payouts",
+        "rationale": "Detect payouts that have passed their expected release date, open a payment investigation and display its status to the organiser.",
+        "metric": "Median time from a missed payout date to confirmed payment."
+      },
+      "overlaps": [
+        {
+          "with": "AI support keeps sending me in circles",
+          "jaccard": 0.6666666666666666
+        },
+        {
+          "with": "I can't reach someone or get my issue escalated",
+          "jaccard": 0.5
+        }
+      ],
+      "audience": "organiser"
+    },
+    {
+      "name": "It's unclear how to get my event seen",
+      "description": "Organisers question how to improve event visibility or obtain the marketing assistance they expected from the platform.",
+      "count": 2,
+      "sample_size": 50,
+      "share": 0.04,
+      "review_ids": [
+        "appstore:gb:14767874753",
+        "appstore:us:14539097248"
+      ],
+      "avg_rating": 1,
+      "high_rating_count": 0,
+      "quotes": [
+        {
+          "review_id": "appstore:gb:14767874753",
+          "text": "Was drawn in by the promise of marketing assistance, ease for customers to find us, simple ways to build. Yeah... that's nonesense",
+          "rating": 1,
+          "high_rating": false
+        },
+        {
+          "review_id": "appstore:us:14539097248",
+          "text": "How do I get preference and get view faster",
+          "rating": 1,
+          "high_rating": false
+        }
+      ],
+      "churn_signals": [
+        {
+          "review_id": "appstore:gb:14767874753",
+          "text": "Will be going to ticket tailor next week"
+        }
+      ],
+      "churn_count": 1,
+      "roadmap_item": {
+        "title": "Add an event visibility checklist to the promotion dashboard",
+        "rationale": "Show whether an event is discoverable, identify missing listing information and explain available promotion options without implying guaranteed placement.",
+        "metric": "Change in event discovery impressions after organisers complete recommended visibility actions."
+      },
+      "overlaps": [],
+      "audience": "organiser"
+    }
+  ],
+  "sarcasm_flags": [
+    {
+      "review_id": "appstore:us:14905272738",
+      "reason": "The reference to having AI now is a sarcastic comparison with the inability to correct a basic sales setting."
+    },
+    {
+      "review_id": "appstore:gb:14767874753",
+      "reason": "The opening description of promised marketing assistance and ease of use is undercut by a sarcastic dismissal. It should not be interpreted as praise."
+    },
+    {
+      "review_id": "appstore:us:14758767067",
+      "reason": "The low rating conflicts with text that simply describes being able to see orders, without expressing a complaint."
+    },
+    {
+      "review_id": "appstore:gb:14676693194",
+      "reason": "The assertion that the interface was clearly not tested by humans is sarcastic criticism of its usability, not a literal claim about product testing."
+    }
+  ],
+  "off_topic_ids": [
+    "appstore:us:14636846739"
+  ],
+  "guardrail_log": {
+    "unknown_review_ids": 0,
+    "quotes_total": 42,
+    "quotes_verbatim": 42,
+    "quotes_dropped_not_verbatim": [],
+    "quotes_dropped_wrong_theme": 0,
+    "churn_total": 11,
+    "churn_verbatim": 11,
+    "themes_proposed": 16,
+    "themes_dropped": []
+  },
+  "raw": {
+    "themes": [
+      {
+        "name": "Too many screens and hidden buttons make it hard to find what I need",
+        "description": "Organisers struggle to navigate the interface and locate controls for routine tasks, including managing events and changing ticket settings.",
+        "audience": "organiser",
+        "review_ids": [
+          "R1",
+          "R2",
+          "R5",
+          "R7",
+          "R13",
+          "R16",
+          "R24",
+          "R27",
+          "R33",
+          "R36",
+          "R45"
+        ],
+        "quotes": [
+          {
+            "review_id": "R13",
+            "text": "A labyrinth of corridors, dead ends and hidden buttons."
+          },
+          {
+            "review_id": "R27",
+            "text": "This is very frustrating and difficult to navigate. There are too many screens And no clear directions."
+          },
+          {
+            "review_id": "R1",
+            "text": "I can’t find how to modify the number of tickets available."
+          }
+        ],
+        "churn_signals": [
+          {
+            "review_id": "R7",
+            "text": "Will be going to ticket tailor next week."
+          },
+          {
+            "review_id": "R16",
+            "text": "Not wanting to waste any more time I picked another event platform and got it done in Minutes with no problems."
+          }
+        ],
+        "roadmap_item": {
+          "title": "Add a clearly labelled event management menu",
+          "rationale": "Put common actions such as editing event details, managing tickets and accessing sharing options in a consistent location on the event dashboard.",
+          "metric": "Median time to locate and open a requested event management control."
+        }
+      },
+      {
+        "name": "There are no clear directions for using the app",
+        "description": "Organisers find the available instructions and online documentation insufficient to guide them through unfamiliar tasks.",
+        "audience": "organiser",
+        "review_ids": [
+          "R5",
+          "R27"
+        ],
+        "quotes": [
+          {
+            "review_id": "R5",
+            "text": "…and poorly documented online."
+          },
+          {
+            "review_id": "R27",
+            "text": "There are too many screens And no clear directions."
+          }
+        ],
+        "churn_signals": [],
+        "roadmap_item": {
+          "title": "Add contextual instructions to event management screens",
+          "rationale": "Provide short task-specific instructions and links to matching documentation where organisers make changes.",
+          "metric": "Task completion rate after opening contextual help."
+        }
+      },
+      {
+        "name": "I have to go back to a computer to manage my events",
+        "description": "The mobile app lacks functions available on desktop, leaving organisers dependent on a computer for work beyond checking registrations, sales and attendance.",
+        "audience": "organiser",
+        "review_ids": [
+          "R1",
+          "R2",
+          "R7",
+          "R21",
+          "R32",
+          "R34",
+          "R43",
+          "R48",
+          "R49"
+        ],
+        "quotes": [
+          {
+            "review_id": "R49",
+            "text": "This app is pretty much just to check numbers or check people in, you’ll have to do everything else on the computer."
+          },
+          {
+            "review_id": "R48",
+            "text": "The mobile website isn’t fully features either, so if you don’t have Android you’re stuck with using a desktop."
+          },
+          {
+            "review_id": "R32",
+            "text": "Theres a few functions missing from the desktop version"
+          }
+        ],
+        "churn_signals": [
+          {
+            "review_id": "R7",
+            "text": "Will be going to ticket tailor next week."
+          },
+          {
+            "review_id": "R34",
+            "text": "I am gong back the PC version."
+          }
+        ],
+        "roadmap_item": {
+          "title": "Provide an in-app route to desktop-only management tools",
+          "rationale": "Open unsupported management tasks in a mobile-optimised authenticated web view that retains the selected event, so organisers can finish without changing devices.",
+          "metric": "Completion rate for previously desktop-only tasks initiated on mobile."
+        }
+      },
+      {
+        "name": "The iOS app can't do what the Android app can",
+        "description": "Organisers report that the Apple version lacks management capabilities they identify as available on Android, leaving them largely limited to tracking attendance and sales.",
+        "audience": "organiser",
+        "review_ids": [
+          "R4",
+          "R48"
+        ],
+        "quotes": [
+          {
+            "review_id": "R4",
+            "text": "on android you can edit and do all the things you wanna do on Apple."
+          },
+          {
+            "review_id": "R48",
+            "text": "The iOS version of the app is so stripped of features that basically all you can do is track attendance and sell tickets."
+          }
+        ],
+        "churn_signals": [],
+        "roadmap_item": {
+          "title": "Bring the Android event management action menu to iOS",
+          "rationale": "Expose equivalent management controls on the iOS event dashboard rather than restricting organisers to attendance and sales functions.",
+          "metric": "Gap between iOS and Android completion rates for supported event management tasks."
+        }
+      },
+      {
+        "name": "I can't edit an existing event in the app",
+        "description": "Organisers cannot make or struggle to make changes to published listings, including event information, ticket availability and last-minute instructions for buyers.",
+        "audience": "organiser",
+        "review_ids": [
+          "R1",
+          "R4",
+          "R7",
+          "R29",
+          "R35",
+          "R39",
+          "R48"
+        ],
+        "quotes": [
+          {
+            "review_id": "R1",
+            "text": "I can’t change my listings without my desktop"
+          },
+          {
+            "review_id": "R39",
+            "text": "I can’t even edit it to say tickets are available on the door."
+          },
+          {
+            "review_id": "R48",
+            "text": "You can’t edit events, share them, manage publishing, or do anything an event organizer would need to do."
+          }
+        ],
+        "churn_signals": [
+          {
+            "review_id": "R7",
+            "text": "Will be going to ticket tailor next week."
+          }
+        ],
+        "roadmap_item": {
+          "title": "Add an Edit Event action to published event dashboards",
+          "rationale": "Let organisers update listing details and ticket availability from their phone, with a confirmation that changes have been published.",
+          "metric": "Successful mobile event edits as a share of initiated edit sessions."
+        }
+      },
+      {
+        "name": "I can't create a new event from the app",
+        "description": "Organisers describe mobile event creation as unavailable or too awkward to use, preventing them from building events directly in the app.",
+        "audience": "organiser",
+        "review_ids": [
+          "R7",
+          "R35",
+          "R43"
+        ],
+        "quotes": [
+          {
+            "review_id": "R7",
+            "text": "So awkward to use any of the Eventbrite apps for building or editing events."
+          },
+          {
+            "review_id": "R35",
+            "text": "The apps is good , but it doesn’t let you create or Edit events"
+          },
+          {
+            "review_id": "R43",
+            "text": "You don’t get the ability to generate events from the app"
+          }
+        ],
+        "churn_signals": [
+          {
+            "review_id": "R7",
+            "text": "Will be going to ticket tailor next week."
+          }
+        ],
+        "roadmap_item": {
+          "title": "Add a basic mobile event creation flow",
+          "rationale": "Allow organisers to enter essential event details, configure a ticket type and save or publish the event from their phone.",
+          "metric": "Mobile event creation completion rate."
+        }
+      },
+      {
+        "name": "I can't change when ticket sales start or end",
+        "description": "Organisers cannot find or use controls to correct ticket sales schedules, including unintended default start times and closing times entered by mistake.",
+        "audience": "organiser",
+        "review_ids": [
+          "R2",
+          "R19"
+        ],
+        "quotes": [
+          {
+            "review_id": "R2",
+            "text": "Why does default sale starting date and time match the event start date time."
+          },
+          {
+            "review_id": "R2",
+            "text": "I cannot find on app how to fix that."
+          },
+          {
+            "review_id": "R19",
+            "text": "i couldn’t reset the time to continue with the ticked sales"
+          }
+        ],
+        "churn_signals": [],
+        "roadmap_item": {
+          "title": "Expose editable sales start and end times on ticket settings",
+          "rationale": "Make sales schedules independently editable from event times and allow organisers to correct a closed sales window without a computer.",
+          "metric": "Successful sales schedule changes as a share of attempted mobile changes."
+        }
+      },
+      {
+        "name": "Ticket sales close before people can buy at the door",
+        "description": "Unexpected or incorrectly configured closing times stop ticket sales while organisers still expect to sell tickets, leaving prospective attendees unable to purchase.",
+        "audience": "both",
+        "review_ids": [
+          "R19",
+          "R39"
+        ],
+        "quotes": [
+          {
+            "review_id": "R19",
+            "text": "At the moment to open the door. The tickets wasn’t working"
+          },
+          {
+            "review_id": "R39",
+            "text": "I have set my event to start at 7PM it ended my ticket sales at 7AM?!!"
+          }
+        ],
+        "churn_signals": [],
+        "roadmap_item": {
+          "title": "Warn when ticket sales are scheduled to close before the event starts",
+          "rationale": "Show the sales closing time alongside the event start time and require confirmation of an early cutoff, helping organisers catch unintended settings before buyers are blocked.",
+          "metric": "Rate of early sales closures followed by an organiser reopening sales on the event date."
+        }
+      },
+      {
+        "name": "I can't see all my existing events or drafts",
+        "description": "Organisers cannot locate previously created events or drafts in the app, making it difficult to resume work or manage their full event portfolio.",
+        "audience": "organiser",
+        "review_ids": [
+          "R20",
+          "R34"
+        ],
+        "quotes": [
+          {
+            "review_id": "R20",
+            "text": "What good is this if I can’t see ALL my events."
+          },
+          {
+            "review_id": "R34",
+            "text": "I cannot believe this hap came access the draft event you created.  Only create new ones."
+          }
+        ],
+        "churn_signals": [
+          {
+            "review_id": "R34",
+            "text": "I am gong back the PC version."
+          }
+        ],
+        "roadmap_item": {
+          "title": "Add an All Events view with a Drafts filter",
+          "rationale": "Make existing published and draft events accessible from a searchable event list associated with the organiser's account.",
+          "metric": "Success rate for locating and opening an existing event or draft on mobile."
+        }
+      },
+      {
+        "name": "There's no way to get a ticket link to share",
+        "description": "Organisers cannot find a direct option on the event or organiser page to copy and distribute a link to prospective attendees.",
+        "audience": "organiser",
+        "review_ids": [
+          "R22",
+          "R37",
+          "R48"
+        ],
+        "quotes": [
+          {
+            "review_id": "R22",
+            "text": "There isn’t any way to share the ticket link directly from the organizers page."
+          },
+          {
+            "review_id": "R37",
+            "text": "Cannot get a link to the event to share with people. No such option."
+          },
+          {
+            "review_id": "R48",
+            "text": "You can’t edit events, share them, manage publishing, or do anything an event organizer would need to do."
+          }
+        ],
+        "churn_signals": [],
+        "roadmap_item": {
+          "title": "Add Copy Ticket Link and Share actions to the event dashboard",
+          "rationale": "Give organisers immediate access to the public ticket URL and the device's native sharing options.",
+          "metric": "Successful ticket link copies or shares per event dashboard session."
+        }
+      },
+      {
+        "name": "I can't sign in, even after repeated attempts",
+        "description": "Organisers encounter stalled sign-in screens, organisation retrieval errors and authentication failures that prevent access to the app, including when preparing for an event.",
+        "audience": "organiser",
+        "review_ids": [
+          "R25",
+          "R41",
+          "R44"
+        ],
+        "quotes": [
+          {
+            "review_id": "R25",
+            "text": "Even after multiple attempts, it just stays on the sign in screen."
+          },
+          {
+            "review_id": "R41",
+            "text": "When I was trying to log in, it showed “error fetching the organizations”"
+          },
+          {
+            "review_id": "R44",
+            "text": "I am not being allowed to just log in with my email."
+          }
+        ],
+        "churn_signals": [],
+        "roadmap_item": {
+          "title": "Add sign-in recovery for stalled and failed authentication",
+          "rationale": "Detect stalled sign-in attempts, offer email authentication as a fallback and allow organisation retrieval to be retried without restarting authentication.",
+          "metric": "Successful dashboard access rate following a sign-in attempt."
+        }
+      },
+      {
+        "name": "Ticketing and payment errors are costing me sales",
+        "description": "Organisers report unreliable purchasing and payment processing, including checkout errors and duplicate charges, resulting in abandoned purchases, refunds and lost attendance.",
+        "audience": "both",
+        "review_ids": [
+          "R7",
+          "R30"
+        ],
+        "quotes": [
+          {
+            "review_id": "R7",
+            "text": "Customers are leaving and not buying because of the red banner that’s errored all week and payment issues."
+          },
+          {
+            "review_id": "R30",
+            "text": "Eventbrite has been charging double payments to my customers, resulting in thousands of dollars of refunds."
+          },
+          {
+            "review_id": "R30",
+            "text": "The ticketing module works occasionally, resulting in events that are only halfway full."
+          }
+        ],
+        "churn_signals": [
+          {
+            "review_id": "R7",
+            "text": "Will be going to ticket tailor next week."
+          }
+        ],
+        "roadmap_item": {
+          "title": "Make failed checkout attempts safely retryable",
+          "rationale": "Preserve the order and verify its payment status before allowing a retry, reducing abandoned purchases and preventing duplicate charges.",
+          "metric": "Rate of checkout sessions ending in a confirmed order without a duplicate charge."
+        }
+      },
+      {
+        "name": "My event funds haven't been released",
+        "description": "Organisers report that expected event proceeds have not reached them and that attempts to resolve the missing payment have been unsuccessful.",
+        "audience": "organiser",
+        "review_ids": [
+          "R28",
+          "R47"
+        ],
+        "quotes": [
+          {
+            "review_id": "R28",
+            "text": "Eventbrite hasn’t released my funds for my event."
+          },
+          {
+            "review_id": "R47",
+            "text": "No customer support. It’s all AI. Payment was never received."
+          }
+        ],
+        "churn_signals": [],
+        "roadmap_item": {
+          "title": "Add automatic escalation for overdue event payouts",
+          "rationale": "Detect payouts that have passed their expected release date, open a payment investigation and display its status to the organiser.",
+          "metric": "Median time from a missed payout date to confirmed payment."
+        }
+      },
+      {
+        "name": "AI support keeps sending me in circles",
+        "description": "Automated support repeats unhelpful responses or redirects organisers between chat and help articles without resolving their issues.",
+        "audience": "organiser",
+        "review_ids": [
+          "R26",
+          "R28",
+          "R47"
+        ],
+        "quotes": [
+          {
+            "review_id": "R26",
+            "text": "AI support is of no help whatsoever."
+          },
+          {
+            "review_id": "R28",
+            "text": "A once a day AI generated response daily for weeks."
+          },
+          {
+            "review_id": "R47",
+            "text": "Chat sends me in circle to the help article that tells me to chat for help."
+          }
+        ],
+        "churn_signals": [],
+        "roadmap_item": {
+          "title": "Offer human handoff when automated support repeats itself",
+          "rationale": "Detect repeated answers and unresolved chat sessions, then offer an agent handoff that includes the existing conversation.",
+          "metric": "Rate of unresolved support sessions that return organisers to previously visited help content."
+        }
+      },
+      {
+        "name": "I can't reach someone or get my issue escalated",
+        "description": "Organisers struggle to find a contact route or reach someone able to act on a complaint. Attempts to escalate can end without a resolution.",
+        "audience": "organiser",
+        "review_ids": [
+          "R16",
+          "R28",
+          "R46",
+          "R47"
+        ],
+        "quotes": [
+          {
+            "review_id": "R16",
+            "text": "I couldn’t find a way to do so so I decided to leave a review."
+          },
+          {
+            "review_id": "R46",
+            "text": "We called customer service and requested escalation on the matter."
+          },
+          {
+            "review_id": "R47",
+            "text": "I tried to chat and it refers me to their AI chat."
+          }
+        ],
+        "churn_signals": [
+          {
+            "review_id": "R16",
+            "text": "Not wanting to waste any more time I picked another event platform and got it done in Minutes with no problems."
+          },
+          {
+            "review_id": "R46",
+            "text": "We’re about to cease all business with Eventbrite."
+          }
+        ],
+        "roadmap_item": {
+          "title": "Add a direct contact and escalation form for organisers",
+          "rationale": "Provide a visible route to submit feedback or escalate an unresolved issue, with a case reference and a status organisers can track.",
+          "metric": "Share of escalation requests receiving a substantive human response within the support service target."
+        }
+      },
+      {
+        "name": "It's unclear how to get my event seen",
+        "description": "Organisers question how to improve event visibility or obtain the marketing assistance they expected from the platform.",
+        "audience": "organiser",
+        "review_ids": [
+          "R7",
+          "R17"
+        ],
+        "quotes": [
+          {
+            "review_id": "R7",
+            "text": "Was drawn in by the promise of marketing assistance, ease for customers to find us, simple ways to build. Yeah… that’s nonesense."
+          },
+          {
+            "review_id": "R17",
+            "text": "How do I get preference and get view faster"
+          }
+        ],
+        "churn_signals": [
+          {
+            "review_id": "R7",
+            "text": "Will be going to ticket tailor next week."
+          }
+        ],
+        "roadmap_item": {
+          "title": "Add an event visibility checklist to the promotion dashboard",
+          "rationale": "Show whether an event is discoverable, identify missing listing information and explain available promotion options without implying guaranteed placement.",
+          "metric": "Change in event discovery impressions after organisers complete recommended visibility actions."
+        }
+      }
+    ],
+    "sarcasm_flags": [
+      {
+        "review_id": "R2",
+        "reason": "The reference to having AI now is a sarcastic comparison with the inability to correct a basic sales setting."
+      },
+      {
+        "review_id": "R7",
+        "reason": "The opening description of promised marketing assistance and ease of use is undercut by a sarcastic dismissal. It should not be interpreted as praise."
+      },
+      {
+        "review_id": "R8",
+        "reason": "The low rating conflicts with text that simply describes being able to see orders, without expressing a complaint."
+      },
+      {
+        "review_id": "R13",
+        "reason": "The assertion that the interface was clearly not tested by humans is sarcastic criticism of its usability, not a literal claim about product testing."
+      }
+    ],
+    "off_topic_ids": [
+      "R14"
+    ]
+  },
+  "local_ids": {
+    "R1": "appstore:us:14906141615",
+    "R2": "appstore:us:14905272738",
+    "R3": "appstore:us:14897379973",
+    "R4": "appstore:us:14880011338",
+    "R5": "appstore:us:14775665955",
+    "R6": "appstore:us:14774970636",
+    "R7": "appstore:gb:14767874753",
+    "R8": "appstore:us:14758767067",
+    "R9": "appstore:us:14744422686",
+    "R10": "appstore:us:14724363706",
+    "R11": "appstore:us:14707754521",
+    "R12": "appstore:us:14697501423",
+    "R13": "appstore:gb:14676693194",
+    "R14": "appstore:us:14636846739",
+    "R15": "appstore:us:14626099647",
+    "R16": "appstore:us:14604739461",
+    "R17": "appstore:us:14539097248",
+    "R18": "appstore:gb:14529675521",
+    "R19": "appstore:us:14489907405",
+    "R20": "appstore:us:14449171202",
+    "R21": "appstore:us:14440882138",
+    "R22": "appstore:us:14331443082",
+    "R23": "appstore:us:14306010553",
+    "R24": "appstore:us:14293174582",
+    "R25": "appstore:us:14283320781",
+    "R26": "appstore:us:14282244072",
+    "R27": "appstore:us:14255066648",
+    "R28": "appstore:us:14229964200",
+    "R29": "appstore:us:13910984912",
+    "R30": "appstore:us:13834597985",
+    "R31": "appstore:us:13824273443",
+    "R32": "appstore:gb:13770440357",
+    "R33": "appstore:us:13712660732",
+    "R34": "appstore:us:13666667650",
+    "R35": "appstore:us:13619417394",
+    "R36": "appstore:us:13508347194",
+    "R37": "appstore:us:13503202175",
+    "R38": "appstore:us:13343116108",
+    "R39": "appstore:gb:13324847714",
+    "R40": "appstore:us:13231376570",
+    "R41": "appstore:us:13198409387",
+    "R42": "appstore:us:13155002093",
+    "R43": "appstore:us:13090223500",
+    "R44": "appstore:us:12951764249",
+    "R45": "appstore:us:12934979753",
+    "R46": "appstore:us:12931567659",
+    "R47": "appstore:us:12869003781",
+    "R48": "appstore:us:12847765242",
+    "R49": "appstore:us:12845072215",
+    "R50": "appstore:us:12811383682"
+  }
+}

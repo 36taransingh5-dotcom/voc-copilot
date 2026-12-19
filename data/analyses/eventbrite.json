@@ -1,0 +1,2028 @@
+{
+  "product": "eventbrite",
+  "name": "Eventbrite",
+  "model": "gpt-6.3-astra",
+  "run_at": "2026-12-18T23:21:56.173Z",
+  "segments": {
+    "attendee": {
+      "product": "eventbrite",
+      "segment": "attendee",
+      "app": "Eventbrite",
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "prompt_version": "v1",
+      "run_at": "2026-12-18T23:21:56.176Z",
+      "sample_size": 100,
+      "sample_review_ids": [
+        "appstore:us:14922053470",
+        "appstore:us:14921285675",
+        "appstore:us:14917209473",
+        "appstore:us:14912497193",
+        "appstore:us:14909071475",
+        "appstore:us:14908590044",
+        "appstore:us:14907861118",
+        "appstore:us:14906321037",
+        "appstore:us:14906169049",
+        "appstore:us:14906028707",
+        "appstore:us:14905819399",
+        "appstore:us:14904923402",
+        "appstore:us:14899980870",
+        "appstore:us:14899203839",
+        "appstore:us:14897118727",
+        "appstore:us:14894946360",
+        "appstore:us:14892767068",
+        "appstore:us:14889741809",
+        "appstore:us:14889655649",
+        "appstore:us:14888177314",
+        "appstore:us:14885361280",
+        "appstore:us:14882956988",
+        "appstore:us:14881909766",
+        "appstore:us:14880855021",
+        "appstore:us:14880793281",
+        "appstore:us:14873167314",
+        "appstore:us:14868352760",
+        "appstore:us:14868056786",
+        "appstore:us:14867933985",
+        "appstore:us:14867002013",
+        "appstore:us:14862524473",
+        "appstore:us:14861116761",
+        "appstore:us:14858888415",
+        "appstore:us:14858286080",
+        "appstore:us:14858202849",
+        "appstore:us:14855099308",
+        "appstore:us:14854240876",
+        "appstore:us:14852591562",
+        "appstore:us:14846752428",
+        "appstore:us:14843368824",
+        "appstore:us:14838843106",
+        "appstore:us:14835299426",
+        "appstore:us:14830355585",
+        "appstore:us:14828345946",
+        "appstore:us:14828215415",
+        "appstore:us:14825217227",
+        "appstore:us:14824832745",
+        "appstore:us:14824732561",
+        "appstore:us:14822915135",
+        "appstore:us:14818564467",
+        "appstore:us:14817842726",
+        "appstore:us:14812525226",
+        "appstore:us:14812332997",
+        "appstore:us:14811151294",
+        "appstore:us:14810856031",
+        "appstore:us:14810724020",
+        "appstore:us:14809233916",
+        "appstore:us:14807650062",
+        "appstore:us:14805567226",
+        "appstore:us:14804517086",
+        "appstore:us:14802043529",
+        "appstore:us:14799949375",
+        "appstore:us:14798594893",
+        "appstore:us:14793298055",
+        "appstore:us:14790891954",
+        "appstore:us:14788304103",
+        "appstore:us:14783669367",
+        "appstore:us:14782389794",
+        "appstore:us:14779961486",
+        "appstore:us:14779796061",
+        "appstore:us:14778303820",
+        "appstore:us:14776094294",
+        "appstore:us:14774121227",
+        "appstore:us:14774106900",
+        "appstore:us:14769966520",
+        "appstore:us:14760202028",
+        "appstore:us:14759149642",
+        "appstore:us:14756347386",
+        "appstore:us:14755969762",
+        "appstore:us:14754819376",
+        "appstore:us:14750785498",
+        "appstore:us:14746533395",
+        "appstore:us:14744574181",
+        "appstore:us:14740297108",
+        "appstore:us:14739922974",
+        "appstore:us:14736465318",
+        "appstore:us:14732107053",
+        "appstore:us:14731279497",
+        "appstore:us:14730490790",
+        "appstore:us:14729872584",
+        "appstore:us:14729768412",
+        "appstore:us:14728043639",
+        "appstore:us:14725840454",
+        "appstore:us:14725401910",
+        "appstore:us:14724878214",
+        "appstore:us:14723961232",
+        "appstore:us:14722621108",
+        "appstore:us:14720171540",
+        "appstore:us:14720096605",
+        "appstore:us:14716416085"
+      ],
+      "date_range": [
+        "2026-10-26",
+        "2026-12-16"
+      ],
+      "exclusions": {
+        "in_segment": 500,
+        "non_english": 7,
+        "empty": 0,
+        "beyond_sample": 393
+      },
+      "status": {
+        "ok": true,
+        "level": "ok",
+        "message": ""
+      },
+      "served_by": "gpt-6.3-astra",
+      "seconds": 60,
+      "usage": {
+        "input_tokens": 5364,
+        "output_tokens": 3202
+      },
+      "themes": [
+        {
+          "name": "I can’t find or open my tickets in the app",
+          "description": "Attendees struggle to retrieve tickets after registering or paying. Tickets may not appear in the app, and attendees resort to searching confirmation emails or other places to find them.",
+          "count": 7,
+          "sample_size": 100,
+          "share": 0.07,
+          "review_ids": [
+            "appstore:us:14904923402",
+            "appstore:us:14897118727",
+            "appstore:us:14881909766",
+            "appstore:us:14868352760",
+            "appstore:us:14810724020",
+            "appstore:us:14798594893",
+            "appstore:us:14769966520"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14881909766",
+              "text": "I can't locate my tickets",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14868352760",
+              "text": "it crashes and can't find my tickets. I then need to search for them but only through the email",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14769966520",
+              "text": "It's not intuitive for me to find my tickets and be able to log on to event",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Add a missing-ticket recovery option to the Tickets tab",
+            "rationale": "Let attendees retrieve an order using their purchase email and a secure verification link when their tickets are missing from the app.",
+            "metric": "Successful ticket retrieval rate among attendees who start ticket recovery"
+          },
+          "overlaps": [],
+          "audience": "attendee"
+        },
+        {
+          "name": "Too many ads and sales pitches around checkout",
+          "description": "Attendees encounter unwanted advertising, credit card solicitations and repeated upsells when completing or exiting a purchase.",
+          "count": 5,
+          "sample_size": 100,
+          "share": 0.05,
+          "review_ids": [
+            "appstore:us:14888177314",
+            "appstore:us:14858888415",
+            "appstore:us:14779961486",
+            "appstore:us:14729872584",
+            "appstore:us:14720096605"
+          ],
+          "avg_rating": 3.2,
+          "high_rating_count": 2,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14888177314",
+              "text": "Not a fan of the handful of businesses soliciting credit cards and such after purchasing tix as well",
+              "rating": 2,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14858888415",
+              "text": "Bunch of adds after ticket purchase. Please stop!",
+              "rating": 3,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14779961486",
+              "text": "I just wanna check out. I don't want three attempts to upsell me",
+              "rating": 3,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Remove interruptive promotional offers from checkout and order confirmation",
+            "rationale": "Send attendees directly to their confirmation and tickets without requiring them to dismiss unrelated sales offers.",
+            "metric": "Time from successful payment to ticket display"
+          },
+          "overlaps": [],
+          "audience": "attendee"
+        },
+        {
+          "name": "Tickets are being sold for events that don’t exist",
+          "description": "Attendees report fraudulent listings that collect ticket payments for nonexistent events or activities that would otherwise be free to attend.",
+          "count": 2,
+          "sample_size": 100,
+          "share": 0.02,
+          "review_ids": [
+            "appstore:us:14732107053",
+            "appstore:us:14728043639"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14732107053",
+              "text": "Eventbrite is filled with scammers promoting events that don't actually exist just to collect ticket fees",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14728043639",
+              "text": "When I arrived, there was no event. The hotel staff explicitly confirmed that no such event was taking place",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14728043639",
+              "text": "I paid for an event that apparently never existed",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Require venue confirmation for flagged paid event listings",
+            "rationale": "Route suspicious listings through a venue confirmation check before allowing ticket sales, reducing the opportunity to collect payments for fictitious events.",
+            "metric": "Rate of substantiated nonexistent-event reports per paid order"
+          },
+          "overlaps": [],
+          "audience": "attendee"
+        },
+        {
+          "name": "Scam reports go unanswered and ticket money isn’t refunded",
+          "description": "Attendees who report suspected event fraud say customer service provides no meaningful assistance and their refund claims remain unresolved.",
+          "count": 2,
+          "sample_size": 100,
+          "share": 0.02,
+          "review_ids": [
+            "appstore:us:14852591562",
+            "appstore:us:14728043639"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14852591562",
+              "text": "They have options to open up a claim but no one ever gets back to you!",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14728043639",
+              "text": "I reported this to Eventbrite, but received no meaningful assistance and have still not received a refund",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:us:14852591562",
+              "text": "An event scammed me and never refunded me my money"
+            },
+            {
+              "review_id": "appstore:us:14728043639",
+              "text": "I reported this to Eventbrite, but received no meaningful assistance and have still not received a refund"
+            }
+          ],
+          "churn_count": 2,
+          "roadmap_item": {
+            "title": "Add a trackable fraud-related refund claim",
+            "rationale": "Give attendees a dedicated claim flow with an acknowledgement, visible review status and a refund decision communicated directly to them.",
+            "metric": "Time from submission of a fraud-related refund claim to a communicated resolution"
+          },
+          "overlaps": [],
+          "audience": "attendee"
+        },
+        {
+          "name": "Notifications keep becoming unread after I clear them",
+          "description": "Notifications revert to unread shortly after attendees mark them as read. Deleting them also fails, leaving the notification badge visible.",
+          "count": 2,
+          "sample_size": 100,
+          "share": 0.02,
+          "review_ids": [
+            "appstore:us:14843368824",
+            "appstore:us:14828215415"
+          ],
+          "avg_rating": 2,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14843368824",
+              "text": "Can't delete notifications or mark them as read (they just go right back to unread)!",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14828215415",
+              "text": "I mark as read, but seconds later become unread and unable to delete",
+              "rating": 3,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14828215415",
+              "text": "Makes my notification bubble never disappear which is very frustrating",
+              "rating": 3,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Fix notification read and deletion state synchronisation",
+            "rationale": "Persist notification changes and prevent background refreshes from restoring stale unread states or deleted notifications.",
+            "metric": "Rate of cleared notifications reverting to unread after synchronisation"
+          },
+          "overlaps": [],
+          "audience": "attendee"
+        },
+        {
+          "name": "I can’t save my tickets to Apple Wallet",
+          "description": "Attendees cannot find a working way to save tickets to Apple Wallet. The available download option can also leave them viewing a PDF without an obvious way to save it.",
+          "count": 2,
+          "sample_size": 100,
+          "share": 0.02,
+          "review_ids": [
+            "appstore:us:14868352760",
+            "appstore:us:14790891954"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14868352760",
+              "text": "No clear way to download them to my wallet but it says there is",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14790891954",
+              "text": "unlike every other ticket app in the universe, this one has no support for Apple wallet",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14790891954",
+              "text": "all it does is open a web view with a PDF for the tickets with no way to save it",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Put a working Add to Apple Wallet button on eligible tickets",
+            "rationale": "Make the wallet action directly accessible from ticket details and explain when a ticket is ineligible rather than leaving attendees to search for a download option.",
+            "metric": "Successful wallet additions per eligible ticket viewed on iOS"
+          },
+          "overlaps": [],
+          "audience": "attendee"
+        },
+        {
+          "name": "I can’t reset my password in the app",
+          "description": "The password reset process freezes or cannot be completed in the app, forcing attendees onto the website and potentially blocking ticket purchases.",
+          "count": 2,
+          "sample_size": 100,
+          "share": 0.02,
+          "review_ids": [
+            "appstore:us:14880855021",
+            "appstore:us:14759149642"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14880855021",
+              "text": "Keeps Freezing When Try to Reset PW",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14759149642",
+              "text": "I can't actually CHANGE it in the app",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14759149642",
+              "text": "I had to go to a computer, navigate to the website, change my password",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Repair the in-app password reset flow",
+            "rationale": "Allow attendees to complete both voluntary and mandatory password changes without switching devices, with recoverable errors if the reset fails.",
+            "metric": "In-app password reset completion rate"
+          },
+          "overlaps": [],
+          "audience": "attendee"
+        },
+        {
+          "name": "Search doesn’t find the events I’m looking for",
+          "description": "Attendees struggle to locate specific events through search. Irrelevant results and broken event links can force them to look elsewhere for the correct listing.",
+          "count": 2,
+          "sample_size": 100,
+          "share": 0.02,
+          "review_ids": [
+            "appstore:us:14899203839",
+            "appstore:us:14817842726"
+          ],
+          "avg_rating": 1.5,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14899203839",
+              "text": "The search is trash, I've tried to search for 3 very specific events, and the results came up random",
+              "rating": 2,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14899203839",
+              "text": "I had to go to another website, click on the organizers direct link to find the event on eventbrite",
+              "rating": 2,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14817842726",
+              "text": "Search functionality is terrible, deep linking doesn't work",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Prioritise exact event-title matches in search",
+            "rationale": "Rank matching event titles above loosely related recommendations so attendees who already know the event name can find its listing directly.",
+            "metric": "Successful event-detail opens following exact-title searches"
+          },
+          "overlaps": [],
+          "audience": "attendee"
+        }
+      ],
+      "sarcasm_flags": [
+        {
+          "review_id": "appstore:us:14922053470",
+          "reason": "The rhetorical question about wanting zero tickets mocks the default ticket quantity."
+        },
+        {
+          "review_id": "appstore:us:14897118727",
+          "reason": "The suggestion to put the attendee on an endless loop is sarcastic criticism of ticket retrieval."
+        },
+        {
+          "review_id": "appstore:us:14868352760",
+          "reason": "The reviewer mocks the app’s positive ratings and uses a derisive variation of the product name."
+        },
+        {
+          "review_id": "appstore:us:14835299426",
+          "reason": "The comparison with other ticket apps ends in a sarcastic observation about Eventbrite being slower."
+        },
+        {
+          "review_id": "appstore:us:14809233916",
+          "reason": "The closing remark about the experience being a joke sarcastically conveys frustration with being unable to enter the event."
+        },
+        {
+          "review_id": "appstore:us:14790891954",
+          "reason": "The exaggerated comparison with every other ticket app mocks the apparent lack of wallet support."
+        },
+        {
+          "review_id": "appstore:us:14788304103",
+          "reason": "The highest rating contradicts the title and the explicit statement that Eventbrite does not work."
+        },
+        {
+          "review_id": "appstore:us:14769966520",
+          "reason": "The reviewer uses self-deprecating sarcasm to express how difficult ticket access is to understand."
+        },
+        {
+          "review_id": "appstore:us:14759149642",
+          "reason": "The reviewer sarcastically suggests the password needs to be complicated enough to forget while waiting in line."
+        },
+        {
+          "review_id": "appstore:us:14729872584",
+          "reason": "The favourable rating accompanies an exclusively negative complaint about excessive advertising."
+        },
+        {
+          "review_id": "appstore:us:14720096605",
+          "reason": "The favourable rating contrasts with an entirely negative assessment of the introduction of ads."
+        }
+      ],
+      "off_topic_ids": [
+        "appstore:us:14894946360",
+        "appstore:us:14882956988",
+        "appstore:us:14861116761",
+        "appstore:us:14824832745",
+        "appstore:us:14822915135",
+        "appstore:us:14810856031",
+        "appstore:us:14750785498",
+        "appstore:us:14720171540"
+      ],
+      "guardrail_log": {
+        "unknown_review_ids": 0,
+        "quotes_total": 23,
+        "quotes_verbatim": 23,
+        "quotes_dropped_not_verbatim": [],
+        "quotes_dropped_wrong_theme": 0,
+        "churn_total": 2,
+        "churn_verbatim": 2,
+        "themes_proposed": 8,
+        "themes_dropped": []
+      },
+      "raw": {
+        "themes": [
+          {
+            "name": "I can’t find or open my tickets in the app",
+            "description": "Attendees struggle to retrieve tickets after registering or paying. Tickets may not appear in the app, and attendees resort to searching confirmation emails or other places to find them.",
+            "audience": "attendee",
+            "review_ids": [
+              "R12",
+              "R15",
+              "R23",
+              "R27",
+              "R56",
+              "R63",
+              "R75"
+            ],
+            "quotes": [
+              {
+                "review_id": "R23",
+                "text": "I can’t locate my tickets."
+              },
+              {
+                "review_id": "R27",
+                "text": "it crashes and can’t find my tickets. I then need to search for them but only through the email."
+              },
+              {
+                "review_id": "R75",
+                "text": "It’s not intuitive for me to find my tickets and be able to log on to event."
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Add a missing-ticket recovery option to the Tickets tab",
+              "rationale": "Let attendees retrieve an order using their purchase email and a secure verification link when their tickets are missing from the app.",
+              "metric": "Successful ticket retrieval rate among attendees who start ticket recovery"
+            }
+          },
+          {
+            "name": "Too many ads and sales pitches around checkout",
+            "description": "Attendees encounter unwanted advertising, credit card solicitations and repeated upsells when completing or exiting a purchase.",
+            "audience": "attendee",
+            "review_ids": [
+              "R20",
+              "R33",
+              "R69",
+              "R90",
+              "R99"
+            ],
+            "quotes": [
+              {
+                "review_id": "R20",
+                "text": "Not a fan of the handful of businesses soliciting credit cards and such after purchasing tix as well."
+              },
+              {
+                "review_id": "R33",
+                "text": "Bunch of adds after ticket purchase. Please stop!"
+              },
+              {
+                "review_id": "R69",
+                "text": "I just wanna check out. I don’t want three attempts to upsell me."
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Remove interruptive promotional offers from checkout and order confirmation",
+              "rationale": "Send attendees directly to their confirmation and tickets without requiring them to dismiss unrelated sales offers.",
+              "metric": "Time from successful payment to ticket display"
+            }
+          },
+          {
+            "name": "Tickets are being sold for events that don’t exist",
+            "description": "Attendees report fraudulent listings that collect ticket payments for nonexistent events or activities that would otherwise be free to attend.",
+            "audience": "attendee",
+            "review_ids": [
+              "R87",
+              "R92"
+            ],
+            "quotes": [
+              {
+                "review_id": "R87",
+                "text": "Eventbrite is filled with scammers promoting events that don’t actually exist just to collect ticket fees"
+              },
+              {
+                "review_id": "R92",
+                "text": "When I arrived, there was no event. The hotel staff explicitly confirmed that no such event was taking place."
+              },
+              {
+                "review_id": "R92",
+                "text": "I paid for an event that apparently never existed."
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Require venue confirmation for flagged paid event listings",
+              "rationale": "Route suspicious listings through a venue confirmation check before allowing ticket sales, reducing the opportunity to collect payments for fictitious events.",
+              "metric": "Rate of substantiated nonexistent-event reports per paid order"
+            }
+          },
+          {
+            "name": "Scam reports go unanswered and ticket money isn’t refunded",
+            "description": "Attendees who report suspected event fraud say customer service provides no meaningful assistance and their refund claims remain unresolved.",
+            "audience": "attendee",
+            "review_ids": [
+              "R38",
+              "R92"
+            ],
+            "quotes": [
+              {
+                "review_id": "R38",
+                "text": "They have options to open up a claim but no one ever gets back to you!"
+              },
+              {
+                "review_id": "R92",
+                "text": "I reported this to Eventbrite, but received no meaningful assistance and have still not received a refund."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R38",
+                "text": "An event scammed me and never refunded me my money"
+              },
+              {
+                "review_id": "R92",
+                "text": "I reported this to Eventbrite, but received no meaningful assistance and have still not received a refund."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Add a trackable fraud-related refund claim",
+              "rationale": "Give attendees a dedicated claim flow with an acknowledgement, visible review status and a refund decision communicated directly to them.",
+              "metric": "Time from submission of a fraud-related refund claim to a communicated resolution"
+            }
+          },
+          {
+            "name": "Notifications keep becoming unread after I clear them",
+            "description": "Notifications revert to unread shortly after attendees mark them as read. Deleting them also fails, leaving the notification badge visible.",
+            "audience": "attendee",
+            "review_ids": [
+              "R40",
+              "R45"
+            ],
+            "quotes": [
+              {
+                "review_id": "R40",
+                "text": "Can’t delete notifications or mark them as read (they just go right back to unread)!"
+              },
+              {
+                "review_id": "R45",
+                "text": "I mark as read, but seconds later become unread and unable to delete."
+              },
+              {
+                "review_id": "R45",
+                "text": "Makes my notification bubble never disappear which is very frustrating."
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Fix notification read and deletion state synchronisation",
+              "rationale": "Persist notification changes and prevent background refreshes from restoring stale unread states or deleted notifications.",
+              "metric": "Rate of cleared notifications reverting to unread after synchronisation"
+            }
+          },
+          {
+            "name": "I can’t save my tickets to Apple Wallet",
+            "description": "Attendees cannot find a working way to save tickets to Apple Wallet. The available download option can also leave them viewing a PDF without an obvious way to save it.",
+            "audience": "attendee",
+            "review_ids": [
+              "R27",
+              "R65"
+            ],
+            "quotes": [
+              {
+                "review_id": "R27",
+                "text": "No clear way to download them to my wallet but it says there is."
+              },
+              {
+                "review_id": "R65",
+                "text": "unlike every other ticket app in the universe, this one has no support for Apple wallet."
+              },
+              {
+                "review_id": "R65",
+                "text": "all it does is open a web view with a PDF for the tickets with no way to save it"
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Put a working Add to Apple Wallet button on eligible tickets",
+              "rationale": "Make the wallet action directly accessible from ticket details and explain when a ticket is ineligible rather than leaving attendees to search for a download option.",
+              "metric": "Successful wallet additions per eligible ticket viewed on iOS"
+            }
+          },
+          {
+            "name": "I can’t reset my password in the app",
+            "description": "The password reset process freezes or cannot be completed in the app, forcing attendees onto the website and potentially blocking ticket purchases.",
+            "audience": "attendee",
+            "review_ids": [
+              "R24",
+              "R77"
+            ],
+            "quotes": [
+              {
+                "review_id": "R24",
+                "text": "Keeps Freezing When Try to Reset PW"
+              },
+              {
+                "review_id": "R77",
+                "text": "I can’t actually CHANGE it in the app."
+              },
+              {
+                "review_id": "R77",
+                "text": "I had to go to a computer, navigate to the website, change my password"
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Repair the in-app password reset flow",
+              "rationale": "Allow attendees to complete both voluntary and mandatory password changes without switching devices, with recoverable errors if the reset fails.",
+              "metric": "In-app password reset completion rate"
+            }
+          },
+          {
+            "name": "Search doesn’t find the events I’m looking for",
+            "description": "Attendees struggle to locate specific events through search. Irrelevant results and broken event links can force them to look elsewhere for the correct listing.",
+            "audience": "attendee",
+            "review_ids": [
+              "R14",
+              "R51"
+            ],
+            "quotes": [
+              {
+                "review_id": "R14",
+                "text": "The search is trash, I’ve tried to search for 3 very specific events, and the results came up random."
+              },
+              {
+                "review_id": "R14",
+                "text": "I had to go to another website, click on the organizers direct link to find the event on eventbrite."
+              },
+              {
+                "review_id": "R51",
+                "text": "Search functionality is terrible, deep linking doesn’t work"
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Prioritise exact event-title matches in search",
+              "rationale": "Rank matching event titles above loosely related recommendations so attendees who already know the event name can find its listing directly.",
+              "metric": "Successful event-detail opens following exact-title searches"
+            }
+          }
+        ],
+        "sarcasm_flags": [
+          {
+            "review_id": "R1",
+            "reason": "The rhetorical question about wanting zero tickets mocks the default ticket quantity."
+          },
+          {
+            "review_id": "R15",
+            "reason": "The suggestion to put the attendee on an endless loop is sarcastic criticism of ticket retrieval."
+          },
+          {
+            "review_id": "R27",
+            "reason": "The reviewer mocks the app’s positive ratings and uses a derisive variation of the product name."
+          },
+          {
+            "review_id": "R42",
+            "reason": "The comparison with other ticket apps ends in a sarcastic observation about Eventbrite being slower."
+          },
+          {
+            "review_id": "R57",
+            "reason": "The closing remark about the experience being a joke sarcastically conveys frustration with being unable to enter the event."
+          },
+          {
+            "review_id": "R65",
+            "reason": "The exaggerated comparison with every other ticket app mocks the apparent lack of wallet support."
+          },
+          {
+            "review_id": "R66",
+            "reason": "The highest rating contradicts the title and the explicit statement that Eventbrite does not work."
+          },
+          {
+            "review_id": "R75",
+            "reason": "The reviewer uses self-deprecating sarcasm to express how difficult ticket access is to understand."
+          },
+          {
+            "review_id": "R77",
+            "reason": "The reviewer sarcastically suggests the password needs to be complicated enough to forget while waiting in line."
+          },
+          {
+            "review_id": "R90",
+            "reason": "The favourable rating accompanies an exclusively negative complaint about excessive advertising."
+          },
+          {
+            "review_id": "R99",
+            "reason": "The favourable rating contrasts with an entirely negative assessment of the introduction of ads."
+          }
+        ],
+        "off_topic_ids": [
+          "R16",
+          "R22",
+          "R32",
+          "R47",
+          "R49",
+          "R55",
+          "R81",
+          "R98"
+        ]
+      },
+      "local_ids": {
+        "R1": "appstore:us:14922053470",
+        "R2": "appstore:us:14921285675",
+        "R3": "appstore:us:14917209473",
+        "R4": "appstore:us:14912497193",
+        "R5": "appstore:us:14909071475",
+        "R6": "appstore:us:14908590044",
+        "R7": "appstore:us:14907861118",
+        "R8": "appstore:us:14906321037",
+        "R9": "appstore:us:14906169049",
+        "R10": "appstore:us:14906028707",
+        "R11": "appstore:us:14905819399",
+        "R12": "appstore:us:14904923402",
+        "R13": "appstore:us:14899980870",
+        "R14": "appstore:us:14899203839",
+        "R15": "appstore:us:14897118727",
+        "R16": "appstore:us:14894946360",
+        "R17": "appstore:us:14892767068",
+        "R18": "appstore:us:14889741809",
+        "R19": "appstore:us:14889655649",
+        "R20": "appstore:us:14888177314",
+        "R21": "appstore:us:14885361280",
+        "R22": "appstore:us:14882956988",
+        "R23": "appstore:us:14881909766",
+        "R24": "appstore:us:14880855021",
+        "R25": "appstore:us:14880793281",
+        "R26": "appstore:us:14873167314",
+        "R27": "appstore:us:14868352760",
+        "R28": "appstore:us:14868056786",
+        "R29": "appstore:us:14867933985",
+        "R30": "appstore:us:14867002013",
+        "R31": "appstore:us:14862524473",
+        "R32": "appstore:us:14861116761",
+        "R33": "appstore:us:14858888415",
+        "R34": "appstore:us:14858286080",
+        "R35": "appstore:us:14858202849",
+        "R36": "appstore:us:14855099308",
+        "R37": "appstore:us:14854240876",
+        "R38": "appstore:us:14852591562",
+        "R39": "appstore:us:14846752428",
+        "R40": "appstore:us:14843368824",
+        "R41": "appstore:us:14838843106",
+        "R42": "appstore:us:14835299426",
+        "R43": "appstore:us:14830355585",
+        "R44": "appstore:us:14828345946",
+        "R45": "appstore:us:14828215415",
+        "R46": "appstore:us:14825217227",
+        "R47": "appstore:us:14824832745",
+        "R48": "appstore:us:14824732561",
+        "R49": "appstore:us:14822915135",
+        "R50": "appstore:us:14818564467",
+        "R51": "appstore:us:14817842726",
+        "R52": "appstore:us:14812525226",
+        "R53": "appstore:us:14812332997",
+        "R54": "appstore:us:14811151294",
+        "R55": "appstore:us:14810856031",
+        "R56": "appstore:us:14810724020",
+        "R57": "appstore:us:14809233916",
+        "R58": "appstore:us:14807650062",
+        "R59": "appstore:us:14805567226",
+        "R60": "appstore:us:14804517086",
+        "R61": "appstore:us:14802043529",
+        "R62": "appstore:us:14799949375",
+        "R63": "appstore:us:14798594893",
+        "R64": "appstore:us:14793298055",
+        "R65": "appstore:us:14790891954",
+        "R66": "appstore:us:14788304103",
+        "R67": "appstore:us:14783669367",
+        "R68": "appstore:us:14782389794",
+        "R69": "appstore:us:14779961486",
+        "R70": "appstore:us:14779796061",
+        "R71": "appstore:us:14778303820",
+        "R72": "appstore:us:14776094294",
+        "R73": "appstore:us:14774121227",
+        "R74": "appstore:us:14774106900",
+        "R75": "appstore:us:14769966520",
+        "R76": "appstore:us:14760202028",
+        "R77": "appstore:us:14759149642",
+        "R78": "appstore:us:14756347386",
+        "R79": "appstore:us:14755969762",
+        "R80": "appstore:us:14754819376",
+        "R81": "appstore:us:14750785498",
+        "R82": "appstore:us:14746533395",
+        "R83": "appstore:us:14744574181",
+        "R84": "appstore:us:14740297108",
+        "R85": "appstore:us:14739922974",
+        "R86": "appstore:us:14736465318",
+        "R87": "appstore:us:14732107053",
+        "R88": "appstore:us:14731279497",
+        "R89": "appstore:us:14730490790",
+        "R90": "appstore:us:14729872584",
+        "R91": "appstore:us:14729768412",
+        "R92": "appstore:us:14728043639",
+        "R93": "appstore:us:14725840454",
+        "R94": "appstore:us:14725401910",
+        "R95": "appstore:us:14724878214",
+        "R96": "appstore:us:14723961232",
+        "R97": "appstore:us:14722621108",
+        "R98": "appstore:us:14720171540",
+        "R99": "appstore:us:14720096605",
+        "R100": "appstore:us:14716416085"
+      }
+    },
+    "organiser": {
+      "product": "eventbrite",
+      "segment": "organiser",
+      "app": "Eventbrite Organiser",
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "prompt_version": "v1",
+      "run_at": "2026-12-18T23:22:55.758Z",
+      "sample_size": 100,
+      "sample_review_ids": [
+        "appstore:us:14906141615",
+        "appstore:us:14905272738",
+        "appstore:us:14897379973",
+        "appstore:us:14880011338",
+        "appstore:us:14775665955",
+        "appstore:us:14774970636",
+        "appstore:gb:14767874753",
+        "appstore:us:14758767067",
+        "appstore:us:14744422686",
+        "appstore:us:14724363706",
+        "appstore:us:14707754521",
+        "appstore:us:14697501423",
+        "appstore:gb:14676693194",
+        "appstore:us:14636846739",
+        "appstore:us:14626099647",
+        "appstore:us:14604739461",
+        "appstore:us:14539097248",
+        "appstore:gb:14529675521",
+        "appstore:us:14489907405",
+        "appstore:us:14449171202",
+        "appstore:us:14440882138",
+        "appstore:us:14331443082",
+        "appstore:us:14306010553",
+        "appstore:us:14293174582",
+        "appstore:us:14283320781",
+        "appstore:us:14282244072",
+        "appstore:us:14255066648",
+        "appstore:us:14229964200",
+        "appstore:us:13910984912",
+        "appstore:us:13834597985",
+        "appstore:us:13824273443",
+        "appstore:gb:13770440357",
+        "appstore:us:13712660732",
+        "appstore:us:13666667650",
+        "appstore:us:13619417394",
+        "appstore:us:13508347194",
+        "appstore:us:13503202175",
+        "appstore:us:13343116108",
+        "appstore:gb:13324847714",
+        "appstore:us:13231376570",
+        "appstore:us:13198409387",
+        "appstore:us:13155002093",
+        "appstore:us:13090223500",
+        "appstore:us:12951764249",
+        "appstore:us:12934979753",
+        "appstore:us:12931567659",
+        "appstore:us:12869003781",
+        "appstore:us:12847765242",
+        "appstore:us:12845072215",
+        "appstore:us:12811383682",
+        "appstore:us:12767465864",
+        "appstore:us:12651380476",
+        "appstore:us:12649783937",
+        "appstore:us:12646541072",
+        "appstore:us:12637071355",
+        "appstore:us:12627000032",
+        "appstore:us:12586411222",
+        "appstore:gb:12504259934",
+        "appstore:gb:12470064576",
+        "appstore:us:12451857087",
+        "appstore:us:12347758600",
+        "appstore:us:12325358852",
+        "appstore:us:12213584533",
+        "appstore:gb:12207133385",
+        "appstore:us:12192469381",
+        "appstore:us:12188067930",
+        "appstore:us:12173581080",
+        "appstore:us:12164852274",
+        "appstore:gb:12151460360",
+        "appstore:us:12144813896",
+        "appstore:us:12138629995",
+        "appstore:gb:12118968626",
+        "appstore:us:12099492872",
+        "appstore:gb:11924151904",
+        "appstore:gb:11920685467",
+        "appstore:us:11910346986",
+        "appstore:gb:11904357863",
+        "appstore:us:11869797672",
+        "appstore:gb:11860157267",
+        "appstore:us:11821317609",
+        "appstore:us:11802438085",
+        "appstore:us:11790271078",
+        "appstore:us:11757140403",
+        "appstore:us:11746098654",
+        "appstore:us:11724160935",
+        "appstore:us:11710625928",
+        "appstore:us:11661782311",
+        "appstore:gb:11590243397",
+        "appstore:us:11563108401",
+        "appstore:gb:11562692237",
+        "appstore:us:11561218009",
+        "appstore:us:11556733367",
+        "appstore:us:11536945069",
+        "appstore:us:11527292501",
+        "appstore:us:11511280296",
+        "appstore:us:11506835787",
+        "appstore:gb:11496484049",
+        "appstore:us:11482421577",
+        "appstore:us:11454732426",
+        "appstore:us:11428991712"
+      ],
+      "date_range": [
+        "2024-06-27",
+        "2026-12-12"
+      ],
+      "exclusions": {
+        "in_segment": 513,
+        "non_english": 1,
+        "empty": 0,
+        "beyond_sample": 412
+      },
+      "status": {
+        "ok": true,
+        "level": "ok",
+        "message": ""
+      },
+      "served_by": "gpt-6.3-astra",
+      "seconds": 58,
+      "usage": {
+        "input_tokens": 6463,
+        "output_tokens": 3425
+      },
+      "themes": [
+        {
+          "name": "I can’t edit my event or change ticket settings from the app",
+          "description": "Organisers struggle to update published listings, change ticket availability or correct sales times from their phones. Some have to return to a desktop, even when ticket sales have stopped unexpectedly.",
+          "count": 17,
+          "sample_size": 100,
+          "share": 0.17,
+          "review_ids": [
+            "appstore:us:14906141615",
+            "appstore:us:14905272738",
+            "appstore:us:14880011338",
+            "appstore:gb:14767874753",
+            "appstore:us:14489907405",
+            "appstore:us:13910984912",
+            "appstore:us:13619417394",
+            "appstore:gb:13324847714",
+            "appstore:us:12847765242",
+            "appstore:us:12325358852",
+            "appstore:gb:11860157267",
+            "appstore:us:11802438085",
+            "appstore:us:11790271078",
+            "appstore:us:11710625928",
+            "appstore:us:11556733367",
+            "appstore:us:11511280296",
+            "appstore:us:11428991712"
+          ],
+          "avg_rating": 1.7058823529411764,
+          "high_rating_count": 2,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14906141615",
+              "text": "I can't change my listings without my desktop, I can't find how to modify the number of tickets available",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14489907405",
+              "text": "The tickets wasn't working and i couldn't reset the time to continue with the ticked sales",
+              "rating": 3,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:12847765242",
+              "text": "You can't edit events, share them, manage publishing, or do anything an event organizer would need to do",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:gb:14767874753",
+              "text": "Will be going to ticket tailor next week"
+            }
+          ],
+          "churn_count": 1,
+          "roadmap_item": {
+            "title": "Add an Edit event action to the mobile event dashboard",
+            "rationale": "Let organisers update listing details, ticket quantities and sales windows without leaving the app. Show the effective sales window before saving so organisers can catch timing mistakes.",
+            "metric": "Successful mobile event edits as a share of edit attempts"
+          },
+          "overlaps": [],
+          "audience": "organiser"
+        },
+        {
+          "name": "I can’t find my events or see them all at a glance",
+          "description": "Organisers cannot reliably locate existing or draft events, switch away from an old event or compare upcoming dates. Dashboard navigation makes managing an event series particularly cumbersome.",
+          "count": 11,
+          "sample_size": 100,
+          "share": 0.11,
+          "review_ids": [
+            "appstore:us:14449171202",
+            "appstore:us:14293174582",
+            "appstore:us:13666667650",
+            "appstore:us:12637071355",
+            "appstore:gb:12504259934",
+            "appstore:us:12325358852",
+            "appstore:us:12173581080",
+            "appstore:us:11790271078",
+            "appstore:us:11746098654",
+            "appstore:us:11724160935",
+            "appstore:gb:11562692237"
+          ],
+          "avg_rating": 1.3636363636363635,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:12637071355",
+              "text": "Now when I open the organizer app it doesn't show my events",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:11746098654",
+              "text": "I don't like that you can't view all upcoming events at once anymore",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:gb:12504259934",
+              "text": "Seems locked on one old event. No clear way to navigate away from it",
+              "rating": 2,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:us:13666667650",
+              "text": "I am gong back the PC version"
+            }
+          ],
+          "churn_count": 1,
+          "roadmap_item": {
+            "title": "Restore an All events overview with a persistent event switcher",
+            "rationale": "Show upcoming events, drafts and recurring dates in a searchable list with sales status. Keep the list accessible from individual event screens.",
+            "metric": "Median time from opening the app to reaching the intended event dashboard"
+          },
+          "overlaps": [],
+          "audience": "organiser"
+        },
+        {
+          "name": "I can’t find or share a working link to my event",
+          "description": "Organisers cannot easily retrieve a ticket URL or share an event directly from the app. A copied link can also fail to open the promoted event, undermining promotion.",
+          "count": 10,
+          "sample_size": 100,
+          "share": 0.1,
+          "review_ids": [
+            "appstore:us:14331443082",
+            "appstore:us:13503202175",
+            "appstore:us:12847765242",
+            "appstore:us:12627000032",
+            "appstore:us:12325358852",
+            "appstore:us:12192469381",
+            "appstore:us:12173581080",
+            "appstore:gb:11860157267",
+            "appstore:us:11790271078",
+            "appstore:us:11556733367"
+          ],
+          "avg_rating": 1.4,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14331443082",
+              "text": "There isn't any way to share the ticket link directly from the organizers page",
+              "rating": 2,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:12627000032",
+              "text": "It's not easy to share or even find your ticket link",
+              "rating": 3,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:12192469381",
+              "text": "I copy and share the link to an online event we are promoting, and the link doesn't work",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Add a visible Share event button with a verified public URL",
+            "rationale": "Place copy-link and native sharing actions on the event dashboard. Verify that the URL resolves to the intended event before offering it for sharing.",
+            "metric": "Share attempts that produce a valid event URL and complete a copy or share action"
+          },
+          "overlaps": [],
+          "audience": "organiser"
+        },
+        {
+          "name": "Creating an event is confusing or sends me out of the app",
+          "description": "Organisers have difficulty finding their way through event creation. Some cannot create an event natively, are redirected to a browser or get stuck trying to save their work.",
+          "count": 9,
+          "sample_size": 100,
+          "share": 0.09,
+          "review_ids": [
+            "appstore:gb:14767874753",
+            "appstore:us:14604739461",
+            "appstore:us:13619417394",
+            "appstore:us:13090223500",
+            "appstore:us:12767465864",
+            "appstore:us:12637071355",
+            "appstore:us:12099492872",
+            "appstore:us:11869797672",
+            "appstore:gb:11590243397"
+          ],
+          "avg_rating": 1.7777777777777777,
+          "high_rating_count": 1,
+          "quotes": [
+            {
+              "review_id": "appstore:us:12637071355",
+              "text": "to create an event, it opened a link to my browser - nothing was done on the app",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14604739461",
+              "text": "Every time I completed entering the detail details for my event it got stuck saving",
+              "rating": 3,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:11869797672",
+              "text": "Its not easy to figure out how to see and work with setting up an event",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:gb:14767874753",
+              "text": "Will be going to ticket tailor next week"
+            },
+            {
+              "review_id": "appstore:us:14604739461",
+              "text": "I picked another event platform and got it done in Minutes with no problems"
+            }
+          ],
+          "churn_count": 2,
+          "roadmap_item": {
+            "title": "Ship a guided in-app event creation flow with draft autosave",
+            "rationale": "Give organisers a clear path through the essential event fields, preserve their progress and make save failures recoverable without re-entering details.",
+            "metric": "Event creation starts that result in a successfully saved event"
+          },
+          "overlaps": [],
+          "audience": "organiser"
+        },
+        {
+          "name": "I can’t get past automated help or reach someone who can resolve my issue",
+          "description": "Organisers are caught in automated chat and help-article loops, cannot find a contact route or wait for replies that do not resolve urgent account, payout and refund issues.",
+          "count": 9,
+          "sample_size": 100,
+          "share": 0.09,
+          "review_ids": [
+            "appstore:us:14604739461",
+            "appstore:us:14282244072",
+            "appstore:us:14229964200",
+            "appstore:us:12931567659",
+            "appstore:us:12869003781",
+            "appstore:us:12649783937",
+            "appstore:us:12347758600",
+            "appstore:us:12164852274",
+            "appstore:us:11506835787"
+          ],
+          "avg_rating": 1.2222222222222223,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:12869003781",
+              "text": "Chat sends me in circle to the help article that tells me to chat for help",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:11506835787",
+              "text": "I needed help with refunding customers and there is no live assistance",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:12347758600",
+              "text": "I have reached out and it's been 3 weeks and haven't received any response to get this worked on",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:us:12931567659",
+              "text": "We're about to cease all business with Eventbrite"
+            },
+            {
+              "review_id": "appstore:us:12649783937",
+              "text": "I'll never use again"
+            }
+          ],
+          "churn_count": 2,
+          "roadmap_item": {
+            "title": "Add a human escalation option to the help flow",
+            "rationale": "Let organisers submit an unresolved issue directly to a support queue with the chat history, relevant event and urgency attached. Display a case status so they do not have to restart the conversation.",
+            "metric": "Median time from escalation request to a substantive human response"
+          },
+          "overlaps": [],
+          "audience": "organiser"
+        },
+        {
+          "name": "I can’t sign in or get past the organisation error",
+          "description": "Organisers encounter persistent login screens, errors fetching their organisation and failures with Apple or Facebook sign-in. These failures can block access immediately before an event.",
+          "count": 5,
+          "sample_size": 100,
+          "share": 0.05,
+          "review_ids": [
+            "appstore:us:14283320781",
+            "appstore:us:13198409387",
+            "appstore:us:12951764249",
+            "appstore:us:12347758600",
+            "appstore:us:12164852274"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14283320781",
+              "text": "Even after multiple attempts, it just stays on the sign in screen",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:13198409387",
+              "text": "When I was trying to log in, it showed \"error fetching the organizations",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:12164852274",
+              "text": "now can't login because my Apple sign in won't work and the account is associated to the Apple generated email",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Add sign-in recovery for identity-provider and organisation-loading failures",
+            "rationale": "Distinguish authentication failures from organisation-loading errors, offer a retry without logging out and provide account recovery options compatible with the original sign-in method.",
+            "metric": "Sign-in attempts that successfully reach an organisation dashboard"
+          },
+          "overlaps": [],
+          "audience": "organiser"
+        },
+        {
+          "name": "Eventbrite hasn’t paid me for my event",
+          "description": "Organisers report missing or delayed event proceeds, including funds returned by a bank that have not been reissued. They struggle to establish what happened to the money.",
+          "count": 3,
+          "sample_size": 100,
+          "share": 0.03,
+          "review_ids": [
+            "appstore:us:14229964200",
+            "appstore:us:12869003781",
+            "appstore:us:12138629995"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14229964200",
+              "text": "Eventbrite hasn't released my funds for my event",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:12869003781",
+              "text": "Payment was never received. I tried to chat and it refers me to their AI chat",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:12138629995",
+              "text": "I showed you proof that the bank sent the money back to you all",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Add a payout tracker with a missing-payment investigation action",
+            "rationale": "Expose payout status, expected arrival, bank returns and required organiser actions. Allow overdue or returned payouts to be submitted for investigation from the same screen.",
+            "metric": "Median time to resolve overdue or returned payouts"
+          },
+          "overlaps": [],
+          "audience": "organiser"
+        },
+        {
+          "name": "Customers can’t reliably buy tickets or get charged twice",
+          "description": "Organisers report checkout errors, declined cards and duplicate charges. These problems interrupt ticket sales, deter customers and create refund work for organisers.",
+          "count": 3,
+          "sample_size": 100,
+          "share": 0.03,
+          "review_ids": [
+            "appstore:gb:14767874753",
+            "appstore:us:13834597985",
+            "appstore:us:12646541072"
+          ],
+          "avg_rating": 1.3333333333333333,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:gb:14767874753",
+              "text": "Customers are leaving and not buying because of the red banner that's errored all week and payment issues",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:13834597985",
+              "text": "Eventbrite has been charging double payments to my customers, resulting in thousands of dollars of refunds",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:12646541072",
+              "text": "Unfortunately, when customers try to purchase tickets for my upcoming event, it's declining their cards",
+              "rating": 2,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:gb:14767874753",
+              "text": "Will be going to ticket tailor next week"
+            },
+            {
+              "review_id": "appstore:us:12646541072",
+              "text": "I actually had to go thru another company in order to sell tickets for my upcoming event"
+            }
+          ],
+          "churn_count": 2,
+          "roadmap_item": {
+            "title": "Add payment-state reconciliation and safe checkout retries",
+            "rationale": "Check the existing payment status before allowing a retry, prevent duplicate charges and provide actionable recovery instructions when a payment fails.",
+            "metric": "Checkout attempts that result in a confirmed order without duplicate charges"
+          },
+          "overlaps": [],
+          "audience": "both"
+        }
+      ],
+      "sarcasm_flags": [
+        {
+          "review_id": "appstore:us:14905272738",
+          "reason": "The reference to having AI now is a sarcastic contrast with the difficulty of correcting a basic sales setting."
+        },
+        {
+          "review_id": "appstore:gb:14767874753",
+          "reason": "The opening description of promised benefits is immediately undercut by the sarcastic dismissal “Yeah… that’s nonesense.”"
+        },
+        {
+          "review_id": "appstore:us:14758767067",
+          "reason": "The rating is negative, but the text describes being able to see orders without stating a complaint."
+        },
+        {
+          "review_id": "appstore:gb:14676693194",
+          "reason": "The claim that the app was clearly not tested by humans is sarcastic exaggeration about the navigation."
+        },
+        {
+          "review_id": "appstore:us:12138629995",
+          "reason": "The rhetorical suggestion that the company surely cannot be committing fraud expresses suspicion rather than reassurance."
+        },
+        {
+          "review_id": "appstore:us:11710625928",
+          "reason": "The highest rating accompanies a title and body focused entirely on missing editing and promotion capabilities."
+        },
+        {
+          "review_id": "appstore:gb:11562692237",
+          "reason": "The backhanded title “Less useless than before” and rhetorical question about testing convey continuing frustration despite acknowledging improvement."
+        }
+      ],
+      "off_topic_ids": [
+        "appstore:us:14636846739"
+      ],
+      "guardrail_log": {
+        "unknown_review_ids": 0,
+        "quotes_total": 24,
+        "quotes_verbatim": 24,
+        "quotes_dropped_not_verbatim": [],
+        "quotes_dropped_wrong_theme": 0,
+        "churn_total": 8,
+        "churn_verbatim": 8,
+        "themes_proposed": 8,
+        "themes_dropped": []
+      },
+      "raw": {
+        "themes": [
+          {
+            "name": "I can’t edit my event or change ticket settings from the app",
+            "description": "Organisers struggle to update published listings, change ticket availability or correct sales times from their phones. Some have to return to a desktop, even when ticket sales have stopped unexpectedly.",
+            "audience": "organiser",
+            "review_ids": [
+              "R1",
+              "R2",
+              "R4",
+              "R7",
+              "R19",
+              "R29",
+              "R35",
+              "R39",
+              "R48",
+              "R62",
+              "R79",
+              "R81",
+              "R82",
+              "R86",
+              "R92",
+              "R95",
+              "R100"
+            ],
+            "quotes": [
+              {
+                "review_id": "R1",
+                "text": "I can’t change my listings without my desktop, I can’t find how to modify the number of tickets available."
+              },
+              {
+                "review_id": "R19",
+                "text": "The tickets wasn’t working and i couldn’t reset the time to continue with the ticked sales"
+              },
+              {
+                "review_id": "R48",
+                "text": "You can’t edit events, share them, manage publishing, or do anything an event organizer would need to do."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R7",
+                "text": "Will be going to ticket tailor next week."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Add an Edit event action to the mobile event dashboard",
+              "rationale": "Let organisers update listing details, ticket quantities and sales windows without leaving the app. Show the effective sales window before saving so organisers can catch timing mistakes.",
+              "metric": "Successful mobile event edits as a share of edit attempts"
+            }
+          },
+          {
+            "name": "Creating an event is confusing or sends me out of the app",
+            "description": "Organisers have difficulty finding their way through event creation. Some cannot create an event natively, are redirected to a browser or get stuck trying to save their work.",
+            "audience": "organiser",
+            "review_ids": [
+              "R7",
+              "R16",
+              "R35",
+              "R43",
+              "R51",
+              "R55",
+              "R73",
+              "R78",
+              "R88"
+            ],
+            "quotes": [
+              {
+                "review_id": "R55",
+                "text": "to create an event, it opened a link to my browser - nothing was done on the app."
+              },
+              {
+                "review_id": "R16",
+                "text": "Every time I completed entering the detail details for my event it got stuck saving."
+              },
+              {
+                "review_id": "R78",
+                "text": "Its not easy to figure out how to see and work with setting up an event"
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R7",
+                "text": "Will be going to ticket tailor next week."
+              },
+              {
+                "review_id": "R16",
+                "text": "I picked another event platform and got it done in Minutes with no problems."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Ship a guided in-app event creation flow with draft autosave",
+              "rationale": "Give organisers a clear path through the essential event fields, preserve their progress and make save failures recoverable without re-entering details.",
+              "metric": "Event creation starts that result in a successfully saved event"
+            }
+          },
+          {
+            "name": "I can’t find my events or see them all at a glance",
+            "description": "Organisers cannot reliably locate existing or draft events, switch away from an old event or compare upcoming dates. Dashboard navigation makes managing an event series particularly cumbersome.",
+            "audience": "organiser",
+            "review_ids": [
+              "R20",
+              "R24",
+              "R34",
+              "R55",
+              "R58",
+              "R62",
+              "R67",
+              "R82",
+              "R84",
+              "R85",
+              "R90"
+            ],
+            "quotes": [
+              {
+                "review_id": "R55",
+                "text": "Now when I open the organizer app it doesn’t show my events"
+              },
+              {
+                "review_id": "R84",
+                "text": "I don’t like that you can’t view all upcoming events at once anymore."
+              },
+              {
+                "review_id": "R58",
+                "text": "Seems locked on one old event.  No clear way to navigate away from it"
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R34",
+                "text": "I am gong back the PC version."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Restore an All events overview with a persistent event switcher",
+              "rationale": "Show upcoming events, drafts and recurring dates in a searchable list with sales status. Keep the list accessible from individual event screens.",
+              "metric": "Median time from opening the app to reaching the intended event dashboard"
+            }
+          },
+          {
+            "name": "I can’t find or share a working link to my event",
+            "description": "Organisers cannot easily retrieve a ticket URL or share an event directly from the app. A copied link can also fail to open the promoted event, undermining promotion.",
+            "audience": "organiser",
+            "review_ids": [
+              "R22",
+              "R37",
+              "R48",
+              "R56",
+              "R62",
+              "R65",
+              "R67",
+              "R79",
+              "R82",
+              "R92"
+            ],
+            "quotes": [
+              {
+                "review_id": "R22",
+                "text": "There isn’t any way to share the ticket link directly from the organizers page."
+              },
+              {
+                "review_id": "R56",
+                "text": "It’s not easy to share or even find your ticket link"
+              },
+              {
+                "review_id": "R65",
+                "text": "I copy and share the link to an online event we are promoting, and the link doesn’t work…"
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Add a visible Share event button with a verified public URL",
+              "rationale": "Place copy-link and native sharing actions on the event dashboard. Verify that the URL resolves to the intended event before offering it for sharing.",
+              "metric": "Share attempts that produce a valid event URL and complete a copy or share action"
+            }
+          },
+          {
+            "name": "I can’t sign in or get past the organisation error",
+            "description": "Organisers encounter persistent login screens, errors fetching their organisation and failures with Apple or Facebook sign-in. These failures can block access immediately before an event.",
+            "audience": "organiser",
+            "review_ids": [
+              "R25",
+              "R41",
+              "R44",
+              "R61",
+              "R68"
+            ],
+            "quotes": [
+              {
+                "review_id": "R25",
+                "text": "Even after multiple attempts, it just stays on the sign in screen."
+              },
+              {
+                "review_id": "R41",
+                "text": "When I was trying to log in, it showed “error fetching the organizations”"
+              },
+              {
+                "review_id": "R68",
+                "text": "now can’t login because my Apple sign in won’t work and the account is associated to the Apple generated email."
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Add sign-in recovery for identity-provider and organisation-loading failures",
+              "rationale": "Distinguish authentication failures from organisation-loading errors, offer a retry without logging out and provide account recovery options compatible with the original sign-in method.",
+              "metric": "Sign-in attempts that successfully reach an organisation dashboard"
+            }
+          },
+          {
+            "name": "I can’t get past automated help or reach someone who can resolve my issue",
+            "description": "Organisers are caught in automated chat and help-article loops, cannot find a contact route or wait for replies that do not resolve urgent account, payout and refund issues.",
+            "audience": "organiser",
+            "review_ids": [
+              "R16",
+              "R26",
+              "R28",
+              "R46",
+              "R47",
+              "R53",
+              "R61",
+              "R68",
+              "R96"
+            ],
+            "quotes": [
+              {
+                "review_id": "R47",
+                "text": "Chat sends me in circle to the help article that tells me to chat for help."
+              },
+              {
+                "review_id": "R96",
+                "text": "I needed help with refunding customers and there is no live assistance"
+              },
+              {
+                "review_id": "R61",
+                "text": "I have reached out and it’s been 3 weeks and haven’t received any response to get this worked on."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R46",
+                "text": "We’re about to cease all business with Eventbrite."
+              },
+              {
+                "review_id": "R53",
+                "text": "I’ll never use again.."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Add a human escalation option to the help flow",
+              "rationale": "Let organisers submit an unresolved issue directly to a support queue with the chat history, relevant event and urgency attached. Display a case status so they do not have to restart the conversation.",
+              "metric": "Median time from escalation request to a substantive human response"
+            }
+          },
+          {
+            "name": "Eventbrite hasn’t paid me for my event",
+            "description": "Organisers report missing or delayed event proceeds, including funds returned by a bank that have not been reissued. They struggle to establish what happened to the money.",
+            "audience": "organiser",
+            "review_ids": [
+              "R28",
+              "R47",
+              "R71"
+            ],
+            "quotes": [
+              {
+                "review_id": "R28",
+                "text": "Eventbrite hasn’t released my funds for my event."
+              },
+              {
+                "review_id": "R47",
+                "text": "Payment was never received. I tried to chat and it refers me to their AI chat."
+              },
+              {
+                "review_id": "R71",
+                "text": "I showed you proof that the bank sent the money back to you all."
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Add a payout tracker with a missing-payment investigation action",
+              "rationale": "Expose payout status, expected arrival, bank returns and required organiser actions. Allow overdue or returned payouts to be submitted for investigation from the same screen.",
+              "metric": "Median time to resolve overdue or returned payouts"
+            }
+          },
+          {
+            "name": "Customers can’t reliably buy tickets or get charged twice",
+            "description": "Organisers report checkout errors, declined cards and duplicate charges. These problems interrupt ticket sales, deter customers and create refund work for organisers.",
+            "audience": "both",
+            "review_ids": [
+              "R7",
+              "R30",
+              "R54"
+            ],
+            "quotes": [
+              {
+                "review_id": "R7",
+                "text": "Customers are leaving and not buying because of the red banner that’s errored all week and payment issues."
+              },
+              {
+                "review_id": "R30",
+                "text": "Eventbrite has been charging double payments to my customers, resulting in thousands of dollars of refunds."
+              },
+              {
+                "review_id": "R54",
+                "text": "Unfortunately, when customers try to purchase tickets for my upcoming event, it’s declining their cards."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R7",
+                "text": "Will be going to ticket tailor next week."
+              },
+              {
+                "review_id": "R54",
+                "text": "I actually had to go thru another company in order to sell tickets for my upcoming event."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Add payment-state reconciliation and safe checkout retries",
+              "rationale": "Check the existing payment status before allowing a retry, prevent duplicate charges and provide actionable recovery instructions when a payment fails.",
+              "metric": "Checkout attempts that result in a confirmed order without duplicate charges"
+            }
+          }
+        ],
+        "sarcasm_flags": [
+          {
+            "review_id": "R2",
+            "reason": "The reference to having AI now is a sarcastic contrast with the difficulty of correcting a basic sales setting."
+          },
+          {
+            "review_id": "R7",
+            "reason": "The opening description of promised benefits is immediately undercut by the sarcastic dismissal “Yeah… that’s nonesense.”"
+          },
+          {
+            "review_id": "R8",
+            "reason": "The rating is negative, but the text describes being able to see orders without stating a complaint."
+          },
+          {
+            "review_id": "R13",
+            "reason": "The claim that the app was clearly not tested by humans is sarcastic exaggeration about the navigation."
+          },
+          {
+            "review_id": "R71",
+            "reason": "The rhetorical suggestion that the company surely cannot be committing fraud expresses suspicion rather than reassurance."
+          },
+          {
+            "review_id": "R86",
+            "reason": "The highest rating accompanies a title and body focused entirely on missing editing and promotion capabilities."
+          },
+          {
+            "review_id": "R90",
+            "reason": "The backhanded title “Less useless than before” and rhetorical question about testing convey continuing frustration despite acknowledging improvement."
+          }
+        ],
+        "off_topic_ids": [
+          "R14"
+        ]
+      },
+      "local_ids": {
+        "R1": "appstore:us:14906141615",
+        "R2": "appstore:us:14905272738",
+        "R3": "appstore:us:14897379973",
+        "R4": "appstore:us:14880011338",
+        "R5": "appstore:us:14775665955",
+        "R6": "appstore:us:14774970636",
+        "R7": "appstore:gb:14767874753",
+        "R8": "appstore:us:14758767067",
+        "R9": "appstore:us:14744422686",
+        "R10": "appstore:us:14724363706",
+        "R11": "appstore:us:14707754521",
+        "R12": "appstore:us:14697501423",
+        "R13": "appstore:gb:14676693194",
+        "R14": "appstore:us:14636846739",
+        "R15": "appstore:us:14626099647",
+        "R16": "appstore:us:14604739461",
+        "R17": "appstore:us:14539097248",
+        "R18": "appstore:gb:14529675521",
+        "R19": "appstore:us:14489907405",
+        "R20": "appstore:us:14449171202",
+        "R21": "appstore:us:14440882138",
+        "R22": "appstore:us:14331443082",
+        "R23": "appstore:us:14306010553",
+        "R24": "appstore:us:14293174582",
+        "R25": "appstore:us:14283320781",
+        "R26": "appstore:us:14282244072",
+        "R27": "appstore:us:14255066648",
+        "R28": "appstore:us:14229964200",
+        "R29": "appstore:us:13910984912",
+        "R30": "appstore:us:13834597985",
+        "R31": "appstore:us:13824273443",
+        "R32": "appstore:gb:13770440357",
+        "R33": "appstore:us:13712660732",
+        "R34": "appstore:us:13666667650",
+        "R35": "appstore:us:13619417394",
+        "R36": "appstore:us:13508347194",
+        "R37": "appstore:us:13503202175",
+        "R38": "appstore:us:13343116108",
+        "R39": "appstore:gb:13324847714",
+        "R40": "appstore:us:13231376570",
+        "R41": "appstore:us:13198409387",
+        "R42": "appstore:us:13155002093",
+        "R43": "appstore:us:13090223500",
+        "R44": "appstore:us:12951764249",
+        "R45": "appstore:us:12934979753",
+        "R46": "appstore:us:12931567659",
+        "R47": "appstore:us:12869003781",
+        "R48": "appstore:us:12847765242",
+        "R49": "appstore:us:12845072215",
+        "R50": "appstore:us:12811383682",
+        "R51": "appstore:us:12767465864",
+        "R52": "appstore:us:12651380476",
+        "R53": "appstore:us:12649783937",
+        "R54": "appstore:us:12646541072",
+        "R55": "appstore:us:12637071355",
+        "R56": "appstore:us:12627000032",
+        "R57": "appstore:us:12586411222",
+        "R58": "appstore:gb:12504259934",
+        "R59": "appstore:gb:12470064576",
+        "R60": "appstore:us:12451857087",
+        "R61": "appstore:us:12347758600",
+        "R62": "appstore:us:12325358852",
+        "R63": "appstore:us:12213584533",
+        "R64": "appstore:gb:12207133385",
+        "R65": "appstore:us:12192469381",
+        "R66": "appstore:us:12188067930",
+        "R67": "appstore:us:12173581080",
+        "R68": "appstore:us:12164852274",
+        "R69": "appstore:gb:12151460360",
+        "R70": "appstore:us:12144813896",
+        "R71": "appstore:us:12138629995",
+        "R72": "appstore:gb:12118968626",
+        "R73": "appstore:us:12099492872",
+        "R74": "appstore:gb:11924151904",
+        "R75": "appstore:gb:11920685467",
+        "R76": "appstore:us:11910346986",
+        "R77": "appstore:gb:11904357863",
+        "R78": "appstore:us:11869797672",
+        "R79": "appstore:gb:11860157267",
+        "R80": "appstore:us:11821317609",
+        "R81": "appstore:us:11802438085",
+        "R82": "appstore:us:11790271078",
+        "R83": "appstore:us:11757140403",
+        "R84": "appstore:us:11746098654",
+        "R85": "appstore:us:11724160935",
+        "R86": "appstore:us:11710625928",
+        "R87": "appstore:us:11661782311",
+        "R88": "appstore:gb:11590243397",
+        "R89": "appstore:us:11563108401",
+        "R90": "appstore:gb:11562692237",
+        "R91": "appstore:us:11561218009",
+        "R92": "appstore:us:11556733367",
+        "R93": "appstore:us:11536945069",
+        "R94": "appstore:us:11527292501",
+        "R95": "appstore:us:11511280296",
+        "R96": "appstore:us:11506835787",
+        "R97": "appstore:gb:11496484049",
+        "R98": "appstore:us:11482421577",
+        "R99": "appstore:us:11454732426",
+        "R100": "appstore:us:11428991712"
+      }
+    }
+  }
+}

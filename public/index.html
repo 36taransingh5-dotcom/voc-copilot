@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Voice of customer copilot</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="wordmark">Voice of customer copilot</span>
+      <span class="sub">Public app reviews in, cited product decisions out.</span>
+    </div>
+    <div class="controls">
+      <label class="product-picker"><span class="eyebrow">Product</span><select id="product"></select></label>
+      <span id="staticNote" class="static-note" hidden>Read-only demo · reviews from 18 Dec 2026</span>
+      <button id="importBtn" class="ghost">Import reviews</button>
+      <button id="analyseBtn">Run analysis</button>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="bar-row">
+      <div class="audience">
+        <nav id="segments" class="segments" aria-label="Audience"></nav>
+        <span id="segmentWhy" class="why"></span>
+      </div>
+      <nav class="tabs" aria-label="View">
+        <button data-view="problems" class="active">Problems</button>
+        <button data-view="reviews">All reviews</button>
+      </nav>
+    </div>
+    <div id="trust" class="trust"></div>
+  </div>
+
+  <main class="wrap">
+    <section id="problemsView" class="split">
+      <div class="list-col">
+        <div id="intro" class="intro"></div>
+        <ol id="problems" class="problems"></ol>
+        <details id="about" class="about"></details>
+      </div>
+      <aside id="detail" class="detail" aria-label="Problem detail"></aside>
+    </section>
+
+    <section id="reviewsView" class="browse" hidden>
+      <div class="browse-head">
+        <div><p class="eyebrow">All reviews</p><h2 class="serif">Every review for this audience <span id="reviewCount" class="muted"></span></h2></div>
+        <div class="filters">
+          <input id="search" type="search" placeholder="Search reviews" aria-label="Search reviews" />
+          <select id="ratingFilter" aria-label="Filter by rating">
+            <option value="">All ratings</option><option value="1">1★</option><option value="2">2★</option><option value="3">3★</option><option value="4">4★</option><option value="5">5★</option>
+          </select>
+          <label class="check"><input type="checkbox" id="sampleOnly" checked /> Analysed sample only</label>
+        </div>
+      </div>
+      <ol id="allReviews" class="reviews"></ol>
+    </section>
+  </main>
+
+  <div id="backdrop" class="backdrop" hidden></div>
+
+  <dialog id="importDialog">
+    <form method="dialog" id="importForm">
+      <p class="eyebrow">Bring your own reviews</p>
+      <h2 class="serif">Import reviews</h2>
+      <p class="muted">Paste a CSV with a <code>text</code> column (optional: <code>id, date, rating, segment, source, link</code>), or paste reviews separated by blank lines. Use this for sources we don't fetch automatically, such as a Google Play export you made yourself.</p>
+      <label>Product name <input name="product" placeholder="e.g. revolut" required pattern="[a-z0-9\-]{1,40}" /></label>
+      <div class="row">
+        <label>Audience
+          <select name="segment"><option value="mixed">Mixed / unknown</option><option value="attendee">Attendee</option><option value="organiser">Organiser</option></select>
+        </label>
+        <label>Source label <input name="source" placeholder="e.g. csv" value="upload" /></label>
+      </div>
+      <label>File <input type="file" name="file" accept=".csv,.txt" /></label>
+      <label>Or paste <textarea name="text" rows="8"></textarea></label>
+      <p id="importMsg" class="muted"></p>
+      <div class="row end">
+        <button value="cancel" class="ghost" formnovalidate>Close</button>
+        <button id="importSubmit" value="default">Import</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

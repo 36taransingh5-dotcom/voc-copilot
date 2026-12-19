@@ -1,0 +1,1279 @@
+{
+  "product": "meetup",
+  "name": "Meetup",
+  "model": "gpt-6.3-astra",
+  "run_at": "2026-12-18T23:24:00.062Z",
+  "segments": {
+    "mixed": {
+      "product": "meetup",
+      "segment": "mixed",
+      "app": "Meetup: Social Events & Groups",
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "prompt_version": "v1",
+      "run_at": "2026-12-18T23:24:00.063Z",
+      "sample_size": 100,
+      "sample_review_ids": [
+        "appstore:us:14922717657",
+        "appstore:us:14922047377",
+        "appstore:us:14916918553",
+        "appstore:us:14913778285",
+        "appstore:us:14905074400",
+        "appstore:us:14895817927",
+        "appstore:us:14894197676",
+        "appstore:us:14885684246",
+        "appstore:us:14885005736",
+        "appstore:us:14880180504",
+        "appstore:us:14878259742",
+        "appstore:gb:14870379038",
+        "appstore:us:14870205001",
+        "appstore:us:14869136962",
+        "appstore:us:14868145048",
+        "appstore:us:14862794244",
+        "appstore:us:14853938066",
+        "appstore:us:14850936951",
+        "appstore:us:14847558304",
+        "appstore:us:14842892501",
+        "appstore:us:14833325740",
+        "appstore:us:14830149025",
+        "appstore:us:14828359303",
+        "appstore:us:14826992118",
+        "appstore:gb:14822066928",
+        "appstore:us:14821856889",
+        "appstore:us:14821287852",
+        "appstore:us:14820238536",
+        "appstore:us:14816491276",
+        "appstore:us:14813468691",
+        "appstore:us:14811857531",
+        "appstore:gb:14808897736",
+        "appstore:us:14803639139",
+        "appstore:us:14802730450",
+        "appstore:us:14801787234",
+        "appstore:us:14799113907",
+        "appstore:us:14794032193",
+        "appstore:us:14794013997",
+        "appstore:us:14785101357",
+        "appstore:us:14771754532",
+        "appstore:us:14754377569",
+        "appstore:us:14747518225",
+        "appstore:us:14744292224",
+        "appstore:us:14742500660",
+        "appstore:us:14737904569",
+        "appstore:gb:14734331741",
+        "appstore:us:14733689366",
+        "appstore:us:14732690827",
+        "appstore:us:14729628076",
+        "appstore:us:14727031059",
+        "appstore:us:14723882760",
+        "appstore:us:14723425026",
+        "appstore:us:14717424467",
+        "appstore:us:14714652262",
+        "appstore:us:14713257244",
+        "appstore:gb:14703086130",
+        "appstore:us:14695399873",
+        "appstore:us:14695118740",
+        "appstore:us:14690840816",
+        "appstore:us:14688148601",
+        "appstore:us:14687462241",
+        "appstore:gb:14666944459",
+        "appstore:us:14657434347",
+        "appstore:us:14656021692",
+        "appstore:us:14654896733",
+        "appstore:gb:14652647299",
+        "appstore:gb:14650518667",
+        "appstore:us:14643149765",
+        "appstore:us:14642310289",
+        "appstore:us:14639036336",
+        "appstore:us:14635096131",
+        "appstore:us:14632618073",
+        "appstore:us:14632320307",
+        "appstore:us:14627911415",
+        "appstore:us:14627056598",
+        "appstore:us:14624378981",
+        "appstore:us:14623397670",
+        "appstore:us:14620502066",
+        "appstore:us:14619702772",
+        "appstore:us:14615865290",
+        "appstore:us:14612969647",
+        "appstore:us:14611993127",
+        "appstore:us:14610539216",
+        "appstore:us:14587836038",
+        "appstore:us:14582825613",
+        "appstore:us:14581791953",
+        "appstore:us:14581680042",
+        "appstore:us:14579706691",
+        "appstore:us:14579115411",
+        "appstore:us:14578751369",
+        "appstore:us:14577578227",
+        "appstore:us:14576547427",
+        "appstore:us:14574256013",
+        "appstore:us:14573390358",
+        "appstore:us:14569944455",
+        "appstore:us:14569655179",
+        "appstore:us:14569561199",
+        "appstore:us:14565654765",
+        "appstore:us:14565533190",
+        "appstore:us:14563168201"
+      ],
+      "date_range": [
+        "2026-09-17",
+        "2026-12-16"
+      ],
+      "exclusions": {
+        "in_segment": 550,
+        "non_english": 0,
+        "empty": 0,
+        "beyond_sample": 450
+      },
+      "status": {
+        "ok": true,
+        "level": "ok",
+        "message": ""
+      },
+      "served_by": "gpt-6.3-astra",
+      "seconds": 77,
+      "usage": {
+        "input_tokens": 8565,
+        "output_tokens": 4496
+      },
+      "themes": [
+        {
+          "name": "The subscription costs too much for what Meetup offers",
+          "description": "Members question the value of a paid subscription compared with free alternatives. Organisers say the cost of keeping a local group running is difficult to justify, particularly when participants are also asked to pay.",
+          "count": 20,
+          "sample_size": 100,
+          "share": 0.2,
+          "review_ids": [
+            "appstore:us:14894197676",
+            "appstore:us:14847558304",
+            "appstore:us:14833325740",
+            "appstore:us:14828359303",
+            "appstore:us:14821287852",
+            "appstore:us:14811857531",
+            "appstore:us:14801787234",
+            "appstore:us:14785101357",
+            "appstore:us:14754377569",
+            "appstore:us:14737904569",
+            "appstore:gb:14734331741",
+            "appstore:us:14723425026",
+            "appstore:us:14714652262",
+            "appstore:us:14690840816",
+            "appstore:us:14687462241",
+            "appstore:gb:14650518667",
+            "appstore:us:14639036336",
+            "appstore:us:14610539216",
+            "appstore:us:14579706691",
+            "appstore:us:14563168201"
+          ],
+          "avg_rating": 1.35,
+          "high_rating_count": 1,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14894197676",
+              "text": "Nothing the app offers warrants giving them money",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14785101357",
+              "text": "Far too expensive when Facebook has free and easy, and timely options",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14714652262",
+              "text": "It's an absurd amount of money to try and get something going",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:us:14833325740",
+              "text": "Deleted this garbage app in mid March and given the recent reviews I made the right choice"
+            },
+            {
+              "review_id": "appstore:gb:14734331741",
+              "text": "Instantly uninstalled"
+            },
+            {
+              "review_id": "appstore:us:14690840816",
+              "text": "I cancelled my subscription (which offers literally no real benefits) in July and they kept charging me until October"
+            },
+            {
+              "review_id": "appstore:us:14579706691",
+              "text": "this aggressive monetization is driving long-time users like me off the platform entirely"
+            }
+          ],
+          "churn_count": 4,
+          "roadmap_item": {
+            "title": "Test a lower-cost monthly subscription option",
+            "rationale": "Offer a lower-priced monthly plan alongside existing plans, with a clear comparison of benefits and billing frequency. Evaluate member and organiser plans separately.",
+            "metric": "Paid subscription retention and cancellation rate attributed to price, segmented by plan and audience"
+          },
+          "overlaps": [],
+          "audience": "both"
+        },
+        {
+          "name": "Meetup keeps pushing me to sign up or pay while I’m trying to use the app",
+          "description": "Repeated subscription prompts and intrusive pop-ups interrupt browsing, joining groups, viewing events and contacting organisers. Dismissing an offer does not reliably stop it from appearing again.",
+          "count": 16,
+          "sample_size": 100,
+          "share": 0.16,
+          "review_ids": [
+            "appstore:us:14895817927",
+            "appstore:gb:14870379038",
+            "appstore:us:14847558304",
+            "appstore:us:14842892501",
+            "appstore:us:14803639139",
+            "appstore:us:14801787234",
+            "appstore:us:14794032193",
+            "appstore:us:14695118740",
+            "appstore:us:14687462241",
+            "appstore:us:14639036336",
+            "appstore:us:14611993127",
+            "appstore:us:14582825613",
+            "appstore:us:14581791953",
+            "appstore:us:14579706691",
+            "appstore:us:14573390358",
+            "appstore:us:14569655179"
+          ],
+          "avg_rating": 1.25,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14895817927",
+              "text": "The subscription popups are so frequent and distracting that the app is essentially unusable",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14611993127",
+              "text": "Click on event, prompt. Click on a profile, prompt. Search, prompt. Honestly there needs to be an opt out",
+              "rating": 2,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14695118740",
+              "text": "They will bombard you with pop ups to get the weekly subscription even after clicking free version only",
+              "rating": 2,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:us:14842892501",
+              "text": "I'm deleting the app"
+            },
+            {
+              "review_id": "appstore:us:14803639139",
+              "text": "I stop using it"
+            },
+            {
+              "review_id": "appstore:us:14579706691",
+              "text": "this aggressive monetization is driving long-time users like me off the platform entirely"
+            }
+          ],
+          "churn_count": 3,
+          "roadmap_item": {
+            "title": "Remember dismissed subscription offers",
+            "rationale": "Add a persistent opt-out for unsolicited subscription prompts and keep offers out of active tasks such as joining an event or messaging an organiser.",
+            "metric": "Unsolicited subscription prompt impressions per active user and completion rate for interrupted tasks"
+          },
+          "overlaps": [],
+          "audience": "both"
+        },
+        {
+          "name": "I was signed up or charged without agreeing to a paid subscription",
+          "description": "Reviewers report unexpected recurring charges, accidental enrolment and attempted payments after selecting a free option. Some only discover the subscription when they inspect their payment records.",
+          "count": 9,
+          "sample_size": 100,
+          "share": 0.09,
+          "review_ids": [
+            "appstore:us:14880180504",
+            "appstore:us:14862794244",
+            "appstore:us:14742500660",
+            "appstore:us:14727031059",
+            "appstore:us:14695118740",
+            "appstore:us:14642310289",
+            "appstore:us:14639036336",
+            "appstore:us:14632320307",
+            "appstore:us:14578751369"
+          ],
+          "avg_rating": 1.2222222222222223,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14742500660",
+              "text": "Even though i clicked free version it subscribed to the paid version",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14727031059",
+              "text": "Then charged me a subscription fee when I never signed up in the first place nor authorized the transaction",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14639036336",
+              "text": "My senior ladies who can't afford it end up joining it accidentally...then I have to be the one to try and help them get out of it",
+              "rating": 2,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:us:14642310289",
+              "text": "Then canceled it as soon as I realized"
+            }
+          ],
+          "churn_count": 1,
+          "roadmap_item": {
+            "title": "Separate free account creation from paid enrolment",
+            "rationale": "Make continuing for free an unambiguous action that cannot initiate a purchase. Require an explicit paid-plan selection showing the renewal terms before opening the payment sheet.",
+            "metric": "Accidental subscription complaints and immediate cancellations per newly activated subscription"
+          },
+          "overlaps": [],
+          "audience": "both"
+        },
+        {
+          "name": "I can’t log in or get back into my account",
+          "description": "Sign-in attempts fail through broken webpages, freezes, crashes and unexpected account access errors. Some paying users are locked out and cannot use or manage their subscriptions.",
+          "count": 9,
+          "sample_size": 100,
+          "share": 0.09,
+          "review_ids": [
+            "appstore:us:14916918553",
+            "appstore:us:14885684246",
+            "appstore:us:14878259742",
+            "appstore:us:14870205001",
+            "appstore:us:14742500660",
+            "appstore:us:14732690827",
+            "appstore:us:14587836038",
+            "appstore:us:14582825613",
+            "appstore:us:14565654765"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14916918553",
+              "text": "Cannot log in to app. Takes me to a broken webpage",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14878259742",
+              "text": "I'm having trouble accessing it. Keeps crashing and freezing at login",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14742500660",
+              "text": "Not able to log back in so not able to cancel subscription",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:us:14878259742",
+              "text": "I've had it with this app. Deleted! With glee!"
+            },
+            {
+              "review_id": "appstore:us:14565654765",
+              "text": "I've entirely given up on Meetup and seeking alternatives"
+            }
+          ],
+          "churn_count": 2,
+          "roadmap_item": {
+            "title": "Add a recoverable sign-in flow with actionable errors",
+            "rationale": "Detect failed authentication redirects and stalled sign-in attempts, then offer a retry or account recovery path that distinguishes technical failures from account restrictions.",
+            "metric": "Successful sign-in rate, authentication crash rate and recovery completion rate after failed login"
+          },
+          "overlaps": [],
+          "audience": "unclear"
+        },
+        {
+          "name": "Basic social features that used to be free are behind a paywall",
+          "description": "Members report losing access to profiles, attendee lists, photos and organiser messaging unless they subscribe. Organisers also report being asked to pay extra for information about their own groups. Restricted attendee lists can prevent members from identifying and reporting harassment.",
+          "count": 8,
+          "sample_size": 100,
+          "share": 0.08,
+          "review_ids": [
+            "appstore:us:14895817927",
+            "appstore:us:14847558304",
+            "appstore:us:14842892501",
+            "appstore:us:14687462241",
+            "appstore:us:14579706691",
+            "appstore:us:14577578227",
+            "appstore:us:14569655179",
+            "appstore:us:14565533190"
+          ],
+          "avg_rating": 1.125,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14687462241",
+              "text": "Meetup continues to cut free features from the app to add them back as premium subscription features",
+              "rating": 2,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14577578227",
+              "text": "They do not allow you to view the guest list unless you pay a subscription",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14565533190",
+              "text": "blocking organizers from information about the groups they organize for if they don't get another subscription",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:us:14842892501",
+              "text": "I'm deleting the app"
+            },
+            {
+              "review_id": "appstore:us:14579706691",
+              "text": "this aggressive monetization is driving long-time users like me off the platform entirely"
+            }
+          ],
+          "churn_count": 2,
+          "roadmap_item": {
+            "title": "Restore free access to essential event coordination and safety tools",
+            "rationale": "Allow registered attendees to contact the organiser and access the event guest list for blocking and reporting without a premium subscription, subject to existing privacy controls.",
+            "metric": "Successful organiser contact and attendee reporting completion rates among non-paying members"
+          },
+          "overlaps": [],
+          "audience": "both"
+        },
+        {
+          "name": "I cancelled but Meetup still charged me",
+          "description": "Reviewers report charges after cancelling subscriptions or opting out, including cancellations made during a free trial. Some describe continued renewals despite repeated attempts to cancel.",
+          "count": 8,
+          "sample_size": 100,
+          "share": 0.08,
+          "review_ids": [
+            "appstore:us:14830149025",
+            "appstore:us:14802730450",
+            "appstore:us:14747518225",
+            "appstore:us:14695399873",
+            "appstore:us:14690840816",
+            "appstore:us:14657434347",
+            "appstore:us:14642310289",
+            "appstore:us:14615865290"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14695399873",
+              "text": "They keep charging after you cancel within trial period",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14802730450",
+              "text": "I cancelled a free trial with enough notice not to be billed yet they continue to bill me every month",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14690840816",
+              "text": "I had to go through the process of cancelling my useless subscription multiple times, would not recommend at all!",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:us:14830149025",
+              "text": "I got the free trial and canceled before the renewal because I didn't find the app useful"
+            },
+            {
+              "review_id": "appstore:us:14802730450",
+              "text": "I cancelled a free trial with enough notice not to be billed"
+            },
+            {
+              "review_id": "appstore:us:14747518225",
+              "text": "Cancelled but still charged"
+            },
+            {
+              "review_id": "appstore:us:14690840816",
+              "text": "I cancelled my subscription (which offers literally no real benefits) in July and they kept charging me until October"
+            },
+            {
+              "review_id": "appstore:us:14657434347",
+              "text": "I cancelled my membership"
+            },
+            {
+              "review_id": "appstore:us:14642310289",
+              "text": "Then canceled it as soon as I realized"
+            },
+            {
+              "review_id": "appstore:us:14615865290",
+              "text": "even after I opted out I was billed"
+            }
+          ],
+          "churn_count": 7,
+          "roadmap_item": {
+            "title": "Show a verified cancellation receipt and renewal status",
+            "rationale": "Reconcile subscription status with the billing provider, display whether renewal is disabled and send a cancellation receipt. Flag subsequent unexpected renewals for billing review.",
+            "metric": "Renewal charges following confirmed cancellation and repeat cancellation attempts per subscription"
+          },
+          "overlaps": [],
+          "audience": "unclear"
+        },
+        {
+          "name": "Ads open in my browser when I’m just scrolling",
+          "description": "Light touches, scrolling gestures and taps near advertisements can trigger unintended redirects. Reviewers describe losing their place in the app, landing on unwanted websites and generating clicks that advertisers may mistake for genuine interest.",
+          "count": 8,
+          "sample_size": 100,
+          "share": 0.08,
+          "review_ids": [
+            "appstore:gb:14870379038",
+            "appstore:us:14826992118",
+            "appstore:us:14717424467",
+            "appstore:us:14713257244",
+            "appstore:gb:14703086130",
+            "appstore:us:14632618073",
+            "appstore:us:14574256013",
+            "appstore:us:14569655179"
+          ],
+          "avg_rating": 1.5,
+          "high_rating_count": 1,
+          "quotes": [
+            {
+              "review_id": "appstore:gb:14703086130",
+              "text": "Ads open in an external browser immediately when your finger touches down or even just brushes over them",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14632618073",
+              "text": "Learn to distinguish between a click and a flick",
+              "rating": 2,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14574256013",
+              "text": "They have built an unethical ads UI interaction where ads are clicked even if you are just scrolling past it",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Require a completed tap before opening an advertisement",
+            "rationale": "Trigger ad navigation only on touch release within the visible ad boundary and cancel the interaction when a scrolling gesture is detected.",
+            "metric": "Ad redirects followed by an immediate return to Meetup and ad activations during scrolling gestures"
+          },
+          "overlaps": [],
+          "audience": "attendee"
+        },
+        {
+          "name": "I can’t reach a person about a subscription or refund",
+          "description": "Users struggling with billing, cancellation or refunds cannot find an effective support channel. Organisers describe automated responses that fail to resolve subscription and account problems.",
+          "count": 7,
+          "sample_size": 100,
+          "share": 0.07,
+          "review_ids": [
+            "appstore:us:14802730450",
+            "appstore:us:14737904569",
+            "appstore:us:14723882760",
+            "appstore:us:14714652262",
+            "appstore:us:14657434347",
+            "appstore:us:14642310289",
+            "appstore:us:14576547427"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14802730450",
+              "text": "It is impossible to speak to an actual person",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14714652262",
+              "text": "No customer support I just get an ai bot that repeats the same thing over and over",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:us:14723882760",
+              "text": "I was never able to use it and there is no person to talk to to get a refund",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:us:14802730450",
+              "text": "I cancelled a free trial with enough notice not to be billed"
+            },
+            {
+              "review_id": "appstore:us:14723882760",
+              "text": "there is no person to talk to to get a refund"
+            },
+            {
+              "review_id": "appstore:us:14657434347",
+              "text": "I cancelled my membership"
+            },
+            {
+              "review_id": "appstore:us:14642310289",
+              "text": "Then canceled it as soon as I realized"
+            },
+            {
+              "review_id": "appstore:us:14576547427",
+              "text": "no way to request refund"
+            }
+          ],
+          "churn_count": 5,
+          "roadmap_item": {
+            "title": "Add a billing support escalation form",
+            "rationale": "Provide a visible route from subscription settings to a human-reviewed billing case, with refund guidance, a case reference and a way to check progress.",
+            "metric": "Billing case resolution time and repeat contact rate for unresolved subscription issues"
+          },
+          "overlaps": [],
+          "audience": "both"
+        }
+      ],
+      "sarcasm_flags": [
+        {
+          "review_id": "appstore:us:14922717657",
+          "reason": "Calls Meetup a great way to receive unwanted sales and religious pitches, using praise sarcastically."
+        },
+        {
+          "review_id": "appstore:us:14895817927",
+          "reason": "The closing remark about capitalism being at its finest sarcastically criticises monetisation."
+        },
+        {
+          "review_id": "appstore:gb:14870379038",
+          "reason": "The title describes destroying the user experience as a masterclass, using mock praise."
+        },
+        {
+          "review_id": "appstore:us:14868145048",
+          "reason": "The favourable rating accompanies only a complaint about small text and poor contrast."
+        },
+        {
+          "review_id": "appstore:us:14847558304",
+          "reason": "The welcome to peak capitalism and description of the app's behaviour use sarcasm to criticise pricing and data practices."
+        },
+        {
+          "review_id": "appstore:us:14811857531",
+          "reason": "Describes the subscription price as hilarious to mock its perceived value."
+        },
+        {
+          "review_id": "appstore:us:14794032193",
+          "reason": "Uses an explicitly sarcastic thank-you and mocks the idea that an iPhone is a niche device."
+        },
+        {
+          "review_id": "appstore:us:14794013997",
+          "reason": "Rhetorical questions and exaggerated laughter mock notification routing and search functionality."
+        },
+        {
+          "review_id": "appstore:gb:14734331741",
+          "reason": "The rhetorical question about the developers mocks the weekly subscription price."
+        },
+        {
+          "review_id": "appstore:us:14717424467",
+          "reason": "The favourable rating conflicts with a review devoted to warning users about accidental advertising redirects."
+        },
+        {
+          "review_id": "appstore:us:14688148601",
+          "reason": "The low rating accompanies entirely positive text about the available possibilities."
+        },
+        {
+          "review_id": "appstore:us:14569561199",
+          "reason": "The middling rating accompanies an entirely positive description of the app as a way to meet people."
+        }
+      ],
+      "off_topic_ids": [],
+      "guardrail_log": {
+        "unknown_review_ids": 0,
+        "quotes_total": 24,
+        "quotes_verbatim": 24,
+        "quotes_dropped_not_verbatim": [],
+        "quotes_dropped_wrong_theme": 0,
+        "churn_total": 25,
+        "churn_verbatim": 25,
+        "themes_proposed": 8,
+        "themes_dropped": []
+      },
+      "raw": {
+        "themes": [
+          {
+            "name": "Meetup keeps pushing me to sign up or pay while I’m trying to use the app",
+            "description": "Repeated subscription prompts and intrusive pop-ups interrupt browsing, joining groups, viewing events and contacting organisers. Dismissing an offer does not reliably stop it from appearing again.",
+            "audience": "both",
+            "review_ids": [
+              "R6",
+              "R12",
+              "R19",
+              "R20",
+              "R33",
+              "R35",
+              "R37",
+              "R58",
+              "R61",
+              "R70",
+              "R82",
+              "R85",
+              "R86",
+              "R88",
+              "R94",
+              "R96"
+            ],
+            "quotes": [
+              {
+                "review_id": "R6",
+                "text": "The subscription popups are so frequent and distracting that the app is essentially unusable."
+              },
+              {
+                "review_id": "R82",
+                "text": "Click on event, prompt. Click on a profile, prompt. Search, prompt. Honestly there needs to be an opt out."
+              },
+              {
+                "review_id": "R58",
+                "text": "They will bombard you with pop ups to get the weekly subscription even after clicking free version only."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R20",
+                "text": "I'm deleting the app."
+              },
+              {
+                "review_id": "R33",
+                "text": "I stop using it."
+              },
+              {
+                "review_id": "R88",
+                "text": "this aggressive monetization is driving long-time users like me off the platform entirely."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Remember dismissed subscription offers",
+              "rationale": "Add a persistent opt-out for unsolicited subscription prompts and keep offers out of active tasks such as joining an event or messaging an organiser.",
+              "metric": "Unsolicited subscription prompt impressions per active user and completion rate for interrupted tasks"
+            }
+          },
+          {
+            "name": "Basic social features that used to be free are behind a paywall",
+            "description": "Members report losing access to profiles, attendee lists, photos and organiser messaging unless they subscribe. Organisers also report being asked to pay extra for information about their own groups. Restricted attendee lists can prevent members from identifying and reporting harassment.",
+            "audience": "both",
+            "review_ids": [
+              "R6",
+              "R19",
+              "R20",
+              "R61",
+              "R88",
+              "R91",
+              "R96",
+              "R99"
+            ],
+            "quotes": [
+              {
+                "review_id": "R61",
+                "text": "Meetup continues to cut free features from the app to add them back as premium subscription features."
+              },
+              {
+                "review_id": "R91",
+                "text": "They do not allow you to view the guest list unless you pay a subscription."
+              },
+              {
+                "review_id": "R99",
+                "text": "blocking organizers from information about the groups they organize for if they don’t get another subscription."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R20",
+                "text": "I'm deleting the app."
+              },
+              {
+                "review_id": "R88",
+                "text": "this aggressive monetization is driving long-time users like me off the platform entirely."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Restore free access to essential event coordination and safety tools",
+              "rationale": "Allow registered attendees to contact the organiser and access the event guest list for blocking and reporting without a premium subscription, subject to existing privacy controls.",
+              "metric": "Successful organiser contact and attendee reporting completion rates among non-paying members"
+            }
+          },
+          {
+            "name": "The subscription costs too much for what Meetup offers",
+            "description": "Members question the value of a paid subscription compared with free alternatives. Organisers say the cost of keeping a local group running is difficult to justify, particularly when participants are also asked to pay.",
+            "audience": "both",
+            "review_ids": [
+              "R7",
+              "R19",
+              "R21",
+              "R23",
+              "R27",
+              "R31",
+              "R35",
+              "R39",
+              "R41",
+              "R45",
+              "R46",
+              "R52",
+              "R54",
+              "R59",
+              "R61",
+              "R67",
+              "R70",
+              "R83",
+              "R88",
+              "R100"
+            ],
+            "quotes": [
+              {
+                "review_id": "R7",
+                "text": "Nothing the app offers warrants giving them money."
+              },
+              {
+                "review_id": "R39",
+                "text": "Far too expensive when Facebook has free and easy, and timely options."
+              },
+              {
+                "review_id": "R54",
+                "text": "It’s an absurd amount of money to try and get something going."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R21",
+                "text": "Deleted this garbage app  in mid March and given the recent reviews I made the right choice."
+              },
+              {
+                "review_id": "R46",
+                "text": "Instantly uninstalled"
+              },
+              {
+                "review_id": "R59",
+                "text": "I cancelled my subscription (which offers literally no real benefits) in July and they kept charging me until October."
+              },
+              {
+                "review_id": "R88",
+                "text": "this aggressive monetization is driving long-time users like me off the platform entirely."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Test a lower-cost monthly subscription option",
+              "rationale": "Offer a lower-priced monthly plan alongside existing plans, with a clear comparison of benefits and billing frequency. Evaluate member and organiser plans separately.",
+              "metric": "Paid subscription retention and cancellation rate attributed to price, segmented by plan and audience"
+            }
+          },
+          {
+            "name": "I was signed up or charged without agreeing to a paid subscription",
+            "description": "Reviewers report unexpected recurring charges, accidental enrolment and attempted payments after selecting a free option. Some only discover the subscription when they inspect their payment records.",
+            "audience": "both",
+            "review_ids": [
+              "R10",
+              "R16",
+              "R44",
+              "R50",
+              "R58",
+              "R69",
+              "R70",
+              "R73",
+              "R90"
+            ],
+            "quotes": [
+              {
+                "review_id": "R44",
+                "text": "Even though i clicked free version it subscribed to the paid version."
+              },
+              {
+                "review_id": "R50",
+                "text": "Then charged me a subscription fee when I never signed up in the first place nor authorized the transaction."
+              },
+              {
+                "review_id": "R70",
+                "text": "My senior ladies who can’t afford it end up joining it accidentally…then I have to be the one to try and help them get out of it."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R69",
+                "text": "Then canceled it as soon as I realized"
+              }
+            ],
+            "roadmap_item": {
+              "title": "Separate free account creation from paid enrolment",
+              "rationale": "Make continuing for free an unambiguous action that cannot initiate a purchase. Require an explicit paid-plan selection showing the renewal terms before opening the payment sheet.",
+              "metric": "Accidental subscription complaints and immediate cancellations per newly activated subscription"
+            }
+          },
+          {
+            "name": "I cancelled but Meetup still charged me",
+            "description": "Reviewers report charges after cancelling subscriptions or opting out, including cancellations made during a free trial. Some describe continued renewals despite repeated attempts to cancel.",
+            "audience": "unclear",
+            "review_ids": [
+              "R22",
+              "R34",
+              "R42",
+              "R57",
+              "R59",
+              "R63",
+              "R69",
+              "R80"
+            ],
+            "quotes": [
+              {
+                "review_id": "R57",
+                "text": "They keep charging after you cancel within trial period."
+              },
+              {
+                "review_id": "R34",
+                "text": "I cancelled a free trial with enough notice not to be billed yet they continue to bill me every month"
+              },
+              {
+                "review_id": "R59",
+                "text": "I had to go through the process of cancelling my useless subscription multiple times, would not recommend at all!"
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R22",
+                "text": "I got the free trial and canceled before the renewal because I didn’t find the app useful"
+              },
+              {
+                "review_id": "R22",
+                "text": "So I tried to request a refund from apple and they denied my request."
+              },
+              {
+                "review_id": "R34",
+                "text": "I cancelled a free trial with enough notice not to be billed"
+              },
+              {
+                "review_id": "R42",
+                "text": "Cancelled but still charged"
+              },
+              {
+                "review_id": "R59",
+                "text": "I cancelled my subscription (which offers literally no real benefits) in July and they kept charging me until October."
+              },
+              {
+                "review_id": "R63",
+                "text": "I cancelled my membership"
+              },
+              {
+                "review_id": "R69",
+                "text": "Then canceled it as soon as I realized"
+              },
+              {
+                "review_id": "R80",
+                "text": "even after I opted out I was billed"
+              }
+            ],
+            "roadmap_item": {
+              "title": "Show a verified cancellation receipt and renewal status",
+              "rationale": "Reconcile subscription status with the billing provider, display whether renewal is disabled and send a cancellation receipt. Flag subsequent unexpected renewals for billing review.",
+              "metric": "Renewal charges following confirmed cancellation and repeat cancellation attempts per subscription"
+            }
+          },
+          {
+            "name": "I can’t reach a person about a subscription or refund",
+            "description": "Users struggling with billing, cancellation or refunds cannot find an effective support channel. Organisers describe automated responses that fail to resolve subscription and account problems.",
+            "audience": "both",
+            "review_ids": [
+              "R34",
+              "R45",
+              "R51",
+              "R54",
+              "R63",
+              "R69",
+              "R92"
+            ],
+            "quotes": [
+              {
+                "review_id": "R34",
+                "text": "It is impossible to speak to an actual person"
+              },
+              {
+                "review_id": "R54",
+                "text": "No customer support I just get an ai bot that repeats the same thing over and over."
+              },
+              {
+                "review_id": "R51",
+                "text": "I was never able to use it and there is no person to talk to to get a refund"
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R34",
+                "text": "I cancelled a free trial with enough notice not to be billed"
+              },
+              {
+                "review_id": "R51",
+                "text": "there is no person to talk to to get a refund"
+              },
+              {
+                "review_id": "R63",
+                "text": "I cancelled my membership"
+              },
+              {
+                "review_id": "R69",
+                "text": "Then canceled it as soon as I realized"
+              },
+              {
+                "review_id": "R92",
+                "text": "no way to request refund."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Add a billing support escalation form",
+              "rationale": "Provide a visible route from subscription settings to a human-reviewed billing case, with refund guidance, a case reference and a way to check progress.",
+              "metric": "Billing case resolution time and repeat contact rate for unresolved subscription issues"
+            }
+          },
+          {
+            "name": "Ads open in my browser when I’m just scrolling",
+            "description": "Light touches, scrolling gestures and taps near advertisements can trigger unintended redirects. Reviewers describe losing their place in the app, landing on unwanted websites and generating clicks that advertisers may mistake for genuine interest.",
+            "audience": "attendee",
+            "review_ids": [
+              "R12",
+              "R24",
+              "R53",
+              "R55",
+              "R56",
+              "R72",
+              "R93",
+              "R96"
+            ],
+            "quotes": [
+              {
+                "review_id": "R56",
+                "text": "Ads open in an external browser immediately when your finger touches down or even just brushes over them."
+              },
+              {
+                "review_id": "R72",
+                "text": "Learn to distinguish between a click and a flick."
+              },
+              {
+                "review_id": "R93",
+                "text": "They have built an unethical ads UI interaction where ads are clicked even if you are just scrolling past it."
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Require a completed tap before opening an advertisement",
+              "rationale": "Trigger ad navigation only on touch release within the visible ad boundary and cancel the interaction when a scrolling gesture is detected.",
+              "metric": "Ad redirects followed by an immediate return to Meetup and ad activations during scrolling gestures"
+            }
+          },
+          {
+            "name": "I can’t log in or get back into my account",
+            "description": "Sign-in attempts fail through broken webpages, freezes, crashes and unexpected account access errors. Some paying users are locked out and cannot use or manage their subscriptions.",
+            "audience": "unclear",
+            "review_ids": [
+              "R3",
+              "R8",
+              "R11",
+              "R13",
+              "R44",
+              "R48",
+              "R84",
+              "R85",
+              "R98"
+            ],
+            "quotes": [
+              {
+                "review_id": "R3",
+                "text": "Cannot log in to app. Takes me to a broken webpage."
+              },
+              {
+                "review_id": "R11",
+                "text": "I’m having trouble accessing it. Keeps crashing and freezing at login."
+              },
+              {
+                "review_id": "R44",
+                "text": "Not able to log back in so not able to cancel subscription"
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R11",
+                "text": "I’ve had it with this app. Deleted! With glee!"
+              },
+              {
+                "review_id": "R98",
+                "text": "I’ve entirely given up on Meetup and seeking alternatives."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Add a recoverable sign-in flow with actionable errors",
+              "rationale": "Detect failed authentication redirects and stalled sign-in attempts, then offer a retry or account recovery path that distinguishes technical failures from account restrictions.",
+              "metric": "Successful sign-in rate, authentication crash rate and recovery completion rate after failed login"
+            }
+          }
+        ],
+        "sarcasm_flags": [
+          {
+            "review_id": "R1",
+            "reason": "Calls Meetup a great way to receive unwanted sales and religious pitches, using praise sarcastically."
+          },
+          {
+            "review_id": "R6",
+            "reason": "The closing remark about capitalism being at its finest sarcastically criticises monetisation."
+          },
+          {
+            "review_id": "R12",
+            "reason": "The title describes destroying the user experience as a masterclass, using mock praise."
+          },
+          {
+            "review_id": "R15",
+            "reason": "The favourable rating accompanies only a complaint about small text and poor contrast."
+          },
+          {
+            "review_id": "R19",
+            "reason": "The welcome to peak capitalism and description of the app's behaviour use sarcasm to criticise pricing and data practices."
+          },
+          {
+            "review_id": "R31",
+            "reason": "Describes the subscription price as hilarious to mock its perceived value."
+          },
+          {
+            "review_id": "R37",
+            "reason": "Uses an explicitly sarcastic thank-you and mocks the idea that an iPhone is a niche device."
+          },
+          {
+            "review_id": "R38",
+            "reason": "Rhetorical questions and exaggerated laughter mock notification routing and search functionality."
+          },
+          {
+            "review_id": "R46",
+            "reason": "The rhetorical question about the developers mocks the weekly subscription price."
+          },
+          {
+            "review_id": "R53",
+            "reason": "The favourable rating conflicts with a review devoted to warning users about accidental advertising redirects."
+          },
+          {
+            "review_id": "R60",
+            "reason": "The low rating accompanies entirely positive text about the available possibilities."
+          },
+          {
+            "review_id": "R97",
+            "reason": "The middling rating accompanies an entirely positive description of the app as a way to meet people."
+          }
+        ],
+        "off_topic_ids": []
+      },
+      "local_ids": {
+        "R1": "appstore:us:14922717657",
+        "R2": "appstore:us:14922047377",
+        "R3": "appstore:us:14916918553",
+        "R4": "appstore:us:14913778285",
+        "R5": "appstore:us:14905074400",
+        "R6": "appstore:us:14895817927",
+        "R7": "appstore:us:14894197676",
+        "R8": "appstore:us:14885684246",
+        "R9": "appstore:us:14885005736",
+        "R10": "appstore:us:14880180504",
+        "R11": "appstore:us:14878259742",
+        "R12": "appstore:gb:14870379038",
+        "R13": "appstore:us:14870205001",
+        "R14": "appstore:us:14869136962",
+        "R15": "appstore:us:14868145048",
+        "R16": "appstore:us:14862794244",
+        "R17": "appstore:us:14853938066",
+        "R18": "appstore:us:14850936951",
+        "R19": "appstore:us:14847558304",
+        "R20": "appstore:us:14842892501",
+        "R21": "appstore:us:14833325740",
+        "R22": "appstore:us:14830149025",
+        "R23": "appstore:us:14828359303",
+        "R24": "appstore:us:14826992118",
+        "R25": "appstore:gb:14822066928",
+        "R26": "appstore:us:14821856889",
+        "R27": "appstore:us:14821287852",
+        "R28": "appstore:us:14820238536",
+        "R29": "appstore:us:14816491276",
+        "R30": "appstore:us:14813468691",
+        "R31": "appstore:us:14811857531",
+        "R32": "appstore:gb:14808897736",
+        "R33": "appstore:us:14803639139",
+        "R34": "appstore:us:14802730450",
+        "R35": "appstore:us:14801787234",
+        "R36": "appstore:us:14799113907",
+        "R37": "appstore:us:14794032193",
+        "R38": "appstore:us:14794013997",
+        "R39": "appstore:us:14785101357",
+        "R40": "appstore:us:14771754532",
+        "R41": "appstore:us:14754377569",
+        "R42": "appstore:us:14747518225",
+        "R43": "appstore:us:14744292224",
+        "R44": "appstore:us:14742500660",
+        "R45": "appstore:us:14737904569",
+        "R46": "appstore:gb:14734331741",
+        "R47": "appstore:us:14733689366",
+        "R48": "appstore:us:14732690827",
+        "R49": "appstore:us:14729628076",
+        "R50": "appstore:us:14727031059",
+        "R51": "appstore:us:14723882760",
+        "R52": "appstore:us:14723425026",
+        "R53": "appstore:us:14717424467",
+        "R54": "appstore:us:14714652262",
+        "R55": "appstore:us:14713257244",
+        "R56": "appstore:gb:14703086130",
+        "R57": "appstore:us:14695399873",
+        "R58": "appstore:us:14695118740",
+        "R59": "appstore:us:14690840816",
+        "R60": "appstore:us:14688148601",
+        "R61": "appstore:us:14687462241",
+        "R62": "appstore:gb:14666944459",
+        "R63": "appstore:us:14657434347",
+        "R64": "appstore:us:14656021692",
+        "R65": "appstore:us:14654896733",
+        "R66": "appstore:gb:14652647299",
+        "R67": "appstore:gb:14650518667",
+        "R68": "appstore:us:14643149765",
+        "R69": "appstore:us:14642310289",
+        "R70": "appstore:us:14639036336",
+        "R71": "appstore:us:14635096131",
+        "R72": "appstore:us:14632618073",
+        "R73": "appstore:us:14632320307",
+        "R74": "appstore:us:14627911415",
+        "R75": "appstore:us:14627056598",
+        "R76": "appstore:us:14624378981",
+        "R77": "appstore:us:14623397670",
+        "R78": "appstore:us:14620502066",
+        "R79": "appstore:us:14619702772",
+        "R80": "appstore:us:14615865290",
+        "R81": "appstore:us:14612969647",
+        "R82": "appstore:us:14611993127",
+        "R83": "appstore:us:14610539216",
+        "R84": "appstore:us:14587836038",
+        "R85": "appstore:us:14582825613",
+        "R86": "appstore:us:14581791953",
+        "R87": "appstore:us:14581680042",
+        "R88": "appstore:us:14579706691",
+        "R89": "appstore:us:14579115411",
+        "R90": "appstore:us:14578751369",
+        "R91": "appstore:us:14577578227",
+        "R92": "appstore:us:14576547427",
+        "R93": "appstore:us:14574256013",
+        "R94": "appstore:us:14573390358",
+        "R95": "appstore:us:14569944455",
+        "R96": "appstore:us:14569655179",
+        "R97": "appstore:us:14569561199",
+        "R98": "appstore:us:14565654765",
+        "R99": "appstore:us:14565533190",
+        "R100": "appstore:us:14563168201"
+      }
+    }
+  }
+}

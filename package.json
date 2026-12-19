@@ -1,0 +1,31 @@
+{
+  "name": "voc-copilot",
+  "version": "0.1.0",
+  "description": "Voice of customer copilot: public app reviews in, cited product decisions out.",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "ingest": "node src/cli/ingest.js",
+    "import": "node src/cli/import-csv.js",
+    "analyse": "node --env-file-if-exists=.env src/cli/analyse.js",
+    "eval": "node --env-file-if-exists=.env evals/run-eval.js",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "node --test test/*.test.js",
+    "models": "node --env-file-if-exists=.env src/cli/models.js",
+    "build:static": "node scripts/build-static.js",
+    "deploy": "npm run build:static && wrangler deploy"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "openai": "^7.79.0",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  }
+}

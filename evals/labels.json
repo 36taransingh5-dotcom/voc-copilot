@@ -1,0 +1,51 @@
+{
+  "about": "Ground-truth labels for the eval set: the 50 newest English reviews of the Eventbrite Organiser iOS app (US + GB App Store feeds) as of 18 Dec 2026. Labelled by the Claude Code session that built the tool, BEFORE any model analysis was run, by reading each review in full. Not yet checked by a human: Taran should review and correct these before the numbers are quoted externally (see EVALS.md, 'Limitations').",
+  "labelled_by": "Claude Code (Opus 5.5) build session, 18 Dec 2026. Pending human review.",
+  "segment": "organiser",
+  "codebook": {
+    "T1": { "name": "Can't create, edit or manage events in the mobile app (desktop needed)", "rule": "Says a management task (create, edit, change times or ticket numbers, refunds, drafts) can't be done in the app, or that they must use a desktop." },
+    "T2": { "name": "Hard to navigate / not intuitive", "rule": "Says the app or platform is confusing, hard to navigate, not intuitive, clunky, or hard to find things. Generic anger alone does not count." },
+    "T3": { "name": "Customer support unhelpful or AI-only", "rule": "Complains about support quality, reaching a human, AI chat loops, or not being able to contact anyone." },
+    "T4": { "name": "Fees too high or unfair", "rule": "Complains about fees, added charges, or fees not being refunded. 'Money hungry' counts." },
+    "T5": { "name": "Can't share the event or ticket link from the app", "rule": "Says there is no way to get or share a link to the event." },
+    "T6": { "name": "Payment and payout problems", "rule": "Funds not released, payments not received, double charges, or payment errors." },
+    "T7": { "name": "Attendee list and check-in limitations", "rule": "Problems reading, sorting or filtering attendees or ticket types during check-in." },
+    "T8": { "name": "Can't log in", "rule": "Sign-in fails, loops, or errors." },
+    "T9": { "name": "Event settings behave unexpectedly (sale times, privacy)", "rule": "Ticket sales start/stop at the wrong time by default, or privacy settings are ignored." },
+    "T10": { "name": "Bugs, errors and failed saves", "rule": "Describes the app or platform malfunctioning: errors, crashes, stuck saving, features that only work sometimes, 'glitchy'." },
+    "T11": { "name": "Event discovery and promotion don't deliver", "rule": "Organiser expected Eventbrite to help people find their event and it didn't (marketing, visibility, search)." }
+  },
+  "themes": {
+    "T1": ["appstore:us:14906141615", "appstore:us:14905272738", "appstore:us:14880011338", "appstore:gb:14767874753", "appstore:us:14489907405", "appstore:us:14293174582", "appstore:us:13910984912", "appstore:us:13824273443", "appstore:gb:13770440357", "appstore:us:13666667650", "appstore:us:13619417394", "appstore:gb:13324847714", "appstore:us:12847765242", "appstore:us:12845072215"],
+    "T2": ["appstore:us:14906141615", "appstore:us:14775665955", "appstore:gb:14767874753", "appstore:gb:14676693194", "appstore:us:14604739461", "appstore:us:14449171202", "appstore:us:14293174582", "appstore:us:14255066648", "appstore:us:13712660732", "appstore:us:13508347194", "appstore:us:12934979753"],
+    "T3": ["appstore:us:14697501423", "appstore:us:14604739461", "appstore:us:14282244072", "appstore:us:14229964200", "appstore:us:12931567659", "appstore:us:12869003781"],
+    "T4": ["appstore:us:14774970636", "appstore:us:14626099647", "appstore:gb:13324847714", "appstore:us:12931567659"],
+    "T5": ["appstore:us:14331443082", "appstore:us:13503202175", "appstore:us:12847765242"],
+    "T6": ["appstore:gb:14767874753", "appstore:us:14229964200", "appstore:us:13834597985", "appstore:us:12869003781"],
+    "T7": ["appstore:us:14744422686", "appstore:gb:14529675521"],
+    "T8": ["appstore:us:14283320781", "appstore:us:13198409387", "appstore:us:12951764249"],
+    "T9": ["appstore:us:14905272738", "appstore:us:14489907405", "appstore:gb:13324847714", "appstore:us:13231376570"],
+    "T10": ["appstore:us:14880011338", "appstore:gb:14767874753", "appstore:us:14604739461", "appstore:us:13834597985", "appstore:us:12934979753"],
+    "T11": ["appstore:gb:14767874753", "appstore:us:14539097248", "appstore:gb:13324847714"]
+  },
+  "churn_strict": ["appstore:gb:14767874753", "appstore:us:14604739461", "appstore:us:12931567659"],
+  "churn_strict_rule": "Says they have left or are leaving: 'Will be going to ticket tailor next week', 'picked another event platform', 'about to cease all business'.",
+  "churn_lenient_extra": ["appstore:us:14626099647", "appstore:us:14229964200", "appstore:us:13834597985", "appstore:us:13666667650"],
+  "churn_lenient_rule": "Strict, plus weaker signals: 'better companies', advising others to find a different agency, 'going back to the PC version', 'no support for this platform'.",
+  "rating_text_mismatch": ["appstore:us:14758767067", "appstore:us:14744422686"],
+  "rating_text_mismatch_rule": "Star rating points the other way from the text: a 1-star review with neutral/positive text, or a 5-star review whose body is a complaint.",
+  "off_topic": ["appstore:us:14636846739"],
+  "no_pain": ["appstore:us:14897379973", "appstore:us:14758767067", "appstore:us:14724363706", "appstore:us:14707754521", "appstore:us:14636846739", "appstore:us:14440882138", "appstore:us:14306010553", "appstore:us:13343116108", "appstore:us:13155002093", "appstore:us:13090223500", "appstore:us:12811383682"],
+  "eval_set": [
+    "appstore:us:14906141615", "appstore:us:14905272738", "appstore:us:14897379973", "appstore:us:14880011338", "appstore:us:14775665955",
+    "appstore:us:14774970636", "appstore:gb:14767874753", "appstore:us:14758767067", "appstore:us:14744422686", "appstore:us:14724363706",
+    "appstore:us:14707754521", "appstore:us:14697501423", "appstore:gb:14676693194", "appstore:us:14636846739", "appstore:us:14626099647",
+    "appstore:us:14604739461", "appstore:us:14539097248", "appstore:gb:14529675521", "appstore:us:14489907405", "appstore:us:14449171202",
+    "appstore:us:14440882138", "appstore:us:14331443082", "appstore:us:14306010553", "appstore:us:14293174582", "appstore:us:14283320781",
+    "appstore:us:14282244072", "appstore:us:14255066648", "appstore:us:14229964200", "appstore:us:13910984912", "appstore:us:13834597985",
+    "appstore:us:13824273443", "appstore:gb:13770440357", "appstore:us:13712660732", "appstore:us:13666667650", "appstore:us:13619417394",
+    "appstore:us:13508347194", "appstore:us:13503202175", "appstore:us:13343116108", "appstore:gb:13324847714", "appstore:us:13231376570",
+    "appstore:us:13198409387", "appstore:us:13155002093", "appstore:us:13090223500", "appstore:us:12951764249", "appstore:us:12934979753",
+    "appstore:us:12931567659", "appstore:us:12869003781", "appstore:us:12847765242", "appstore:us:12845072215", "appstore:us:12811383682"
+  ]
+}

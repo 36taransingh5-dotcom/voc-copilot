@@ -1,0 +1,53 @@
+{
+  "eventbrite": {
+    "name": "Eventbrite",
+    "apps": [
+      {
+        "store": "appstore",
+        "id": "487922291",
+        "name": "Eventbrite",
+        "segment": "attendee"
+      },
+      {
+        "store": "appstore",
+        "id": "368260521",
+        "name": "Eventbrite Organiser",
+        "segment": "organiser"
+      }
+    ],
+    "countries": [
+      "gb",
+      "us"
+    ]
+  },
+  "meetup": {
+    "name": "Meetup",
+    "apps": [
+      {
+        "store": "appstore",
+        "id": "375990038",
+        "name": "Meetup: Social Events & Groups",
+        "segment": "mixed"
+      }
+    ],
+    "countries": [
+      "gb",
+      "us"
+    ]
+  },
+  "revolut": {
+    "name": "Revolut",
+    "apps": [
+      {
+        "store": "appstore",
+        "id": "932493382",
+        "name": "Revolut: send, spend, and save",
+        "segment": "mixed"
+      }
+    ],
+    "countries": [
+      "gb"
+    ],
+    "note": "Not ingested yet. Run: npm run ingest -- revolut"
+  }
+}

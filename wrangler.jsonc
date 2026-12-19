@@ -1,0 +1,9 @@
+// Cloudflare Workers config: serves the read-only static build in dist/ (npm run build:static).
+// No Worker code: Cloudflare serves the files directly from its static assets feature.
+{
+  "name": "voc-copilot",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}
