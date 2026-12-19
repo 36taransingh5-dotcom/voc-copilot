@@ -190,6 +190,10 @@ dialog .row.end { justify-content: flex-end; margin-top: 4px; }
 dialog .row.end > * { flex: 0; }
 
 /* Narrow screens: the list is the page; a problem opens as a sheet from the right */
+.credit { padding-top: 28px; padding-bottom: 36px; font-size: 13px; color: var(--muted); }
+.credit a { color: inherit; text-underline-offset: 3px; }
+.credit a:hover { color: var(--accent); }
+
 @media (max-width: 1000px) {
   .wrap { padding: 0 20px; }
   .top { padding: 12px 20px; }

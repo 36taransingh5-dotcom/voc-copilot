@@ -4,6 +4,16 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Voice of customer copilot</title>
+  <meta name="description" content="Eventbrite and Meetup App Store reviews, grouped by an LLM into ranked problems, with every quote checked word for word against its review. A portfolio project by Taran Pal Singh." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Voice of customer copilot" />
+  <meta property="og:description" content="Eventbrite and Meetup App Store reviews, grouped by an LLM into ranked problems, with every quote checked word for word against its review. A portfolio project by Taran Pal Singh." />
+  <meta property="og:url" content="https://voc-copilot.voc-copilot.workers.dev/" />
+  <meta property="og:image" content="https://voc-copilot.voc-copilot.workers.dev/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The dashboard: Eventbrite Organiser app problems ranked by how many reviews raise them, with the top problem's checked quotes" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="data:," />
 </head>
@@ -14,7 +24,7 @@
       <span class="sub">Public app reviews in, cited product decisions out.</span>
     </div>
     <div class="controls">
-      <label class="product-picker"><span class="eyebrow">Product</span><select id="product"></select></label>
+      <label class="product-picker"><span class="eyebrow">Product</span><select id="product" autocomplete="off"></select></label>
       <span id="staticNote" class="static-note" hidden>Read-only demo · reviews from 18 Dec 2026</span>
       <button id="importBtn" class="ghost">Import reviews</button>
       <button id="analyseBtn">Run analysis</button>
@@ -59,6 +69,10 @@
       <ol id="allReviews" class="reviews"></ol>
     </section>
   </main>
+
+  <footer class="credit wrap">
+    Built by <a href="https://tarann.me">Taran Pal Singh</a> · <a href="https://github.com/36taransingh5-dotcom/voc-copilot">GitHub</a>
+  </footer>
 
   <div id="backdrop" class="backdrop" hidden></div>
 

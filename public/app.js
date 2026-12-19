@@ -35,7 +35,9 @@ async function loadProducts(select) {
     .filter((p) => p.review_count > 0)
     .map((p) => `<option value="${esc(p.slug)}">${esc(p.name)} (${p.review_count} reviews${p.has_analysis ? "" : ", not analysed"})</option>`)
     .join("");
-  if (select) sel.value = select;
+  // The URL hash beats whatever the browser remembers (it can restore the product picked on a past visit).
+  const wanted = select ? { product: select, segment: null } : readHash();
+  if (wanted.product) sel.value = wanted.product;
   const btn = $("#analyseBtn");
   if (STATIC) {
     // Read-only: no model key here, so no new analyses or imports.
@@ -45,8 +47,27 @@ async function loadProducts(select) {
   }
   btn.disabled = !state.hasKey;
   btn.title = state.hasKey ? `Runs ${data.model} on the newest reviews in each audience` : `Add ${data.key_name} to .env and restart the server`;
-  await loadProduct(sel.value);
+  await loadProduct(sel.value, wanted.segment);
 }
+
+// The URL hash says what is on screen: #<product>/<audience> (#eventbrite/organiser), or #<product> for a
+// product with one audience (#meetup). A bare audience (#organiser, #attendee) means the first product.
+function readHash() {
+  const [a, b] = decodeURIComponent(location.hash.slice(1)).split("/");
+  if (state.products.some((p) => p.slug === a && p.review_count > 0)) return { product: a, segment: b || null };
+  const first = state.products.find((p) => p.review_count > 0)?.slug ?? null;
+  if (a in SEGMENT_LABEL) return { product: first, segment: a };
+  return { product: null, segment: null };
+}
+
+function writeHash() {
+  if (!state.product) return;
+  const hash = segmentsAvailable().length > 1 ? `#${state.product}/${state.segment}` : `#${state.product}`;
+  if (location.hash !== hash) history.replaceState(null, "", hash); // replaceState: no history entry, no hashchange
+}
+
+// Open on the Organiser app where there is one: its problems are bigger and better evidenced.
+const defaultSegment = (segs) => (segs.includes("organiser") ? "organiser" : segs[0]);
 
 function resetSelection() {
   state.theme = 0;
@@ -55,7 +76,7 @@ function resetSelection() {
   state.howOpen = false;
 }
 
-async function loadProduct(slug) {
+async function loadProduct(slug, wantedSegment = null) {
   state.product = slug;
   resetSelection();
   if (!slug) return render();
@@ -66,9 +87,9 @@ async function loadProduct(slug) {
   state.reviews = reviews;
   state.analysis = analysis;
   const segs = segmentsAvailable();
-  const fromHash = location.hash.slice(1);
-  if (segs.includes(fromHash)) state.segment = fromHash;
-  if (!segs.includes(state.segment)) state.segment = segs[0];
+  if (segs.includes(wantedSegment)) state.segment = wantedSegment;
+  else if (!segs.includes(state.segment)) state.segment = defaultSegment(segs);
+  writeHash();
   render();
 }
 
@@ -308,9 +329,22 @@ $("#segments").addEventListener("click", (e) => {
   const seg = e.target.closest("[data-seg]")?.dataset.seg;
   if (!seg) return;
   state.segment = seg;
-  history.replaceState(null, "", `#${seg}`); // so a link opens this audience
+  writeHash(); // so a link opens this audience
   resetSelection();
   render();
+});
+// A hash typed or followed while the page is open.
+window.addEventListener("hashchange", () => {
+  const { product, segment } = readHash();
+  if (product && product !== state.product) {
+    $("#product").value = product;
+    loadProduct(product, segment);
+  } else if (segmentsAvailable().includes(segment) && segment !== state.segment) {
+    state.segment = segment;
+    writeHash();
+    resetSelection();
+    render();
+  } else writeHash();
 });
 $(".tabs").addEventListener("click", (e) => {
   const v = e.target.closest("[data-view]")?.dataset.view;

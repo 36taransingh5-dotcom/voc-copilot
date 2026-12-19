@@ -84,7 +84,7 @@ The goal is the opposite of that last one: **every claim has a count with a deno
 - **One problem at a time.** Selecting a problem opens its detail beside the list: the count, a short description, quotes checked word for word, why some reviewers are leaving, and a suggested fix with a metric. The up and down arrow keys move through the list.
 - **Reviews only when you ask.** "Read the review" under a quote, or "See the 17 reviews", swaps the detail panel to those reviews with the cited one highlighted. Browsing every review is a separate tab.
 - **Trust in one line.** "All 24 quotes checked word for word against their reviews", with "How we check" for the details and anything the checks dropped. Model, dates and sample size sit under "About this run".
-- **Audiences kept apart.** A switcher moves between the Attendee and Organiser apps, with "Why separate?" for the reason: pooling them blended 4 of 8 themes in the eval. The URL remembers the audience, so `…/#organiser` opens straight to it.
+- **Audiences kept apart.** A switcher moves between the Attendee and Organiser apps, with "Why separate?" for the reason: pooling them blended 4 of 8 themes in the eval. The URL names the product and audience (`#eventbrite/organiser`, `#meetup`), so a shared link opens the same view; Eventbrite opens on the Organiser app by default.
 - **Phones.** The list is the page, and a problem opens as a sheet.
 
 | Phone: the ranked list | Phone: a problem opened |

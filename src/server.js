@@ -9,7 +9,7 @@ import { analyseSegment, MODEL, hasKey, KEY_NAME } from "./lib/analyse.js";
 
 const PORT = Number(process.env.PORT || 8787);
 const PUBLIC = path.join(ROOT, "public");
-const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml" };
+const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png" };
 const SLUG = /^[a-z0-9-]{1,40}$/; // product names double as file names, so keep them safe
 
 function send(res, status, body) {
