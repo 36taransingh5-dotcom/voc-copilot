@@ -4,7 +4,9 @@
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
-import { ROOT, DATA_DIR, loadProducts, loadReviews, saveReviews, analysisPath, parseCsv, reviewsFromRows } from "./lib/reviews.js";
+import { ROOT, DATA_DIR, loadProducts, saveProducts, productAudiences, loadReviews, saveReviews, analysisPath, parseCsv, reviewsFromRows } from "./lib/reviews.js";
+import { searchApps, ingestProduct } from "./lib/ingest.js";
+import { companyConfig } from "./lib/companies.js";
 import { analyseSegment, MODEL, hasKey, KEY_NAME } from "./lib/analyse.js";
 
 const PORT = Number(process.env.PORT || 8787);
@@ -57,6 +59,23 @@ const server = http.createServer(async (req, res) => {
       if (req.method === "GET" && parts[1] === "products") {
         return send(res, 200, { products: listProducts(), model: MODEL, has_key: hasKey(), key_name: KEY_NAME });
       }
+      if (req.method === "GET" && parts[1] === "app-search") {
+        const q = (url.searchParams.get("q") || "").trim().slice(0, 80);
+        if (!q) return send(res, 400, { error: "Type an app or company name." });
+        return send(res, 200, { apps: await searchApps(q, { country: url.searchParams.get("country") || "gb" }) });
+      }
+      if (req.method === "POST" && parts[1] === "companies") {
+        const body = await readBody(req, 100_000);
+        if (!SLUG.test(body.slug || "")) return send(res, 400, { error: "The short name must be lowercase letters, numbers and dashes." });
+        let cfg;
+        try { cfg = companyConfig(body); } catch (err) { return send(res, 400, { error: err.message }); }
+        const config = loadProducts();
+        if (loadReviews(body.slug).length) return send(res, 409, { error: `"${body.slug}" already has reviews. Pick it from the Product list, or use another short name.` });
+        config[body.slug] = cfg;
+        saveProducts(config);
+        const out = await ingestProduct(body.slug, cfg, { log: (line) => console.log(line) });
+        return send(res, 200, { product: body.slug, ...out });
+      }
       const product = parts[2];
       if (product && !SLUG.test(product)) return send(res, 400, { error: "Product names are lowercase letters, numbers and dashes." });
 
@@ -89,7 +108,7 @@ const server = http.createServer(async (req, res) => {
         const out = { product, name: loadProducts()[product]?.name ?? product, model: MODEL, run_at: new Date().toISOString(), segments: {} };
         for (const segment of segments) {
           const appName = [...new Set(reviews.filter((r) => r.segment === segment).map((r) => r.app))].join(" + ");
-          out.segments[segment] = await analyseSegment(reviews, { product, segment, appName, sampleSize });
+          out.segments[segment] = await analyseSegment(reviews, { product, segment, appName, sampleSize, audiences: productAudiences(product) });
         }
         fs.mkdirSync(path.dirname(analysisPath(product)), { recursive: true });
         fs.writeFileSync(analysisPath(product), JSON.stringify(out, null, 2));

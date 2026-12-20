@@ -2,7 +2,7 @@
 // Usage: npm run analyse -- eventbrite [--sample 100]
 import fs from "node:fs";
 import path from "node:path";
-import { loadProducts, loadReviews, analysisPath } from "../lib/reviews.js";
+import { loadProducts, loadReviews, analysisPath, productAudiences } from "../lib/reviews.js";
 import { analyseSegment, MODEL, hasKey, KEY_NAME } from "../lib/analyse.js";
 
 const args = process.argv.slice(2);
@@ -32,7 +32,7 @@ const out = { product, name: products[product].name, model: MODEL, run_at: new D
 for (const segment of segments) {
   const appName = [...new Set(reviews.filter((r) => r.segment === segment).map((r) => r.app))].join(" + ");
   console.log(`Analysing ${product} / ${segment} (${appName})...`);
-  const result = await analyseSegment(reviews, { product, segment, appName, sampleSize });
+  const result = await analyseSegment(reviews, { product, segment, appName, sampleSize, audiences: productAudiences(product) });
   out.segments[segment] = result;
   const g = result.guardrail_log;
   console.log(

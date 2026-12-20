@@ -6,6 +6,8 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const stars = (n) => (n ? "★".repeat(n) + "☆".repeat(5 - n) : "no rating");
 const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
 const SEGMENT_LABEL = { attendee: "Attendee app", organiser: "Organiser app", mixed: "Single app (mixed audience)" };
+// Companies added from the App Store search can name their own audiences ("driver" → "Driver app").
+const segmentLabel = (s) => SEGMENT_LABEL[s] ?? `${s.charAt(0).toUpperCase()}${s.slice(1)} app`;
 // A problem raised by fewer reviews than this is listed as a weak signal, apart from the ranking.
 const MIN_REVIEWS = 3;
 const isWeak = (t) => t.count < MIN_REVIEWS;
@@ -47,6 +49,7 @@ async function loadProducts(select) {
     // Read-only: no model key here, so no new analyses or imports.
     btn.hidden = true;
     $("#importBtn").hidden = true;
+    $("#addCompanyBtn").hidden = true;
     $("#staticNote").hidden = false;
   }
   btn.disabled = !state.hasKey;
@@ -60,7 +63,7 @@ function readHash() {
   const [a, b] = decodeURIComponent(location.hash.slice(1)).split("/");
   if (state.products.some((p) => p.slug === a && p.review_count > 0)) return { product: a, segment: b || null };
   const first = state.products.find((p) => p.review_count > 0)?.slug ?? null;
-  if (a in SEGMENT_LABEL) return { product: first, segment: a };
+  if (a in SEGMENT_LABEL && a !== "mixed") return { product: first, segment: a };
   return { product: null, segment: null };
 }
 
@@ -99,7 +102,8 @@ async function loadProduct(slug, wantedSegment = null) {
 
 function segmentsAvailable() {
   const fromReviews = [...new Set(state.reviews.map((r) => r.segment))];
-  return ["attendee", "organiser", "mixed"].filter((s) => fromReviews.includes(s));
+  const known = ["attendee", "organiser", "mixed"];
+  return [...known.filter((s) => fromReviews.includes(s)), ...fromReviews.filter((s) => !known.includes(s)).sort()];
 }
 
 const currentRun = () => state.analysis?.segments?.[state.segment] ?? null;
@@ -121,14 +125,19 @@ function renderSegments() {
   const segs = segmentsAvailable();
   $("#segments").hidden = segs.length < 2; // one option isn't a choice
   $("#segments").innerHTML = segs
-    .map((s) => `<button data-seg="${s}" class="${s === state.segment ? "active" : ""}" aria-pressed="${s === state.segment}">${SEGMENT_LABEL[s] ?? esc(s)}</button>`)
+    .map((s) => `<button data-seg="${s}" class="${s === state.segment ? "active" : ""}" aria-pressed="${s === state.segment}">${esc(segmentLabel(s))}</button>`)
     .join("");
   const name = esc(productName());
   let why = "";
   if (segs.includes("attendee") && segs.includes("organiser")) {
     why = `<details><summary>Why separate?</summary><p>Attendees and organisers use different ${name} apps and have different problems, so each is analysed on its own. In our eval, pooling them blended 4 of 8 themes.</p></details>`;
+  } else if (segs.length > 1) {
+    why = `<details><summary>Why separate?</summary><p>${name} has a separate app for each audience. Each is analysed on its own, so one group's problems don't blend into another's.</p></details>`;
+  } else if (state.segment === "mixed" && currentRun()?.audiences?.length === 0) {
+    why = `One ${name} app for everyone.`;
   } else if (state.segment === "mixed") {
-    why = `One ${name} app for organisers and attendees alike, so each problem is labelled with its audience.`;
+    const who = currentRun()?.audiences?.length ? "all its users" : "organisers and attendees";
+    why = `One ${name} app for ${who} alike, so each problem is labelled with its audience.`;
   }
   $("#segmentWhy").innerHTML = why;
 }
@@ -202,7 +211,7 @@ function renderProblems() {
     ${first
       ? `<h1>${pct(first)}% of recent reviews say “${esc(first.name)}”</h1>
          <p class="lede">${second ? `Next: “${esc(second.name)}” (${pct(second)}%). ` : ""}Below, ${listNote}</p>`
-      : `<h1>No problem is raised by ${MIN_REVIEWS} or more reviews</h1><p class="lede">Below, ${listNote}</p>`}`;
+      : `<h1>No problem is raised by ${MIN_REVIEWS} or more reviews</h1><p class="lede">${fiveStarNote(run)}${weak.length ? `${plural(weak.length, "weak signal")} below.` : ""}</p>`}`;
   const max = Math.max(...run.themes.map((t) => t.count));
   const row = ({ t, i }, rank) => `<li><button class="row ${isWeak(t) ? "weak" : ""} ${state.theme === i ? "selected" : ""}" data-theme="${i}" aria-current="${state.theme === i}">
         <span class="rank">${rank}</span>
@@ -214,6 +223,13 @@ function renderProblems() {
     + (weak.length ? `<li class="weak-head"><p class="eyebrow">Weak signals, not ranked</p>
         <p class="muted">Each raised by fewer than ${MIN_REVIEWS} of ${run.sample_size} reviews: too few to act on without more evidence.</p></li>
         ${weak.map((x) => row(x, "·")).join("")}` : "");
+}
+
+// When nothing clears the bar, the usual reason is that recent reviews are mostly praise. Say so, with the count.
+function fiveStarNote(run) {
+  const ids = new Set(run.sample_review_ids ?? []);
+  const five = state.reviews.filter((r) => ids.has(r.id) && r.rating === 5).length;
+  return five ? `${five} of the ${run.sample_size} newest reviews give 5★, so there are few complaints to group. ` : "";
 }
 
 function renderAbout() {
@@ -278,7 +294,8 @@ function renderDetail() {
     t.churn_count ? `<span class="bad">${t.churn_count === 1 ? "1 reviewer says they" : `${t.churn_count} reviewers say they`} left or are leaving</span>` : "",
     t.high_rating_count ? `<span class="warn" title="Complaints with 4-5 stars can be sarcastic or mixed">${t.high_rating_count} rated 4-5★: worth reading in full</span>` : "",
     ...t.overlaps.map((o) => `<span class="warn" title="Jaccard ${o.jaccard.toFixed(2)}">Shares many reviews with “${esc(o.with)}”</span>`),
-    state.segment === "mixed" ? `<span>Audience: ${esc(t.audience)}</span>` : "",
+    // Older runs have no audiences list; they were all attendee/organiser.
+    state.segment === "mixed" && (run.audiences?.length ?? 1) > 0 ? `<span>Audience: ${esc(t.audience)}</span>` : "",
   ].filter(Boolean).join("");
   el.innerHTML = `<div class="detail-inner">
     <div class="detail-top"><p class="eyebrow">${isWeak(t) ? "Weak signal, not ranked" : `Problem ${run.themes.filter((x) => !isWeak(x)).indexOf(t) + 1} of ${run.themes.filter((x) => !isWeak(x)).length}`}</p>${close}</div>
@@ -420,6 +437,113 @@ $("#analyseBtn").addEventListener("click", async () => {
   } finally {
     btn.disabled = !state.hasKey;
     btn.textContent = "Run analysis";
+  }
+});
+
+// Add a company: search the App Store, pick its apps, then fetch their reviews and analyse them.
+const company = { results: [], picked: new Map() }; // picked: app id -> app
+const slugify = (s) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40);
+const parseAudiences = () => [...new Set($("#companyForm").audiences.value.split(",").map((a) => a.trim().toLowerCase()).filter(Boolean))];
+
+function renderAppResults() {
+  $("#appResults").innerHTML = company.results.map((a) => `<li><label>
+      <input type="checkbox" data-app="${esc(a.id)}" ${company.picked.has(a.id) ? "checked" : ""} />
+      ${a.icon ? `<img src="${esc(a.icon)}" alt="" />` : ""}
+      <span><span class="app-name">${esc(a.name)}</span><br /><span class="app-meta">${esc(a.seller)} · ${esc(a.genre)} · ${a.rating_count.toLocaleString()} ratings</span></span>
+    </label></li>`).join("");
+}
+
+function renderPickedApps() {
+  const f = $("#companyForm");
+  const audiences = parseAudiences();
+  $("#companyDetails").hidden = company.picked.size === 0;
+  $("#companySubmit").disabled = company.picked.size === 0;
+  const options = (sel) => [`<option value="mixed" ${sel === "mixed" ? "selected" : ""}>Everyone</option>`,
+    ...audiences.map((a) => `<option value="${esc(a)}" ${sel === a ? "selected" : ""}>${esc(a)}</option>`)].join("");
+  $("#pickedApps").innerHTML = [...company.picked.values()].map((a) => {
+    if (a.segment !== "mixed" && !audiences.includes(a.segment)) a.segment = "mixed";
+    return `<li><span>${esc(a.name)}</span><select data-seg-for="${esc(a.id)}" aria-label="Audience for ${esc(a.name)}">${options(a.segment)}</select></li>`;
+  }).join("");
+  if (!f.name.value && company.picked.size) {
+    const q = $("#appQuery").value.trim();
+    f.name.value = q.charAt(0).toUpperCase() + q.slice(1);
+    f.slug.value = slugify(f.name.value);
+  }
+}
+
+async function searchAppStore() {
+  const q = $("#appQuery").value.trim();
+  if (!q) return;
+  $("#companyMsg").textContent = "Searching the App Store…";
+  try {
+    const { apps } = await api(`/api/app-search?q=${encodeURIComponent(q)}`);
+    company.results = apps;
+    $("#companyMsg").textContent = apps.length ? "Tick the company's apps (up to 4)." : "No iPhone apps found. Try another name.";
+    renderAppResults();
+  } catch (err) {
+    $("#companyMsg").textContent = `Search failed: ${err.message}`;
+  }
+}
+
+$("#addCompanyBtn").addEventListener("click", () => {
+  company.results = [];
+  company.picked.clear();
+  $("#companyForm").reset();
+  $("#appResults").innerHTML = "";
+  $("#companyMsg").textContent = "";
+  renderPickedApps();
+  $("#companyDialog").showModal();
+  $("#appQuery").focus();
+});
+$("#appSearchBtn").addEventListener("click", searchAppStore);
+$("#appQuery").addEventListener("keydown", (e) => {
+  if (e.key !== "Enter") return;
+  e.preventDefault(); // search, don't submit the form
+  searchAppStore();
+});
+$("#appResults").addEventListener("change", (e) => {
+  const id = e.target.dataset.app;
+  if (!id) return;
+  if (e.target.checked) {
+    if (company.picked.size >= 4) { e.target.checked = false; $("#companyMsg").textContent = "Up to 4 apps per company."; return; }
+    const a = company.results.find((x) => x.id === id);
+    company.picked.set(id, { id, name: a.name, segment: "mixed" });
+  } else company.picked.delete(id);
+  renderPickedApps();
+});
+$("#pickedApps").addEventListener("change", (e) => {
+  const id = e.target.dataset.segFor;
+  if (id && company.picked.has(id)) company.picked.get(id).segment = e.target.value;
+});
+$("#companyForm").audiences.addEventListener("input", renderPickedApps);
+$("#companyForm").name.addEventListener("input", (e) => { $("#companyForm").slug.value = slugify(e.target.value); });
+$("#companySubmit").addEventListener("click", async (e) => {
+  e.preventDefault();
+  const f = $("#companyForm");
+  if (!f.reportValidity()) return;
+  const btn = $("#companySubmit");
+  const msg = $("#companyMsg");
+  btn.disabled = true;
+  const slug = f.slug.value;
+  try {
+    msg.textContent = `Fetching reviews for ${company.picked.size === 1 ? "1 app" : `${company.picked.size} apps`}… about ${20 * company.picked.size} seconds.`;
+    const added = await api("/api/companies", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name: f.name.value, slug, audiences: parseAudiences(), apps: [...company.picked.values()] }),
+    });
+    if (!added.total) throw new Error("No reviews came back from the App Store for these apps.");
+    if (state.hasKey) {
+      const segments = new Set([...company.picked.values()].map((a) => a.segment)).size;
+      msg.textContent = `Saved ${added.total} reviews. Analysing ${segments === 1 ? "them" : `${segments} audiences`}… about a minute each.`;
+      await api(`/api/analyse/${slug}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ sample_size: 100 }) });
+    }
+    history.replaceState(null, "", `#${slug}`);
+    await loadProducts(slug);
+    $("#companyDialog").close();
+  } catch (err) {
+    msg.textContent = `Couldn't add it: ${err.message}`;
+    btn.disabled = false;
   }
 });
 

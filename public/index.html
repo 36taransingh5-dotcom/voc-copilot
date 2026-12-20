@@ -27,6 +27,7 @@
     <div class="controls">
       <label class="product-picker"><span class="eyebrow">Product</span><select id="product" autocomplete="off"></select></label>
       <span id="staticNote" class="static-note" hidden>Read-only demo · reviews from 18 Dec 2026</span>
+      <button id="addCompanyBtn" class="ghost">Add a company</button>
       <button id="importBtn" class="ghost">Import reviews</button>
       <button id="analyseBtn">Run analysis</button>
     </div>
@@ -76,6 +77,33 @@
   </footer>
 
   <div id="backdrop" class="backdrop" hidden></div>
+
+  <dialog id="companyDialog">
+    <form method="dialog" id="companyForm">
+      <p class="eyebrow">Any company with an iPhone app</p>
+      <h2 class="serif">Add a company</h2>
+      <div class="search-row">
+        <input id="appQuery" type="search" placeholder="App or company name, e.g. Monzo" aria-label="App or company name" autocomplete="off" />
+        <button id="appSearchBtn" type="button">Search</button>
+      </div>
+      <ol id="appResults" class="app-results"></ol>
+      <div id="companyDetails" class="company-details" hidden>
+        <div class="row">
+          <label>Company name <input name="name" required maxlength="60" /></label>
+          <label>Short name <input name="slug" required pattern="[a-z0-9\-]{1,40}" title="Lowercase letters, numbers and dashes" /></label>
+        </div>
+        <label><span>Audiences <span class="muted">(optional)</span></span> <input name="audiences" placeholder="e.g. rider, driver" autocomplete="off" /></label>
+        <p class="muted">Leave this empty if one app serves everyone. If the company has a separate app for each kind of user, like Eventbrite's attendee and organiser apps, name the audiences and set each app's below: each audience is analysed on its own, so their problems don't blend.</p>
+        <ul id="pickedApps" class="picked-apps"></ul>
+        <p class="muted">Fetches up to 500 of the newest reviews per app from the UK and US App Stores (about 20 seconds per app), then runs one model call per audience over its newest 100.</p>
+      </div>
+      <p id="companyMsg" class="muted" role="status"></p>
+      <div class="row end">
+        <button value="cancel" class="ghost" formnovalidate>Close</button>
+        <button id="companySubmit" value="default" disabled>Fetch reviews and analyse</button>
+      </div>
+    </form>
+  </dialog>
 
   <dialog id="importDialog">
     <form method="dialog" id="importForm">

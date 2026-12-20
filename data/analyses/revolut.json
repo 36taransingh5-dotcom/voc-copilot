@@ -1,0 +1,1325 @@
+{
+  "product": "revolut",
+  "name": "Revolut",
+  "model": "gpt-6.3-astra",
+  "run_at": "2026-12-20T00:12:18.285Z",
+  "segments": {
+    "personal": {
+      "product": "revolut",
+      "segment": "personal",
+      "app": "Revolut — Mobile Finance",
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "prompt_version": "v1",
+      "audiences": [
+        "personal",
+        "business"
+      ],
+      "run_at": "2026-12-20T00:12:18.286Z",
+      "sample_size": 100,
+      "sample_review_ids": [
+        "appstore:gb:14929458244",
+        "appstore:gb:14929442728",
+        "appstore:gb:14929438851",
+        "appstore:gb:14929426375",
+        "appstore:gb:14929405493",
+        "appstore:gb:14929397745",
+        "appstore:gb:14929287276",
+        "appstore:gb:14929266050",
+        "appstore:gb:14929237432",
+        "appstore:gb:14929234809",
+        "appstore:gb:14929227627",
+        "appstore:gb:14929218961",
+        "appstore:gb:14929165138",
+        "appstore:gb:14929149668",
+        "appstore:gb:14929132530",
+        "appstore:gb:14929117616",
+        "appstore:us:14929108123",
+        "appstore:gb:14929074734",
+        "appstore:gb:14929011917",
+        "appstore:gb:14928968803",
+        "appstore:gb:14928922759",
+        "appstore:gb:14928920014",
+        "appstore:gb:14928912093",
+        "appstore:gb:14928881776",
+        "appstore:gb:14928874014",
+        "appstore:gb:14928818893",
+        "appstore:gb:14928805913",
+        "appstore:gb:14928793515",
+        "appstore:gb:14928785416",
+        "appstore:gb:14928746220",
+        "appstore:us:14928713871",
+        "appstore:gb:14928693552",
+        "appstore:gb:14928674700",
+        "appstore:gb:14928670038",
+        "appstore:gb:14928666548",
+        "appstore:gb:14928633063",
+        "appstore:gb:14928619242",
+        "appstore:gb:14928588710",
+        "appstore:gb:14928580807",
+        "appstore:gb:14928574768",
+        "appstore:gb:14928547841",
+        "appstore:gb:14928524681",
+        "appstore:gb:14928503492",
+        "appstore:gb:14928500120",
+        "appstore:gb:14928499176",
+        "appstore:gb:14928436833",
+        "appstore:gb:14928413399",
+        "appstore:gb:14928385143",
+        "appstore:gb:14928337159",
+        "appstore:gb:14928322613",
+        "appstore:gb:14928304354",
+        "appstore:gb:14928284686",
+        "appstore:gb:14928283273",
+        "appstore:gb:14928269527",
+        "appstore:gb:14928262074",
+        "appstore:gb:14928257183",
+        "appstore:gb:14928204615",
+        "appstore:gb:14928204317",
+        "appstore:gb:14928146358",
+        "appstore:us:14928105622",
+        "appstore:gb:14928094423",
+        "appstore:gb:14928091036",
+        "appstore:gb:14928082612",
+        "appstore:gb:14928033464",
+        "appstore:gb:14928025431",
+        "appstore:gb:14928005220",
+        "appstore:gb:14927978418",
+        "appstore:gb:14927966104",
+        "appstore:gb:14927964905",
+        "appstore:gb:14927963038",
+        "appstore:us:14927947256",
+        "appstore:gb:14927931415",
+        "appstore:gb:14927920457",
+        "appstore:gb:14927916641",
+        "appstore:gb:14927889594",
+        "appstore:gb:14927881231",
+        "appstore:gb:14927868821",
+        "appstore:gb:14927863467",
+        "appstore:gb:14927831472",
+        "appstore:gb:14927822534",
+        "appstore:gb:14927821587",
+        "appstore:gb:14927803636",
+        "appstore:gb:14927765039",
+        "appstore:gb:14927762563",
+        "appstore:gb:14927758294",
+        "appstore:gb:14927754331",
+        "appstore:gb:14927734130",
+        "appstore:gb:14927731327",
+        "appstore:gb:14927704413",
+        "appstore:gb:14927670994",
+        "appstore:gb:14927670662",
+        "appstore:gb:14927662861",
+        "appstore:gb:14927644490",
+        "appstore:gb:14927640415",
+        "appstore:gb:14927622525",
+        "appstore:gb:14927618638",
+        "appstore:gb:14927571242",
+        "appstore:gb:14927567848",
+        "appstore:gb:14927565916",
+        "appstore:gb:14927559877"
+      ],
+      "date_range": [
+        "2026-12-18",
+        "2026-12-18"
+      ],
+      "exclusions": {
+        "in_segment": 1000,
+        "non_english": 64,
+        "empty": 0,
+        "beyond_sample": 836
+      },
+      "status": {
+        "ok": true,
+        "level": "ok",
+        "message": ""
+      },
+      "served_by": "gpt-6.3-astra",
+      "seconds": 13,
+      "usage": {
+        "input_tokens": 4084,
+        "output_tokens": 605
+      },
+      "themes": [
+        {
+          "name": "Registration and verification are difficult to get through",
+          "description": "Customers encounter obstacles during registration, including unrecognised codes and frustrating webcam verification experiences with language barriers.",
+          "count": 2,
+          "sample_size": 100,
+          "share": 0.02,
+          "review_ids": [
+            "appstore:us:14929108123",
+            "appstore:gb:14927966104"
+          ],
+          "avg_rating": 4.5,
+          "high_rating_count": 2,
+          "quotes": [
+            {
+              "review_id": "appstore:us:14929108123",
+              "text": "The most annoying part is the web cam online verification most of the Germans are rude",
+              "rating": 4,
+              "high_rating": true
+            },
+            {
+              "review_id": "appstore:gb:14927966104",
+              "text": "App does not recognise my code Never received my card extremely difficult to register",
+              "rating": 5,
+              "high_rating": true
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Add a guided help option during registration and verification",
+            "rationale": "Provide contextual troubleshooting for rejected codes and a way to request verification assistance in the customer's preferred language without restarting registration.",
+            "metric": "Registration completion rate among customers who encounter verification difficulties."
+          },
+          "overlaps": [],
+          "audience": "personal"
+        }
+      ],
+      "sarcasm_flags": [
+        {
+          "review_id": "appstore:us:14928713871",
+          "reason": "The remark about customers’ financial needs being of little concern during the festive season sarcastically criticises Revolut’s explanation for the delay."
+        },
+        {
+          "review_id": "appstore:gb:14927966104",
+          "reason": "The maximum star rating contradicts an entirely negative review describing an unrecognised code, an undelivered card and extreme difficulty registering."
+        }
+      ],
+      "off_topic_ids": [
+        "appstore:gb:14928785416",
+        "appstore:gb:14928633063",
+        "appstore:gb:14927565916"
+      ],
+      "guardrail_log": {
+        "unknown_review_ids": 0,
+        "quotes_total": 2,
+        "quotes_verbatim": 2,
+        "quotes_dropped_not_verbatim": [],
+        "quotes_dropped_wrong_theme": 0,
+        "churn_total": 0,
+        "churn_verbatim": 0,
+        "themes_proposed": 1,
+        "themes_dropped": []
+      },
+      "raw": {
+        "themes": [
+          {
+            "name": "Registration and verification are difficult to get through",
+            "description": "Customers encounter obstacles during registration, including unrecognised codes and frustrating webcam verification experiences with language barriers.",
+            "audience": "personal",
+            "review_ids": [
+              "R17",
+              "R68"
+            ],
+            "quotes": [
+              {
+                "review_id": "R17",
+                "text": "The most annoying part is the web cam online verification most of the Germans are rude"
+              },
+              {
+                "review_id": "R68",
+                "text": "App does not recognise my code\nNever received my card extremely difficult to register"
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Add a guided help option during registration and verification",
+              "rationale": "Provide contextual troubleshooting for rejected codes and a way to request verification assistance in the customer's preferred language without restarting registration.",
+              "metric": "Registration completion rate among customers who encounter verification difficulties."
+            }
+          }
+        ],
+        "sarcasm_flags": [
+          {
+            "review_id": "R31",
+            "reason": "The remark about customers’ financial needs being of little concern during the festive season sarcastically criticises Revolut’s explanation for the delay."
+          },
+          {
+            "review_id": "R68",
+            "reason": "The maximum star rating contradicts an entirely negative review describing an unrecognised code, an undelivered card and extreme difficulty registering."
+          }
+        ],
+        "off_topic_ids": [
+          "R29",
+          "R36",
+          "R99"
+        ]
+      },
+      "local_ids": {
+        "R1": "appstore:gb:14929458244",
+        "R2": "appstore:gb:14929442728",
+        "R3": "appstore:gb:14929438851",
+        "R4": "appstore:gb:14929426375",
+        "R5": "appstore:gb:14929405493",
+        "R6": "appstore:gb:14929397745",
+        "R7": "appstore:gb:14929287276",
+        "R8": "appstore:gb:14929266050",
+        "R9": "appstore:gb:14929237432",
+        "R10": "appstore:gb:14929234809",
+        "R11": "appstore:gb:14929227627",
+        "R12": "appstore:gb:14929218961",
+        "R13": "appstore:gb:14929165138",
+        "R14": "appstore:gb:14929149668",
+        "R15": "appstore:gb:14929132530",
+        "R16": "appstore:gb:14929117616",
+        "R17": "appstore:us:14929108123",
+        "R18": "appstore:gb:14929074734",
+        "R19": "appstore:gb:14929011917",
+        "R20": "appstore:gb:14928968803",
+        "R21": "appstore:gb:14928922759",
+        "R22": "appstore:gb:14928920014",
+        "R23": "appstore:gb:14928912093",
+        "R24": "appstore:gb:14928881776",
+        "R25": "appstore:gb:14928874014",
+        "R26": "appstore:gb:14928818893",
+        "R27": "appstore:gb:14928805913",
+        "R28": "appstore:gb:14928793515",
+        "R29": "appstore:gb:14928785416",
+        "R30": "appstore:gb:14928746220",
+        "R31": "appstore:us:14928713871",
+        "R32": "appstore:gb:14928693552",
+        "R33": "appstore:gb:14928674700",
+        "R34": "appstore:gb:14928670038",
+        "R35": "appstore:gb:14928666548",
+        "R36": "appstore:gb:14928633063",
+        "R37": "appstore:gb:14928619242",
+        "R38": "appstore:gb:14928588710",
+        "R39": "appstore:gb:14928580807",
+        "R40": "appstore:gb:14928574768",
+        "R41": "appstore:gb:14928547841",
+        "R42": "appstore:gb:14928524681",
+        "R43": "appstore:gb:14928503492",
+        "R44": "appstore:gb:14928500120",
+        "R45": "appstore:gb:14928499176",
+        "R46": "appstore:gb:14928436833",
+        "R47": "appstore:gb:14928413399",
+        "R48": "appstore:gb:14928385143",
+        "R49": "appstore:gb:14928337159",
+        "R50": "appstore:gb:14928322613",
+        "R51": "appstore:gb:14928304354",
+        "R52": "appstore:gb:14928284686",
+        "R53": "appstore:gb:14928283273",
+        "R54": "appstore:gb:14928269527",
+        "R55": "appstore:gb:14928262074",
+        "R56": "appstore:gb:14928257183",
+        "R57": "appstore:gb:14928204615",
+        "R58": "appstore:gb:14928204317",
+        "R59": "appstore:gb:14928146358",
+        "R60": "appstore:us:14928105622",
+        "R61": "appstore:gb:14928094423",
+        "R62": "appstore:gb:14928091036",
+        "R63": "appstore:gb:14928082612",
+        "R64": "appstore:gb:14928033464",
+        "R65": "appstore:gb:14928025431",
+        "R66": "appstore:gb:14928005220",
+        "R67": "appstore:gb:14927978418",
+        "R68": "appstore:gb:14927966104",
+        "R69": "appstore:gb:14927964905",
+        "R70": "appstore:gb:14927963038",
+        "R71": "appstore:us:14927947256",
+        "R72": "appstore:gb:14927931415",
+        "R73": "appstore:gb:14927920457",
+        "R74": "appstore:gb:14927916641",
+        "R75": "appstore:gb:14927889594",
+        "R76": "appstore:gb:14927881231",
+        "R77": "appstore:gb:14927868821",
+        "R78": "appstore:gb:14927863467",
+        "R79": "appstore:gb:14927831472",
+        "R80": "appstore:gb:14927822534",
+        "R81": "appstore:gb:14927821587",
+        "R82": "appstore:gb:14927803636",
+        "R83": "appstore:gb:14927765039",
+        "R84": "appstore:gb:14927762563",
+        "R85": "appstore:gb:14927758294",
+        "R86": "appstore:gb:14927754331",
+        "R87": "appstore:gb:14927734130",
+        "R88": "appstore:gb:14927731327",
+        "R89": "appstore:gb:14927704413",
+        "R90": "appstore:gb:14927670994",
+        "R91": "appstore:gb:14927670662",
+        "R92": "appstore:gb:14927662861",
+        "R93": "appstore:gb:14927644490",
+        "R94": "appstore:gb:14927640415",
+        "R95": "appstore:gb:14927622525",
+        "R96": "appstore:gb:14927618638",
+        "R97": "appstore:gb:14927571242",
+        "R98": "appstore:gb:14927567848",
+        "R99": "appstore:gb:14927565916",
+        "R100": "appstore:gb:14927559877"
+      }
+    },
+    "business": {
+      "product": "revolut",
+      "segment": "business",
+      "app": "Revolut Business",
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "prompt_version": "v1",
+      "audiences": [
+        "personal",
+        "business"
+      ],
+      "run_at": "2026-12-20T00:12:31.225Z",
+      "sample_size": 100,
+      "sample_review_ids": [
+        "appstore:gb:14914925639",
+        "appstore:gb:14912118786",
+        "appstore:gb:14887694189",
+        "appstore:gb:14886558633",
+        "appstore:gb:14886277316",
+        "appstore:gb:14879682629",
+        "appstore:gb:14872299980",
+        "appstore:gb:14862225558",
+        "appstore:gb:14861195539",
+        "appstore:gb:14860176017",
+        "appstore:gb:14859888111",
+        "appstore:gb:14854041333",
+        "appstore:gb:14853594120",
+        "appstore:gb:14849148477",
+        "appstore:gb:14848648389",
+        "appstore:gb:14843485966",
+        "appstore:us:14833200500",
+        "appstore:gb:14827913834",
+        "appstore:gb:14823958446",
+        "appstore:gb:14813612283",
+        "appstore:gb:14810368887",
+        "appstore:gb:14798635631",
+        "appstore:gb:14785615803",
+        "appstore:gb:14774611055",
+        "appstore:gb:14774104832",
+        "appstore:gb:14751346587",
+        "appstore:gb:14750594916",
+        "appstore:gb:14745926894",
+        "appstore:gb:14721492078",
+        "appstore:gb:14707038759",
+        "appstore:gb:14692935091",
+        "appstore:gb:14692229179",
+        "appstore:us:14691295508",
+        "appstore:gb:14688267265",
+        "appstore:us:14673231225",
+        "appstore:gb:14648686875",
+        "appstore:gb:14632447208",
+        "appstore:us:14629825922",
+        "appstore:gb:14629720458",
+        "appstore:gb:14614050493",
+        "appstore:gb:14610113033",
+        "appstore:gb:14607593502",
+        "appstore:gb:14602882676",
+        "appstore:gb:14584701928",
+        "appstore:gb:14579175989",
+        "appstore:gb:14578615173",
+        "appstore:gb:14578089388",
+        "appstore:gb:14572968335",
+        "appstore:gb:14565783097",
+        "appstore:gb:14556479202",
+        "appstore:us:14547825205",
+        "appstore:gb:14546556282",
+        "appstore:gb:14536414190",
+        "appstore:gb:14520787932",
+        "appstore:gb:14498276764",
+        "appstore:gb:14496956999",
+        "appstore:us:14481139143",
+        "appstore:gb:14475456893",
+        "appstore:gb:14474149546",
+        "appstore:gb:14472241083",
+        "appstore:gb:14471230797",
+        "appstore:gb:14471189415",
+        "appstore:gb:14462008510",
+        "appstore:gb:14451968370",
+        "appstore:gb:14451463728",
+        "appstore:gb:14447730167",
+        "appstore:gb:14444221816",
+        "appstore:gb:14438784849",
+        "appstore:gb:14438322883",
+        "appstore:gb:14430786206",
+        "appstore:gb:14426017103",
+        "appstore:gb:14398054443",
+        "appstore:gb:14387427884",
+        "appstore:gb:14383683072",
+        "appstore:gb:14382468309",
+        "appstore:gb:14369925059",
+        "appstore:gb:14369724603",
+        "appstore:gb:14368681095",
+        "appstore:gb:14367307060",
+        "appstore:gb:14365807706",
+        "appstore:gb:14362279127",
+        "appstore:gb:14358786084",
+        "appstore:gb:14354116161",
+        "appstore:gb:14353817625",
+        "appstore:gb:14339545062",
+        "appstore:gb:14323018312",
+        "appstore:gb:14318189322",
+        "appstore:gb:14311485038",
+        "appstore:gb:14311209187",
+        "appstore:gb:14310717926",
+        "appstore:gb:14306699955",
+        "appstore:gb:14301274027",
+        "appstore:gb:14298298366",
+        "appstore:gb:14297504309",
+        "appstore:gb:14297322034",
+        "appstore:gb:14295712612",
+        "appstore:gb:14282345722",
+        "appstore:gb:14281126389",
+        "appstore:gb:14280858540",
+        "appstore:gb:14279769097"
+      ],
+      "date_range": [
+        "2026-07-08",
+        "2026-12-14"
+      ],
+      "exclusions": {
+        "in_segment": 293,
+        "non_english": 4,
+        "empty": 0,
+        "beyond_sample": 189
+      },
+      "status": {
+        "ok": true,
+        "level": "ok",
+        "message": ""
+      },
+      "served_by": "gpt-6.3-astra",
+      "seconds": 55,
+      "usage": {
+        "input_tokens": 6470,
+        "output_tokens": 3571
+      },
+      "themes": [
+        {
+          "name": "Support says it can’t do anything or won’t take a disputed decision further",
+          "description": "Customers challenging account restrictions, payment problems, promotion decisions or closure requirements report that support repeats stock answers, refuses to intervene or offers no meaningful escalation path.",
+          "count": 9,
+          "sample_size": 100,
+          "share": 0.09,
+          "review_ids": [
+            "appstore:gb:14860176017",
+            "appstore:us:14691295508",
+            "appstore:gb:14536414190",
+            "appstore:gb:14475456893",
+            "appstore:gb:14444221816",
+            "appstore:gb:14339545062",
+            "appstore:gb:14311209187",
+            "appstore:gb:14310717926",
+            "appstore:gb:14279769097"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:gb:14475456893",
+              "text": "we can not do anything, these are internal processes out of our control",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:gb:14536414190",
+              "text": "Instead, I have been left repeatedly contacting support only to receive variations of the same scripted response",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:gb:14444221816",
+              "text": "They said that something must have glitched on their end and that they couldn't do anything about it",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:gb:14860176017",
+              "text": "Am closing the account straight!"
+            },
+            {
+              "review_id": "appstore:us:14691295508",
+              "text": "I had to send more money in order to get the account closed after a week of trying"
+            },
+            {
+              "review_id": "appstore:gb:14444221816",
+              "text": "Needless to say that my husband closed his account and I'm now also looking for another bank"
+            },
+            {
+              "review_id": "appstore:gb:14339545062",
+              "text": "Refused to refund the £10 monthly fee I only paid for the offer"
+            },
+            {
+              "review_id": "appstore:gb:14310717926",
+              "text": "I will be moving my business elsewhere and cannot recommend Revolut Business to any serious business owner"
+            }
+          ],
+          "churn_count": 5,
+          "roadmap_item": {
+            "title": "Give support a specialist escalation workflow for unresolved disputes",
+            "rationale": "Allow agents to transfer disputed decisions to the responsible team with the customer's evidence attached, a named case owner and a visible next-update deadline.",
+            "metric": "Repeat contact rate for unresolved disputes after escalation."
+          },
+          "overlaps": [],
+          "audience": "business"
+        },
+        {
+          "name": "Account restrictions and holds leave businesses without access to their money",
+          "description": "Businesses report losing access to their balances or incoming payments when Revolut imposes restrictions, conducts checks or holds merchant proceeds. Delayed access disrupts cash flow and can prevent businesses from operating.",
+          "count": 8,
+          "sample_size": 100,
+          "share": 0.08,
+          "review_ids": [
+            "appstore:gb:14886277316",
+            "appstore:gb:14565783097",
+            "appstore:gb:14536414190",
+            "appstore:gb:14323018312",
+            "appstore:gb:14311209187",
+            "appstore:gb:14310717926",
+            "appstore:gb:14295712612",
+            "appstore:gb:14279769097"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:gb:14565783097",
+              "text": "I can't do or receive any transactions and I have no access to the money that's in there",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:gb:14536414190",
+              "text": "Despite providing the requested information, my funds remain unavailable and I continue to receive essentially the same generic response",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:gb:14310717926",
+              "text": "As a business owner, I find it unacceptable to pay a premium subscription and still be denied timely access to my own money",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:gb:14310717926",
+              "text": "I will be moving my business elsewhere and cannot recommend Revolut Business to any serious business owner"
+            }
+          ],
+          "churn_count": 1,
+          "roadmap_item": {
+            "title": "Introduce a review queue for overdue business fund holds",
+            "rationale": "Automatically route holds that exceed their expected review window to a designated operations team for reassessment, while preserving mandatory compliance checks.",
+            "metric": "Median time from funds becoming unavailable to release or a final restriction decision."
+          },
+          "overlaps": [],
+          "audience": "business"
+        },
+        {
+          "name": "Business payments get stopped, returned or blocked",
+          "description": "Customers report that routine payments, outgoing transfers and incoming client payments fail or are blocked, sometimes repeatedly, even when the same transactions work with other banks.",
+          "count": 5,
+          "sample_size": 100,
+          "share": 0.05,
+          "review_ids": [
+            "appstore:gb:14565783097",
+            "appstore:gb:14475456893",
+            "appstore:gb:14369724603",
+            "appstore:gb:14282345722",
+            "appstore:gb:14279769097"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:gb:14475456893",
+              "text": "Critical business transactions are getting stopped repeatedly",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:gb:14369724603",
+              "text": "Money that I sent was returned, and certain payments were subsequently blocked",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:gb:14282345722",
+              "text": "With Revolut business my clients could not sent me £9600",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:gb:14282345722",
+              "text": "Same issues with my personal account which is why I stopped using the personal"
+            }
+          ],
+          "churn_count": 1,
+          "roadmap_item": {
+            "title": "Add a recovery flow for blocked business payments",
+            "rationale": "Give customers an actionable payment status, a permitted reason for the block and a way to complete any outstanding verification without repeatedly attempting the transfer.",
+            "metric": "Successful completion rate for initially blocked payments eligible for customer action."
+          },
+          "overlaps": [],
+          "audience": "both"
+        },
+        {
+          "name": "Joining bonuses and referral rewards aren’t paid",
+          "description": "Customers say they followed promotional instructions but were denied advertised rewards because of disputed link tracking, browser activity or unexpected eligibility exclusions.",
+          "count": 4,
+          "sample_size": 100,
+          "share": 0.04,
+          "review_ids": [
+            "appstore:gb:14860176017",
+            "appstore:gb:14798635631",
+            "appstore:gb:14444221816",
+            "appstore:gb:14339545062"
+          ],
+          "avg_rating": 1.5,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:gb:14860176017",
+              "text": "i scanned the qr code and followed the process accordingly but they still rejected the claim mentioning I may have refred the browser!",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:gb:14444221816",
+              "text": "They claimed he didn't used my personal referral link when I know for a fact that he did as I was there",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:gb:14339545062",
+              "text": "Offer never paid, told it was down to an internal link-tracking issue on their end, not anything I did wrong",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:gb:14860176017",
+              "text": "Am closing the account straight!"
+            },
+            {
+              "review_id": "appstore:gb:14798635631",
+              "text": "Will stick with starling for my business account"
+            },
+            {
+              "review_id": "appstore:gb:14444221816",
+              "text": "Needless to say that my husband closed his account and I'm now also looking for another bank"
+            },
+            {
+              "review_id": "appstore:gb:14339545062",
+              "text": "Refused to refund the £10 monthly fee I only paid for the offer"
+            }
+          ],
+          "churn_count": 4,
+          "roadmap_item": {
+            "title": "Show promotion eligibility and referral tracking before signup",
+            "rationale": "Display whether the offer has been attributed successfully, whether the applicant is eligible and which qualifying actions remain before customers commit to a paid plan.",
+            "metric": "Disputed reward claims per completed promotional signup."
+          },
+          "overlaps": [],
+          "audience": "business"
+        },
+        {
+          "name": "It’s difficult to find features in the app",
+          "description": "Customers struggle to locate banking functions and support contact information, sometimes relying on search to navigate the interface.",
+          "count": 3,
+          "sample_size": 100,
+          "share": 0.03,
+          "review_ids": [
+            "appstore:gb:14798635631",
+            "appstore:gb:14301274027",
+            "appstore:gb:14297504309"
+          ],
+          "avg_rating": 3,
+          "high_rating_count": 1,
+          "quotes": [
+            {
+              "review_id": "appstore:gb:14798635631",
+              "text": "UI is poor, difficult to find anything without searching, constant \"get started\" reminders",
+              "rating": 3,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:gb:14301274027",
+              "text": "I do find the app slightly hard to navigate sometimes but all the functions are there and work when I find them",
+              "rating": 5,
+              "high_rating": true
+            },
+            {
+              "review_id": "appstore:gb:14297504309",
+              "text": "i cannot find contact email in the app as well",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [
+            {
+              "review_id": "appstore:gb:14798635631",
+              "text": "Will stick with starling for my business account"
+            }
+          ],
+          "churn_count": 1,
+          "roadmap_item": {
+            "title": "Add a browsable directory of banking features and support options",
+            "rationale": "Provide a consistent navigation destination with clearly labelled banking tasks and contact options so customers do not have to know the right search terms.",
+            "metric": "Task completion rate without using search in navigation usability tests."
+          },
+          "overlaps": [],
+          "audience": "business"
+        },
+        {
+          "name": "Opening a business account drags on despite supplying extensive paperwork",
+          "description": "Applicants describe unusually demanding documentation requirements and lengthy onboarding reviews, with no assurance that submitting the requested documents will lead to account approval.",
+          "count": 2,
+          "sample_size": 100,
+          "share": 0.02,
+          "review_ids": [
+            "appstore:gb:14879682629",
+            "appstore:gb:14353817625"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:gb:14879682629",
+              "text": "at the end they said we can not open your account even I am doing legit business on eBay",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:gb:14353817625",
+              "text": "The process to open an account is impossible, with Revolut requesting documentation required by no other banks, including traditional lenders",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Provide a business-specific document checklist before application submission",
+            "rationale": "Tailor the checklist to the applicant's jurisdiction and business type, identify missing evidence upfront and show which submitted documents have been accepted.",
+            "metric": "Median time from initial document submission to an onboarding decision."
+          },
+          "overlaps": [],
+          "audience": "business"
+        },
+        {
+          "name": "Identity checks fail without telling me how to fix them",
+          "description": "Customers encounter rejected passport images or failed identity submissions without useful feedback about what to change before trying again.",
+          "count": 2,
+          "sample_size": 100,
+          "share": 0.02,
+          "review_ids": [
+            "appstore:gb:14584701928",
+            "appstore:gb:14297504309"
+          ],
+          "avg_rating": 1,
+          "high_rating_count": 0,
+          "quotes": [
+            {
+              "review_id": "appstore:gb:14584701928",
+              "text": "Getting message to blurry despite taking image in well lit environment and image appearing clear on device",
+              "rating": 1,
+              "high_rating": false
+            },
+            {
+              "review_id": "appstore:gb:14297504309",
+              "text": "it silently failed and ask me to submit again. i didn't get an email and don't know what is wrong",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Show actionable identity verification failure messages",
+            "rationale": "Explain whether a submission failed because of image quality, document validation or a technical error, and provide a relevant retry or manual review option.",
+            "metric": "Successful verification rate following an initial document rejection."
+          },
+          "overlaps": [],
+          "audience": "unclear"
+        },
+        {
+          "name": "Business verification sends me to the wrong account",
+          "description": "Authentication requests appear under the wrong business entity or require access to an old personal account, creating unnecessary obstacles to accessing business banking features.",
+          "count": 2,
+          "sample_size": 100,
+          "share": 0.02,
+          "review_ids": [
+            "appstore:gb:14914925639",
+            "appstore:gb:14827913834"
+          ],
+          "avg_rating": 2.5,
+          "high_rating_count": 1,
+          "quotes": [
+            {
+              "review_id": "appstore:gb:14914925639",
+              "text": "MFA requests for one entity often appear in the wrong entity, which is confusing and tedious",
+              "rating": 4,
+              "high_rating": true
+            },
+            {
+              "review_id": "appstore:gb:14827913834",
+              "text": "having to try verifying my personal card in order to get access to my business card",
+              "rating": 1,
+              "high_rating": false
+            }
+          ],
+          "churn_signals": [],
+          "churn_count": 0,
+          "roadmap_item": {
+            "title": "Bind authentication prompts to the requesting business entity",
+            "rationale": "Label each verification request with the relevant business and route customers directly to the correct authentication context without requiring unrelated account access.",
+            "metric": "Authentication completion rate without switching account contexts."
+          },
+          "overlaps": [],
+          "audience": "business"
+        }
+      ],
+      "sarcasm_flags": [
+        {
+          "review_id": "appstore:gb:14886277316",
+          "reason": "“Hope you love talking to a chatbot!!” is a sarcastic criticism of support rather than a recommendation."
+        },
+        {
+          "review_id": "appstore:gb:14607593502",
+          "reason": "The opening praise is an ironic setup for the complaint that the service becomes dire when problems arise."
+        },
+        {
+          "review_id": "appstore:gb:14444221816",
+          "reason": "“computer says no…” mockingly characterises the support team's refusal to resolve the disputed referral reward."
+        }
+      ],
+      "off_topic_ids": [],
+      "guardrail_log": {
+        "unknown_review_ids": 0,
+        "quotes_total": 21,
+        "quotes_verbatim": 21,
+        "quotes_dropped_not_verbatim": [],
+        "quotes_dropped_wrong_theme": 0,
+        "churn_total": 12,
+        "churn_verbatim": 12,
+        "themes_proposed": 8,
+        "themes_dropped": []
+      },
+      "raw": {
+        "themes": [
+          {
+            "name": "Account restrictions and holds leave businesses without access to their money",
+            "description": "Businesses report losing access to their balances or incoming payments when Revolut imposes restrictions, conducts checks or holds merchant proceeds. Delayed access disrupts cash flow and can prevent businesses from operating.",
+            "audience": "business",
+            "review_ids": [
+              "R5",
+              "R49",
+              "R53",
+              "R86",
+              "R89",
+              "R90",
+              "R96",
+              "R100"
+            ],
+            "quotes": [
+              {
+                "review_id": "R49",
+                "text": "I can’t do or receive any transactions and I have no access to the money that’s in there."
+              },
+              {
+                "review_id": "R53",
+                "text": "Despite providing the requested information, my funds remain unavailable and I continue to receive essentially the same generic response"
+              },
+              {
+                "review_id": "R90",
+                "text": "As a business owner, I find it unacceptable to pay a premium subscription and still be denied timely access to my own money."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R90",
+                "text": "I will be moving my business elsewhere and cannot recommend Revolut Business to any serious business owner."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Introduce a review queue for overdue business fund holds",
+              "rationale": "Automatically route holds that exceed their expected review window to a designated operations team for reassessment, while preserving mandatory compliance checks.",
+              "metric": "Median time from funds becoming unavailable to release or a final restriction decision."
+            }
+          },
+          {
+            "name": "Business payments get stopped, returned or blocked",
+            "description": "Customers report that routine payments, outgoing transfers and incoming client payments fail or are blocked, sometimes repeatedly, even when the same transactions work with other banks.",
+            "audience": "both",
+            "review_ids": [
+              "R49",
+              "R58",
+              "R77",
+              "R97",
+              "R100"
+            ],
+            "quotes": [
+              {
+                "review_id": "R58",
+                "text": "Critical business transactions are getting stopped repeatedly."
+              },
+              {
+                "review_id": "R77",
+                "text": "Money that I sent was returned, and certain payments were subsequently blocked."
+              },
+              {
+                "review_id": "R97",
+                "text": "With Revolut business my clients could not sent me £9600."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R97",
+                "text": "Same issues with my personal account which is why I stopped using the personal."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Add a recovery flow for blocked business payments",
+              "rationale": "Give customers an actionable payment status, a permitted reason for the block and a way to complete any outstanding verification without repeatedly attempting the transfer.",
+              "metric": "Successful completion rate for initially blocked payments eligible for customer action."
+            }
+          },
+          {
+            "name": "Support says it can’t do anything or won’t take a disputed decision further",
+            "description": "Customers challenging account restrictions, payment problems, promotion decisions or closure requirements report that support repeats stock answers, refuses to intervene or offers no meaningful escalation path.",
+            "audience": "business",
+            "review_ids": [
+              "R10",
+              "R33",
+              "R53",
+              "R58",
+              "R67",
+              "R85",
+              "R89",
+              "R90",
+              "R100"
+            ],
+            "quotes": [
+              {
+                "review_id": "R58",
+                "text": "we can not do anything, these are internal processes out of our control"
+              },
+              {
+                "review_id": "R53",
+                "text": "Instead, I have been left repeatedly contacting support only to receive variations of the same scripted response."
+              },
+              {
+                "review_id": "R67",
+                "text": "They said that something must have glitched on their end and that they couldn’t do anything about it."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R10",
+                "text": "Am closing the account straight!"
+              },
+              {
+                "review_id": "R33",
+                "text": "I had to send more money in order to get the account closed after a week of trying."
+              },
+              {
+                "review_id": "R67",
+                "text": "Needless to say that my husband closed his account and I’m now also looking for another bank."
+              },
+              {
+                "review_id": "R85",
+                "text": "Refused to refund the £10 monthly fee I only paid for the offer."
+              },
+              {
+                "review_id": "R90",
+                "text": "I will be moving my business elsewhere and cannot recommend Revolut Business to any serious business owner."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Give support a specialist escalation workflow for unresolved disputes",
+              "rationale": "Allow agents to transfer disputed decisions to the responsible team with the customer's evidence attached, a named case owner and a visible next-update deadline.",
+              "metric": "Repeat contact rate for unresolved disputes after escalation."
+            }
+          },
+          {
+            "name": "Joining bonuses and referral rewards aren’t paid",
+            "description": "Customers say they followed promotional instructions but were denied advertised rewards because of disputed link tracking, browser activity or unexpected eligibility exclusions.",
+            "audience": "business",
+            "review_ids": [
+              "R10",
+              "R22",
+              "R67",
+              "R85"
+            ],
+            "quotes": [
+              {
+                "review_id": "R10",
+                "text": "i scanned the qr code and followed the process accordingly but they still rejected the claim mentioning I may have refred the browser!"
+              },
+              {
+                "review_id": "R67",
+                "text": "They claimed he didn’t used my personal referral link when I know for a fact that he did as I was there."
+              },
+              {
+                "review_id": "R85",
+                "text": "Offer never paid, told it was down to an internal link-tracking issue on their end, not anything I did wrong."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R10",
+                "text": "Am closing the account straight!"
+              },
+              {
+                "review_id": "R22",
+                "text": "Will stick with starling for my business account"
+              },
+              {
+                "review_id": "R67",
+                "text": "Needless to say that my husband closed his account and I’m now also looking for another bank."
+              },
+              {
+                "review_id": "R85",
+                "text": "Refused to refund the £10 monthly fee I only paid for the offer."
+              }
+            ],
+            "roadmap_item": {
+              "title": "Show promotion eligibility and referral tracking before signup",
+              "rationale": "Display whether the offer has been attributed successfully, whether the applicant is eligible and which qualifying actions remain before customers commit to a paid plan.",
+              "metric": "Disputed reward claims per completed promotional signup."
+            }
+          },
+          {
+            "name": "Opening a business account drags on despite supplying extensive paperwork",
+            "description": "Applicants describe unusually demanding documentation requirements and lengthy onboarding reviews, with no assurance that submitting the requested documents will lead to account approval.",
+            "audience": "business",
+            "review_ids": [
+              "R6",
+              "R84"
+            ],
+            "quotes": [
+              {
+                "review_id": "R6",
+                "text": "at the end they said we can not open your account even I am doing legit business on eBay"
+              },
+              {
+                "review_id": "R84",
+                "text": "The process to open an account is impossible, with Revolut requesting documentation required by no other banks, including traditional lenders."
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Provide a business-specific document checklist before application submission",
+              "rationale": "Tailor the checklist to the applicant's jurisdiction and business type, identify missing evidence upfront and show which submitted documents have been accepted.",
+              "metric": "Median time from initial document submission to an onboarding decision."
+            }
+          },
+          {
+            "name": "Identity checks fail without telling me how to fix them",
+            "description": "Customers encounter rejected passport images or failed identity submissions without useful feedback about what to change before trying again.",
+            "audience": "unclear",
+            "review_ids": [
+              "R44",
+              "R94"
+            ],
+            "quotes": [
+              {
+                "review_id": "R44",
+                "text": "Getting message to blurry despite taking image in well lit environment and image appearing clear on device"
+              },
+              {
+                "review_id": "R94",
+                "text": "it silently failed and ask me to submit again. i didn't get an email and don't know what is wrong."
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Show actionable identity verification failure messages",
+              "rationale": "Explain whether a submission failed because of image quality, document validation or a technical error, and provide a relevant retry or manual review option.",
+              "metric": "Successful verification rate following an initial document rejection."
+            }
+          },
+          {
+            "name": "Business verification sends me to the wrong account",
+            "description": "Authentication requests appear under the wrong business entity or require access to an old personal account, creating unnecessary obstacles to accessing business banking features.",
+            "audience": "business",
+            "review_ids": [
+              "R1",
+              "R18"
+            ],
+            "quotes": [
+              {
+                "review_id": "R1",
+                "text": "MFA requests for one entity often appear in the wrong entity, which is confusing and tedious."
+              },
+              {
+                "review_id": "R18",
+                "text": "having to try verifying my personal card in order to get access to my business card."
+              }
+            ],
+            "churn_signals": [],
+            "roadmap_item": {
+              "title": "Bind authentication prompts to the requesting business entity",
+              "rationale": "Label each verification request with the relevant business and route customers directly to the correct authentication context without requiring unrelated account access.",
+              "metric": "Authentication completion rate without switching account contexts."
+            }
+          },
+          {
+            "name": "It’s difficult to find features in the app",
+            "description": "Customers struggle to locate banking functions and support contact information, sometimes relying on search to navigate the interface.",
+            "audience": "business",
+            "review_ids": [
+              "R22",
+              "R92",
+              "R94"
+            ],
+            "quotes": [
+              {
+                "review_id": "R22",
+                "text": "UI is poor, difficult to find anything without searching, constant “get started” reminders."
+              },
+              {
+                "review_id": "R92",
+                "text": "I do find the app slightly hard to navigate sometimes but all the functions are there and work when I find them."
+              },
+              {
+                "review_id": "R94",
+                "text": "i cannot find contact email in the app as well."
+              }
+            ],
+            "churn_signals": [
+              {
+                "review_id": "R22",
+                "text": "Will stick with starling for my business account"
+              }
+            ],
+            "roadmap_item": {
+              "title": "Add a browsable directory of banking features and support options",
+              "rationale": "Provide a consistent navigation destination with clearly labelled banking tasks and contact options so customers do not have to know the right search terms.",
+              "metric": "Task completion rate without using search in navigation usability tests."
+            }
+          }
+        ],
+        "sarcasm_flags": [
+          {
+            "review_id": "R5",
+            "reason": "“Hope you love talking to a chatbot!!” is a sarcastic criticism of support rather than a recommendation."
+          },
+          {
+            "review_id": "R42",
+            "reason": "The opening praise is an ironic setup for the complaint that the service becomes dire when problems arise."
+          },
+          {
+            "review_id": "R67",
+            "reason": "“computer says no…” mockingly characterises the support team's refusal to resolve the disputed referral reward."
+          }
+        ],
+        "off_topic_ids": []
+      },
+      "local_ids": {
+        "R1": "appstore:gb:14914925639",
+        "R2": "appstore:gb:14912118786",
+        "R3": "appstore:gb:14887694189",
+        "R4": "appstore:gb:14886558633",
+        "R5": "appstore:gb:14886277316",
+        "R6": "appstore:gb:14879682629",
+        "R7": "appstore:gb:14872299980",
+        "R8": "appstore:gb:14862225558",
+        "R9": "appstore:gb:14861195539",
+        "R10": "appstore:gb:14860176017",
+        "R11": "appstore:gb:14859888111",
+        "R12": "appstore:gb:14854041333",
+        "R13": "appstore:gb:14853594120",
+        "R14": "appstore:gb:14849148477",
+        "R15": "appstore:gb:14848648389",
+        "R16": "appstore:gb:14843485966",
+        "R17": "appstore:us:14833200500",
+        "R18": "appstore:gb:14827913834",
+        "R19": "appstore:gb:14823958446",
+        "R20": "appstore:gb:14813612283",
+        "R21": "appstore:gb:14810368887",
+        "R22": "appstore:gb:14798635631",
+        "R23": "appstore:gb:14785615803",
+        "R24": "appstore:gb:14774611055",
+        "R25": "appstore:gb:14774104832",
+        "R26": "appstore:gb:14751346587",
+        "R27": "appstore:gb:14750594916",
+        "R28": "appstore:gb:14745926894",
+        "R29": "appstore:gb:14721492078",
+        "R30": "appstore:gb:14707038759",
+        "R31": "appstore:gb:14692935091",
+        "R32": "appstore:gb:14692229179",
+        "R33": "appstore:us:14691295508",
+        "R34": "appstore:gb:14688267265",
+        "R35": "appstore:us:14673231225",
+        "R36": "appstore:gb:14648686875",
+        "R37": "appstore:gb:14632447208",
+        "R38": "appstore:us:14629825922",
+        "R39": "appstore:gb:14629720458",
+        "R40": "appstore:gb:14614050493",
+        "R41": "appstore:gb:14610113033",
+        "R42": "appstore:gb:14607593502",
+        "R43": "appstore:gb:14602882676",
+        "R44": "appstore:gb:14584701928",
+        "R45": "appstore:gb:14579175989",
+        "R46": "appstore:gb:14578615173",
+        "R47": "appstore:gb:14578089388",
+        "R48": "appstore:gb:14572968335",
+        "R49": "appstore:gb:14565783097",
+        "R50": "appstore:gb:14556479202",
+        "R51": "appstore:us:14547825205",
+        "R52": "appstore:gb:14546556282",
+        "R53": "appstore:gb:14536414190",
+        "R54": "appstore:gb:14520787932",
+        "R55": "appstore:gb:14498276764",
+        "R56": "appstore:gb:14496956999",
+        "R57": "appstore:us:14481139143",
+        "R58": "appstore:gb:14475456893",
+        "R59": "appstore:gb:14474149546",
+        "R60": "appstore:gb:14472241083",
+        "R61": "appstore:gb:14471230797",
+        "R62": "appstore:gb:14471189415",
+        "R63": "appstore:gb:14462008510",
+        "R64": "appstore:gb:14451968370",
+        "R65": "appstore:gb:14451463728",
+        "R66": "appstore:gb:14447730167",
+        "R67": "appstore:gb:14444221816",
+        "R68": "appstore:gb:14438784849",
+        "R69": "appstore:gb:14438322883",
+        "R70": "appstore:gb:14430786206",
+        "R71": "appstore:gb:14426017103",
+        "R72": "appstore:gb:14398054443",
+        "R73": "appstore:gb:14387427884",
+        "R74": "appstore:gb:14383683072",
+        "R75": "appstore:gb:14382468309",
+        "R76": "appstore:gb:14369925059",
+        "R77": "appstore:gb:14369724603",
+        "R78": "appstore:gb:14368681095",
+        "R79": "appstore:gb:14367307060",
+        "R80": "appstore:gb:14365807706",
+        "R81": "appstore:gb:14362279127",
+        "R82": "appstore:gb:14358786084",
+        "R83": "appstore:gb:14354116161",
+        "R84": "appstore:gb:14353817625",
+        "R85": "appstore:gb:14339545062",
+        "R86": "appstore:gb:14323018312",
+        "R87": "appstore:gb:14318189322",
+        "R88": "appstore:gb:14311485038",
+        "R89": "appstore:gb:14311209187",
+        "R90": "appstore:gb:14310717926",
+        "R91": "appstore:gb:14306699955",
+        "R92": "appstore:gb:14301274027",
+        "R93": "appstore:gb:14298298366",
+        "R94": "appstore:gb:14297504309",
+        "R95": "appstore:gb:14297322034",
+        "R96": "appstore:gb:14295712612",
+        "R97": "appstore:gb:14282345722",
+        "R98": "appstore:gb:14281126389",
+        "R99": "appstore:gb:14280858540",
+        "R100": "appstore:gb:14279769097"
+      }
+    }
+  }
+}

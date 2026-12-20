@@ -18,6 +18,10 @@
     "countries": [
       "gb",
       "us"
+    ],
+    "audiences": [
+      "attendee",
+      "organiser"
     ]
   },
   "meetup": {
@@ -33,6 +37,10 @@
     "countries": [
       "gb",
       "us"
+    ],
+    "audiences": [
+      "attendee",
+      "organiser"
     ]
   },
   "revolut": {
@@ -41,13 +49,24 @@
       {
         "store": "appstore",
         "id": "932493382",
-        "name": "Revolut: send, spend, and save",
-        "segment": "mixed"
+        "name": "Revolut — Mobile Finance",
+        "segment": "personal"
+      },
+      {
+        "store": "appstore",
+        "id": "1436969262",
+        "name": "Revolut Business",
+        "segment": "business"
       }
     ],
     "countries": [
-      "gb"
+      "gb",
+      "us"
     ],
-    "note": "Not ingested yet. Run: npm run ingest -- revolut"
+    "audiences": [
+      "personal",
+      "business"
+    ],
+    "added": "2026-12-20"
   }
 }

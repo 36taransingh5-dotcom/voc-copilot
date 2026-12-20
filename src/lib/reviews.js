@@ -12,6 +12,15 @@ export function loadProducts() {
   return JSON.parse(fs.readFileSync(path.join(ROOT, "config/products.json"), "utf8"));
 }
 
+// The audiences a product's problems are tagged with. Products without a list get none.
+export function productAudiences(product) {
+  return loadProducts()[product]?.audiences ?? [];
+}
+
+export function saveProducts(config) {
+  fs.writeFileSync(path.join(ROOT, "config/products.json"), JSON.stringify(config, null, 2) + "\n");
+}
+
 export function reviewsPath(product) {
   return path.join(DATA_DIR, "reviews", `${product}.json`);
 }

@@ -4,7 +4,7 @@ Public app reviews in, cited product decisions out.
 
 A small web app that pulls public App Store reviews for a product, clusters the pain points with an LLM, and shows each theme with a count ("17 of 100 reviews"), verbatim quotes you can click through to, churn signals and a suggested roadmap item. Plain code checks every quote and count against the source before anything is shown.
 
-Built first for **Eventbrite** and **Meetup** (both owned by Bending Spoons), with a config entry ready for **Revolut**.
+Built first for **Eventbrite** and **Meetup** (both owned by Bending Spoons). Any other company with an iPhone app can be added from the local dashboard: type its name, tick its apps, and it fetches and analyses their reviews. **Revolut** was the first one added that way.
 
 > **Live demo:** [voc-copilot.voc-copilot.workers.dev](https://voc-copilot.voc-copilot.workers.dev), a read-only copy on Cloudflare's free tier (no new analyses there; run it locally for that).
 >
@@ -53,6 +53,16 @@ The goal is the opposite of that last one: **every claim has a count with a deno
 | I was signed up or charged without agreeing to a paid subscription | 9 of 100 | 1 |
 | I can't log in or get back into my account | 9 of 100 | 2 |
 | I cancelled but Meetup still charged me | 8 of 100 | 7 |
+
+**Revolut** (added from the dashboard on 20 Dec 2026, Business and Personal apps analysed separately)
+
+| Theme (Revolut Business app, reviews from Jul to Dec 2026) | Count | Churn signals |
+|---|---|---|
+| Support says it can't do anything or won't take a disputed decision further | 9 of 100 | 5 |
+| Account restrictions and holds leave businesses without access to their money | 8 of 100 | 1 |
+| Business payments get stopped, returned or blocked | 5 of 100 | 1 |
+
+The personal app is the opposite case: its 100 newest reviews all date from 18 Dec 2026, and 94 of them give 5★, so only one weak signal came out (2 reviews about registration and verification). Sampling the newest reviews favours whatever the app's review prompt collects; analysing the newest *low-rated* reviews would be the next thing to try for highly rated apps.
 
 **Read as a PM:** for Eventbrite organisers, the mobile app is a viewer, not a tool. Editing, sharing and creating events push people to a desktop, which is a real problem for a student society committee running an event from a phone. That points to the Hive prototype. For Meetup, the monetisation itself is the top complaint, and the billing trust issues (charged without agreeing, charged after cancelling) carry the most churn signals per theme. Both are hypotheses to test with users, not conclusions.
 
@@ -167,9 +177,9 @@ npm start                 # http://localhost:8787
 | `npm run models` | List model IDs your key can use |
 | `npm run build:static` | Build the read-only copy into `dist/` |
 | `npm run deploy` | Build it and deploy to Cloudflare (needs `npx wrangler login` once) |
-| `npm test` | Guardrail unit tests |
+| `npm test` | Unit tests: guardrails, and the "Add a company" checks |
 
-**Pointing it at Revolut:** `npm run ingest -- revolut && npm run analyse -- revolut`. Revolut's config entry is already there.
+**Adding a company:** in the local dashboard, press **Add a company** and type a name. It searches the App Store (Apple's public search API) and lists the matching iPhone apps. Tick up to 4. If the company has a separate app for each kind of user, name the audiences (for example "personal, business") and set each app's audience, so they're analysed apart, the same way Eventbrite's attendee and organiser apps are. It then saves the company to `config/products.json`, fetches up to 500 of the newest reviews per app from the UK and US stores (one request a second, about 20 seconds per app), and runs one model call per audience. The button is hidden on the hosted copy, which has no model key. To publish a company you've added, run `npm run deploy`.
 
 **Stack choices, and why:**
 - Plain Node.js and vanilla JavaScript, no framework and no build step. There are fewer moving parts to debug, and it's easy to move to Cloudflare later.
@@ -199,9 +209,11 @@ Suggested test: show a committee member the Eventbrite Organiser themes and ask,
 ## Repo map
 
 ```
-config/products.json       products and their App Store IDs (Eventbrite, Meetup, Revolut)
+config/products.json       products, their App Store IDs and audiences (including companies added from the dashboard)
 src/cli/                   ingest, import, analyse, models commands
 src/lib/reviews.js         review shape, language check, CSV parsing
+src/lib/ingest.js          App Store search and review feed (used by the CLI and "Add a company")
+src/lib/companies.js       checks on what "Add a company" sends
 src/lib/analyse.js         prompt, schema, model call (OpenAI or Anthropic)
 src/lib/guardrails.js      every check on the model's output
 src/server.js              local server and JSON API
@@ -211,5 +223,5 @@ wrangler.jsonc             Cloudflare deploy config
 data/                      saved reviews and analyses
 evals/                     rubric, labels, runner, results, write-up
 docs/                      data sources, failure modes, screenshots
-test/                      guardrail unit tests
+test/                      unit tests
 ```

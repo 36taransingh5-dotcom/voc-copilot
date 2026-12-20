@@ -29,13 +29,12 @@ Checked 18 Dec 2026. Every insight in the dashboard cites a stored review (sourc
 - Columns: `text` (required), and optionally `id, date, rating, segment, source, link, title`. Pasted text without a header is split into one review per blank-line-separated block.
 - Use it for Hive's own feedback, society interview notes, or a hand-copied Play sample. The dashboard shows whatever source label you give, so manual samples stay distinguishable.
 
-## Pointing it at Revolut
+## Adding any company: App Store search
 
-`config/products.json` already has a Revolut entry (App Store id 932493382, checked with Apple's lookup API). Run:
+- **What:** "Add a company" in the local dashboard calls Apple's public iTunes Search API (`https://itunes.apple.com/search?term=…&entity=software&country=gb`) to list a company's iPhone apps, then reads their reviews from the same RSS feed as above.
+- **Volume:** one search per click, then up to 10 feed pages per app per country (UK and US), one request a second. Adding a company is a deliberate local action, not a crawler or a schedule, which keeps it inside the low-volume use judged acceptable above.
+- **Not done:** opening this to anyone on the hosted site. That would mean fetching from Apple on strangers' behalf, at whatever volume they choose, so the robots.txt and terms note above would need a fresh look first.
 
-```bash
-npm run ingest -- revolut
-npm run analyse -- revolut
-```
+## Revolut
 
-Revolut has one app, so it's a "mixed" segment like Meetup. For the Split-bill teardown, filter the reviews with the dashboard's search box ("split"), or import a CSV of just those reviews as its own product.
+Added from the dashboard on 20 Dec 2026: the personal app (App Store id 932493382) and Revolut Business (id 1436969262) as two audiences, "personal" and "business". For the Split-bill teardown, filter the reviews with the dashboard's search box ("split"), or import a CSV of just those reviews as its own product.
