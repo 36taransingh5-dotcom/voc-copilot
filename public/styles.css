@@ -60,6 +60,9 @@ select, input[type="search"], input[type="text"], input:not([type]), textarea {
 .brand { display: flex; flex-direction: column; gap: 2px; }
 .wordmark { font-family: var(--serif); font-size: 21px; font-weight: 600; letter-spacing: -0.01em; }
 .sub { color: var(--muted); font-size: 13px; }
+.byline { color: var(--muted); font-size: 12.5px; }
+.byline a { color: var(--ink-2); text-underline-offset: 3px; }
+.byline a:hover { color: var(--accent); }
 .controls { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .product-picker { display: flex; gap: 8px; align-items: center; }
 .static-note { font-size: 12.5px; color: var(--muted); background: #ecebe6; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; }
@@ -78,14 +81,15 @@ select, input[type="search"], input[type="text"], input:not([type]), textarea {
 .why details[open] p { margin-top: 6px; max-width: 460px; color: var(--ink-2); }
 
 /* One-line trust statement, details on demand */
-.trust { margin-top: 14px; font-size: 13.5px; color: var(--ink-2); display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.trust { margin-top: 14px; font-size: 13.5px; color: var(--ink-2); display: grid; grid-template-columns: 18px minmax(0, 1fr); align-items: center; gap: 6px 10px; }
 .trust:empty { display: none; }
 .tick { width: 18px; height: 18px; border-radius: 50%; background: var(--good-soft); color: var(--good); display: inline-grid; place-items: center; font-size: 11px; font-weight: 700; flex: none; }
-.trust-text { flex: 1; min-width: 0; }
+.trust-text { min-width: 0; }
 .trust-text .link { margin-left: 6px; }
 .trust.blocked { color: var(--warn); }
 .trust.blocked .tick { background: var(--warn-soft); color: var(--warn); }
-.how { flex-basis: 100%; margin-top: 6px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); max-width: 760px; }
+/* Its own full row under the trust line, so it never squeezes the text beside it. */
+.how { grid-column: 1 / -1; margin-top: 6px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); max-width: 760px; }
 .how ul { margin: 0; padding-left: 18px; }
 .how li + li { margin-top: 4px; }
 .how .dropped { margin-top: 10px; font-size: 12.5px; color: var(--muted); }
@@ -94,6 +98,15 @@ select, input[type="search"], input[type="text"], input:not([type]), textarea {
 .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 28px; padding: 26px 0 56px; align-items: start; }
 .intro h1 { font-family: var(--serif); font-weight: 500; font-size: 30px; line-height: 1.15; letter-spacing: -0.015em; margin-top: 6px; }
 .intro p.muted { margin-top: 6px; font-size: 13.5px; }
+.intro .lede { margin-top: 10px; font-size: 14.5px; line-height: 1.5; color: var(--ink-2); max-width: 560px; }
+
+/* Problems backed by too few reviews: listed apart, not ranked */
+.weak-head { margin-top: 14px; padding: 12px 14px 4px; border-top: 1px solid var(--line); }
+.weak-head p.muted { margin-top: 4px; font-size: 12.5px; line-height: 1.45; }
+.row.weak { padding-top: 8px; padding-bottom: 8px; }
+.row.weak .name { font-weight: 400; color: var(--ink-2); font-size: 14px; }
+.row.weak .count strong { font-size: 16px; color: var(--ink-2); }
+.row.weak .track span { background: var(--muted); opacity: 0.5; }
 
 .problems { list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .row {

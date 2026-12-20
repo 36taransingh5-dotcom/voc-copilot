@@ -80,11 +80,13 @@ The goal is the opposite of that last one: **every claim has a count with a deno
 
 **The dashboard.** One screen answers one question: *what are the biggest problems, and can I trust them?* Everything else is a click away.
 
-- **A ranked list.** Problems are listed by how many reviews raise them, each with "17 of 100", a bar, and churn if any. That's all a row shows.
+- **The finding first.** The page opens on its top finding in one sentence, worked out by code from the counts ("17% of recent reviews say 'I can't edit my event or change ticket settings from the app'"), then the next one.
+- **A ranked list.** Problems are listed by how many reviews raise them, each with "17 of 100", a bar, and how many say they're leaving, if any. That's all a row shows.
+- **Weak signals kept apart.** A problem raised by fewer than 3 of the 100 reviews isn't ranked: it's listed under "Weak signals" and its detail says it's too few to act on yet. Today that's 6 of the 8 Eventbrite attendee problems (2 reviews each).
 - **One problem at a time.** Selecting a problem opens its detail beside the list: the count, then the suggested fix with a metric (labelled "AI draft", since no person has reviewed these yet), then a short description, quotes checked word for word, and why some reviewers are leaving. The up and down arrow keys move through the list.
 - **Reviews only when you ask.** "Read the review" under a quote, or "See the 17 reviews", swaps the detail panel to those reviews with the cited one highlighted. Browsing every review is a separate tab.
-- **Trust in one line.** "All 24 quotes checked word for word against their reviews", with "How we check" for the details and anything the checks dropped. Model, dates and sample size sit under "About this run".
-- **Audiences kept apart.** A switcher moves between the Attendee and Organiser apps, with "Why separate?" for the reason: pooling them blended 4 of 8 themes in the eval. The URL names the product and audience (`#eventbrite/organiser`, `#meetup`), so a shared link opens the same view; Eventbrite opens on the Organiser app by default.
+- **Trust in one line.** "All 24 quotes checked word for word against their reviews", with "How we check" for the details and anything the checks dropped. Model, dates, sample size, and why only the newest 100 reviews per audience are analysed sit under "About this run".
+- **Audiences kept apart.** A switcher moves between the Attendee and Organiser apps (Meetup has one app, so it gets a line of text instead of a switcher), with "Why separate?" for the reason: pooling them blended 4 of 8 themes in the eval. The URL names the product and audience (`#eventbrite/organiser`, `#meetup`), so a shared link opens the same view; Eventbrite opens on the Organiser app by default.
 - **Phones.** The list is the page, and a problem opens as a sheet.
 
 | Phone: the ranked list | Phone: a problem opened |

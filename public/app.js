@@ -6,6 +6,10 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const stars = (n) => (n ? "★".repeat(n) + "☆".repeat(5 - n) : "no rating");
 const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
 const SEGMENT_LABEL = { attendee: "Attendee app", organiser: "Organiser app", mixed: "Single app (mixed audience)" };
+// A problem raised by fewer reviews than this is listed as a weak signal, apart from the ranking.
+const MIN_REVIEWS = 3;
+const isWeak = (t) => t.count < MIN_REVIEWS;
+const leaving = (n) => `${n} ${n === 1 ? "says" : "say"} they're leaving`;
 
 const state = {
   products: [], hasKey: false, product: null, reviews: [], analysis: null, segment: null,
@@ -115,6 +119,7 @@ function render() {
 
 function renderSegments() {
   const segs = segmentsAvailable();
+  $("#segments").hidden = segs.length < 2; // one option isn't a choice
   $("#segments").innerHTML = segs
     .map((s) => `<button data-seg="${s}" class="${s === state.segment ? "active" : ""}" aria-pressed="${s === state.segment}">${SEGMENT_LABEL[s] ?? esc(s)}</button>`)
     .join("");
@@ -123,7 +128,7 @@ function renderSegments() {
   if (segs.includes("attendee") && segs.includes("organiser")) {
     why = `<details><summary>Why separate?</summary><p>Attendees and organisers use different ${name} apps and have different problems, so each is analysed on its own. In our eval, pooling them blended 4 of 8 themes.</p></details>`;
   } else if (state.segment === "mixed") {
-    why = `One app for everyone, so each problem is labelled with its audience.`;
+    why = `One ${name} app for organisers and attendees alike, so each problem is labelled with its audience.`;
   }
   $("#segmentWhy").innerHTML = why;
 }
@@ -185,17 +190,30 @@ function renderProblems() {
     list.innerHTML = `<li class="empty">${esc(msg)}</li>`;
     return;
   }
-  intro.innerHTML = `<p class="eyebrow">${esc(run.app)} · ${run.sample_size} recent reviews</p>
-    <h1>${plural(run.themes.length, "problem")}, ranked by how many reviews raise them</h1>`;
+  // Keep each problem's index into run.themes: selection and the detail panel use it.
+  const indexed = run.themes.map((t, i) => ({ t, i }));
+  const strong = indexed.filter(({ t }) => !isWeak(t));
+  const weak = indexed.filter(({ t }) => isWeak(t));
+  const segTotal = state.reviews.filter((r) => r.segment === state.segment).length;
+  const pct = (t) => Math.round(t.share * 100);
+  const [first, second] = strong.map(({ t }) => t);
+  const listNote = `${plural(strong.length, "problem")} ranked by how many reviews raise them${weak.length ? `, then ${plural(weak.length, "weak signal")}` : ""}.`;
+  intro.innerHTML = `<p class="eyebrow">${esc(run.app)} · newest ${run.sample_size} of ${segTotal} reviews</p>
+    ${first
+      ? `<h1>${pct(first)}% of recent reviews say “${esc(first.name)}”</h1>
+         <p class="lede">${second ? `Next: “${esc(second.name)}” (${pct(second)}%). ` : ""}Below, ${listNote}</p>`
+      : `<h1>No problem is raised by ${MIN_REVIEWS} or more reviews</h1><p class="lede">Below, ${listNote}</p>`}`;
   const max = Math.max(...run.themes.map((t) => t.count));
-  list.innerHTML = run.themes
-    .map((t, i) => `<li><button class="row ${state.theme === i ? "selected" : ""}" data-theme="${i}" aria-current="${state.theme === i}">
-        <span class="rank">${i + 1}</span>
+  const row = ({ t, i }, rank) => `<li><button class="row ${isWeak(t) ? "weak" : ""} ${state.theme === i ? "selected" : ""}" data-theme="${i}" aria-current="${state.theme === i}">
+        <span class="rank">${rank}</span>
         <span class="name">${esc(t.name)}</span>
         <span class="count"><strong>${t.count}</strong> of ${t.sample_size}</span>
-        <span class="meter"><span class="track"><span style="width:${(t.count / max) * 100}%"></span></span>${t.churn_count ? `<span class="churn">${t.churn_count} churn</span>` : ""}</span>
-      </button></li>`)
-    .join("");
+        <span class="meter"><span class="track"><span style="width:${(t.count / max) * 100}%"></span></span>${t.churn_count ? `<span class="churn">${leaving(t.churn_count)}</span>` : ""}</span>
+      </button></li>`;
+  list.innerHTML = strong.map((x, n) => row(x, n + 1)).join("")
+    + (weak.length ? `<li class="weak-head"><p class="eyebrow">Weak signals, not ranked</p>
+        <p class="muted">Each raised by fewer than ${MIN_REVIEWS} of ${run.sample_size} reviews: too few to act on without more evidence.</p></li>
+        ${weak.map((x) => row(x, "·")).join("")}` : "");
 }
 
 function renderAbout() {
@@ -205,6 +223,8 @@ function renderAbout() {
   const ex = run.exclusions;
   const items = [
     `${run.sample_size} newest English reviews${run.date_range?.[0] && run.date_range?.[1] ? `, ${run.date_range[0]} to ${run.date_range[1]}` : ""}`,
+    `Why only the newest ${run.sample_size}? Each audience is one model call over its newest reviews, so the problems describe the app as it is now. All ${state.reviews.filter((r) => r.segment === state.segment).length} reviews stay searchable under All reviews.`,
+    `Problems raised by fewer than ${MIN_REVIEWS} reviews are listed as weak signals and not ranked`,
     ex.non_english ? `${plural(ex.non_english, "non-English review")} left out` : null,
     run.served_by ? `Model ${esc(run.served_by)}, effort ${esc(run.effort)}` : "No model call (too few reviews)",
     `Run ${new Date(run.run_at).toLocaleString()}`,
@@ -253,6 +273,7 @@ function renderDetail() {
   };
   const drops = run.guardrail_log.quotes_dropped_not_verbatim.filter((q) => q.theme === t.name).length;
   const facts = [
+    isWeak(t) ? `<span class="warn">Only ${plural(t.count, "review")}: too few to act on yet</span>` : "",
     t.avg_rating != null ? `<span>Average ${t.avg_rating.toFixed(1)}★</span>` : "",
     t.churn_count ? `<span class="bad">${t.churn_count === 1 ? "1 reviewer says they" : `${t.churn_count} reviewers say they`} left or are leaving</span>` : "",
     t.high_rating_count ? `<span class="warn" title="Complaints with 4-5 stars can be sarcastic or mixed">${t.high_rating_count} rated 4-5★: worth reading in full</span>` : "",
@@ -260,7 +281,7 @@ function renderDetail() {
     state.segment === "mixed" ? `<span>Audience: ${esc(t.audience)}</span>` : "",
   ].filter(Boolean).join("");
   el.innerHTML = `<div class="detail-inner">
-    <div class="detail-top"><p class="eyebrow">Problem ${state.theme + 1} of ${run.themes.length}</p>${close}</div>
+    <div class="detail-top"><p class="eyebrow">${isWeak(t) ? "Weak signal, not ranked" : `Problem ${run.themes.filter((x) => !isWeak(x)).indexOf(t) + 1} of ${run.themes.filter((x) => !isWeak(x)).length}`}</p>${close}</div>
     <h2>${esc(t.name)}</h2>
     <div class="stat"><strong>${t.count}</strong><span>of ${t.sample_size} recent reviews (${pct}%)</span></div>
     <div class="stat-bar"><span style="width:${Math.max(pct, 1)}%"></span></div>
